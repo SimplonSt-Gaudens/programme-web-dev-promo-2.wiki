@@ -24,7 +24,7 @@ SOON
 # Tools
 ___
 
-* [Ressources](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Ressources)
+* [Ressources](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Ressources)
 
 # Programme
 ___
