@@ -1,1 +1,0 @@
-:pencil2: :books: [Tutoriels](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Tutoriel)
