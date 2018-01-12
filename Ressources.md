@@ -2,6 +2,8 @@ Voici un annuaire des liens trop cools à s'échanger. Les liens sont classés p
 
 Merci de conserver le format et de ranger correctement les liens. 
 
+[Et en bonus, le lien vers mon archive de liens.](https://papaly.com/6/UP4x)
+
 # Sommaire
 ## Basics
 [Web](#web) - [Linux](#linux) - [CLI](#cli) - [Git](#git) - [Html](#html) - [Css](#css) - [WebDesign & design](#webdesign--design) - [Php](#php) - [SQL](#sql)-  [Laravel](#laravel) - [Word Press](#word-press) - [NodeJs](#nodejs) - [NPM](#npm) - [React](#react) - [Server](#server)
