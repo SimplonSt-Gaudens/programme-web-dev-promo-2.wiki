@@ -1,6 +1,6 @@
 # Programme
 Le programme, semaine par semaine.
-Pour la prairie (semaine 1 & 2), voir : https://github.com/SimplonSt-Gaudens/programme-web-dev
+Pour la prairie (semaine 1 & 2), voir : https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2
 ___
 
 * [Semaine 3 : frameworks CSS](https://github.com/SimplonSt-Gaudens/programme-web-dev/wiki/Semaine-3)
