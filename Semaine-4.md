@@ -128,6 +128,7 @@ Vous pensez pouvoir utiliser cela pour vous faciliter la vie sur les exercices �
 
 ### Show & Tell  
 * Visual Studio Code par David
+
 * Licences logiciel par Thibault
 * OS par Aymeric
 * Canvas par Carole
@@ -155,10 +156,8 @@ Vous pensez pouvoir utiliser cela pour vous faciliter la vie sur les exercices �
 * Bonus : utilisez la méthode Pomodoro pour travailler sur ce projet. 
 ![Mind blown](https://media.giphy.com/media/EldfH1VJdbrwY/giphy.gif)
 
-#### L'ultime bonus!
-* [Envie de réaliser une carte de voeux pour l'Ecole du Numérique?] (https://www.grandeecolenumerique.fr/2016/12/cartedevoeux201/) C'est l'occasion de mettre en avant votre formation alors n'hésitez pas!
-* [Pour ça, vous aurez besoin de la page facebook de la promo] (https://www.facebook.com/simplon.stgo/)
-
+#### Bonus!
+* [Des tonnes de cours gratuits en vidéo sur Khan Academy] (https://www.khanacademy.org/computing) 
 
 
 
