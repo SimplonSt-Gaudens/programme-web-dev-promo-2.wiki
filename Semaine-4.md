@@ -157,7 +157,7 @@ Vous pensez pouvoir utiliser cela pour vous faciliter la vie sur les exercices �
 ![Mind blown](https://media.giphy.com/media/EldfH1VJdbrwY/giphy.gif)
 
 #### Bonus!
-* [Des tonnes de cours gratuits en vidéo sur Khan Academy] (https://www.khanacademy.org/computing) 
+* [Des tonnes de cours gratuits en vidéo sur Khan Academy](https://www.khanacademy.org/computing) 
 
 
 
