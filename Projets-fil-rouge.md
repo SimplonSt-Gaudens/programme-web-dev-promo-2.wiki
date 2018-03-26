@@ -55,5 +55,4 @@ Chaque groupe va devoir mener un audit Qualité Web sur la réalisation d'un aut
 ### Livrables
 * Kanban
 * Point projet quotidien par mail
-* Wireframes
 * Version en ligne du site.
