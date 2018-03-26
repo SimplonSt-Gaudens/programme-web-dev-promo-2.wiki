@@ -54,5 +54,6 @@ Chaque groupe va devoir mener un audit Qualité Web sur la réalisation d'un aut
 * Chaque groupe Glossaire doit travailler avec un groupe AdC. Depuis l'arbre de compétences, il est possible d'accéder à une entrée du glossaire (définition + liens) via les mots-clés associés à une branche. A vous de voir comment.
 ### Livrables
 * Kanban
+* Cahier de tests
 * Point projet quotidien par mail
 * Version en ligne du site.
