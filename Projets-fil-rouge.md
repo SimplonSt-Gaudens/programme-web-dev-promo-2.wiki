@@ -1,0 +1,45 @@
+# Contexte
+Ces projets sont conçus pour être utiles aux apprenants. 
+Ils sont au nombre de deux : 
+- un glossaire en ligne reprenant toutes les notions et termes abordés en cours de formation.
+- un arbre de compétences en ligne.
+Ils reviennent plusieurs fois en cours de formation afin de mettre à profit les nouvelles compétences des apprenants. 
+
+# Répartition
+Les apprenants se répartissent aussi équitablement que possible entre les deux projets. 
+* Sur l'un d'entre eux, on devrait avoir un groupe de 3 et un groupe 4.
+* Sur l'autre, on aura donc deux groupes de 4.
+
+Les groupes en question vont s'emparer du projet et le porter tout au long de la formation.
+
+# Etapes
+## Design
+### Objectifs
+* Produire une ébauche du site
+### Livrables 
+* Wireframes au format papier
+* Templates HTML/CSSun peu
+
+## Site web 
+### Objectifs
+Chacun doit pouvoir alimenter le site et voir ce qui a été saisi par les autres.
+Le site de chaque groupe doit être accessible en ligne.
+### Livrables
+* Cahier des charges
+* Wireframes
+* Modèle de données
+* Version en ligne du site avec base de données (et identification des utilisateurs).
+
+## Audit
+### Objectifs
+Chaque groupe va devoir mener un audit Qualité Web sur la réalisation d'un autre groupe. 
+### Livrables
+* Compte-rendu d'audit
+
+## Appli
+### Objectifs
+* Prendre en compte les éléments contenus dans le CR d'audit
+* Concevoir à partir du site une application de mobilité numérique (App mobile, PWA ou autre).
+### Livrables
+* Wireframes
+* Version en ligne du site.
