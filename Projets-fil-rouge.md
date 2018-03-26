@@ -24,8 +24,10 @@ Les groupes en question vont s'emparer du projet et le porter tout au long de la
 
 ## Site web [5J]
 ### Objectifs
-Chaque utilisateur doit pouvoir alimenter le site et voir ce qui a été saisi par les autres.
-Pour le glossaire, chaque utilisateur doit pouvoir poster des liens en rapport avec un terme du glossaire. De plus, chaque utilisateur doit pouvoir voter pour les liens qui lui ont été les plus utiles.
+Chaque utilisateur doit pouvoir alimenter le site et voir ce qui a été saisi par les autres.  
+
+Pour le glossaire, chaque utilisateur doit pouvoir poster des liens en rapport avec un terme du glossaire. De plus, chaque utilisateur doit pouvoir voter pour les liens qui lui ont été les plus utiles.  
+
 Pour l'arbre de compétences, chaque compétence du référentiel doit présenter les mots-clés associés. Ainsi, ces mots-clés peuvent être retrouvés dans le glossaire. Chaque utilisateur doit pouvoir voter pour appuyer les compétences des autres utilisateurs. 
 Le site de chaque groupe doit être accessible en ligne.
 ### Livrables
