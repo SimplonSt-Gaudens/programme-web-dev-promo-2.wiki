@@ -20,7 +20,7 @@ Les groupes en question vont s'emparer du projet et le porter tout au long de la
 * Kanban
 * Point projet quotidien par mail
 * Wireframes au format papier
-* Templates HTML/CSSun peu
+* Templates HTML/CSS
 
 ## Site web [5J]
 ### Objectifs
