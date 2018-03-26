@@ -17,15 +17,21 @@ Les groupes en question vont s'emparer du projet et le porter tout au long de la
 ### Objectifs
 * Produire une ébauche du site
 ### Livrables 
+* Kanban
+* Point projet quotidien par mail
 * Wireframes au format papier
 * Templates HTML/CSSun peu
 
 ## Site web 
 ### Objectifs
-Chacun doit pouvoir alimenter le site et voir ce qui a été saisi par les autres.
+Chaque utilisateur doit pouvoir alimenter le site et voir ce qui a été saisi par les autres.
+Pour le glossaire, chaque utilisateur doit pouvoir poster des liens en rapport avec un terme du glossaire. De plus, chaque utilisateur doit pouvoir voter pour les liens qui lui ont été les plus utiles.
+Pour l'arbre de compétences, chaque compétence du référentiel doit présenter les mots-clés associés. Ainsi, ces mots-clés peuvent être retrouvés dans le glossaire. Chaque utilisateur doit pouvoir voter pour appuyer les compétences des autres utilisateurs. 
 Le site de chaque groupe doit être accessible en ligne.
 ### Livrables
 * Cahier des charges
+* Kanban
+* Point projet quotidien par mail
 * Wireframes
 * Modèle de données
 * Version en ligne du site avec base de données (et identification des utilisateurs).
@@ -34,6 +40,8 @@ Le site de chaque groupe doit être accessible en ligne.
 ### Objectifs
 Chaque groupe va devoir mener un audit Qualité Web sur la réalisation d'un autre groupe. 
 ### Livrables
+* Kanban
+* Point projet quotidien par mail
 * Compte-rendu d'audit
 
 ## Appli
@@ -41,5 +49,7 @@ Chaque groupe va devoir mener un audit Qualité Web sur la réalisation d'un aut
 * Prendre en compte les éléments contenus dans le CR d'audit
 * Concevoir à partir du site une application de mobilité numérique (App mobile, PWA ou autre).
 ### Livrables
+* Kanban
+* Point projet quotidien par mail
 * Wireframes
 * Version en ligne du site.
