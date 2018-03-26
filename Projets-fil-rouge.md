@@ -12,7 +12,7 @@ Les apprenants se répartissent aussi équitablement que possible entre les deux
 
 Les groupes en question vont s'emparer du projet et le porter tout au long de la formation.
 
-# Etapes
+# Etape 1 (1ère semaine après la prairie ou pas loin)
 ## Design [2J]
 ### Objectifs
 * Produire une ébauche du site
@@ -22,6 +22,7 @@ Les groupes en question vont s'emparer du projet et le porter tout au long de la
 * Wireframes au format papier
 * Templates HTML/CSS
 
+# Semaine complète (avec des petits trucs en parallèle)
 ## Site web [5J]
 ### Objectifs
 Chaque utilisateur doit pouvoir alimenter le site et voir ce qui a été saisi par les autres.  
@@ -39,6 +40,7 @@ Pour l'arbre de compétences, chaque compétence du référentiel doit présente
 * Modèle de données
 * Version en ligne du site avec base de données (et identification des utilisateurs).
 
+# Semaine complète (avec des petits trucs en parallèle)
 ## Audit site web[1J]
 ### Objectifs
 Chaque groupe va devoir mener un audit Qualité Web sur la réalisation d'un autre groupe. 
