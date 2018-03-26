@@ -1,8 +1,8 @@
 # Contexte
 Ces projets sont conçus pour être utiles aux apprenants. 
 Ils sont au nombre de deux : 
-- un glossaire en ligne reprenant toutes les notions et termes abordés en cours de formation.
-- un arbre de compétences en ligne.
+- [Glossaire] un glossaire en ligne reprenant toutes les notions et termes abordés en cours de formation.
+- [AdC] un arbre de compétences en ligne.
 Ils reviennent plusieurs fois en cours de formation afin de mettre à profit les nouvelles compétences des apprenants. 
 
 # Répartition
@@ -25,11 +25,11 @@ Les groupes en question vont s'emparer du projet et le porter tout au long de la
 ## Site web [5J]
 ### Objectifs
 Chaque utilisateur doit pouvoir alimenter le site et voir ce qui a été saisi par les autres.  
+Le site de chaque groupe doit être accessible en ligne.
 
 Pour le glossaire, chaque utilisateur doit pouvoir poster des liens en rapport avec un terme du glossaire. De plus, chaque utilisateur doit pouvoir voter pour les liens qui lui ont été les plus utiles.  
 
-Pour l'arbre de compétences, chaque compétence du référentiel doit présenter les mots-clés associés. Ainsi, ces mots-clés peuvent être retrouvés dans le glossaire. Chaque utilisateur doit pouvoir voter pour appuyer les compétences des autres utilisateurs. 
-Le site de chaque groupe doit être accessible en ligne.
+Pour l'arbre de compétences, chaque compétence du référentiel doit présenter les mots-clés associés. Chaque utilisateur doit pouvoir voter pour appuyer les compétences des autres utilisateurs. 
 ### Livrables
 * Cahier des charges
 * Kanban
@@ -50,7 +50,8 @@ Chaque groupe va devoir mener un audit Qualité Web sur la réalisation d'un aut
 ## Appli [4J]
 ### Objectifs
 * Prendre en compte les éléments contenus dans le CR d'audit
-* Concevoir à partir du site une application de mobilité numérique (site/app mobile, PWA ou autre).
+* Concevoir un site responsive.
+* Chaque groupe Glossaire doit travailler avec un groupe AdC. Depuis l'arbre de compétences, il est possible d'accéder à une entrée du glossaire (définition + liens) via les mots-clés associés à une branche. A vous de voir comment.
 ### Livrables
 * Kanban
 * Point projet quotidien par mail
