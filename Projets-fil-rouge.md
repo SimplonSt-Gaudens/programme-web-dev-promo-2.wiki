@@ -13,7 +13,7 @@ Les apprenants se répartissent aussi équitablement que possible entre les deux
 Les groupes en question vont s'emparer du projet et le porter tout au long de la formation.
 
 # Etapes
-## Design
+## Design [2J]
 ### Objectifs
 * Produire une ébauche du site
 ### Livrables 
@@ -22,7 +22,7 @@ Les groupes en question vont s'emparer du projet et le porter tout au long de la
 * Wireframes au format papier
 * Templates HTML/CSSun peu
 
-## Site web 
+## Site web [5J]
 ### Objectifs
 Chaque utilisateur doit pouvoir alimenter le site et voir ce qui a été saisi par les autres.
 Pour le glossaire, chaque utilisateur doit pouvoir poster des liens en rapport avec un terme du glossaire. De plus, chaque utilisateur doit pouvoir voter pour les liens qui lui ont été les plus utiles.
@@ -32,11 +32,12 @@ Le site de chaque groupe doit être accessible en ligne.
 * Cahier des charges
 * Kanban
 * Point projet quotidien par mail
+* Cahier des tests
 * Wireframes
 * Modèle de données
 * Version en ligne du site avec base de données (et identification des utilisateurs).
 
-## Audit
+## Audit site web[1J]
 ### Objectifs
 Chaque groupe va devoir mener un audit Qualité Web sur la réalisation d'un autre groupe. 
 ### Livrables
@@ -44,10 +45,10 @@ Chaque groupe va devoir mener un audit Qualité Web sur la réalisation d'un aut
 * Point projet quotidien par mail
 * Compte-rendu d'audit
 
-## Appli
+## Appli [3J]
 ### Objectifs
 * Prendre en compte les éléments contenus dans le CR d'audit
-* Concevoir à partir du site une application de mobilité numérique (App mobile, PWA ou autre).
+* Concevoir à partir du site une application de mobilité numérique (site/app mobile, PWA ou autre).
 ### Livrables
 * Kanban
 * Point projet quotidien par mail
