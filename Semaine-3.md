@@ -4,6 +4,14 @@
 * Découvrir et comparer d’autres frameworks CSS   
 
 ## Lundi
+### Débrief prairie
+Posez les ordis, on va discuter.
+![Talk](https://media.giphy.com/media/39yUYeQqKiAKckxZ5z/source.gif)
+
+### Réseau social
+Imprimer des fiches de profil à la façon de facebook (nom, prénom, professions exercées, hobbies, projets) et demandez à chaque participant de venir se présenter et de coller son profil sur un grand brownpaper. Ensuite, les participants dessinent des traits entre leur profil et les profils des personnes avec qui ils ont des liens (professionnels ou personnels). On visualise alors la richesse des liens et des interactions entre les participants. 
+L’avantage avec cette technique c’est que le livrable produit est plutôt joli et peut constituer un souvenir à garder de la session.
+
 ### Installation des outils
 Installation des outils nécessaires pour son environnement de travail:
 * [Caddy server](https://caddyserver.com/)
