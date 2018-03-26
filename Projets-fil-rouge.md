@@ -45,7 +45,7 @@ Chaque groupe va devoir mener un audit Qualité Web sur la réalisation d'un aut
 * Point projet quotidien par mail
 * Compte-rendu d'audit
 
-## Appli [3J]
+## Appli [4J]
 ### Objectifs
 * Prendre en compte les éléments contenus dans le CR d'audit
 * Concevoir à partir du site une application de mobilité numérique (site/app mobile, PWA ou autre).
