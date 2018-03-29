@@ -32,7 +32,7 @@ Pour le glossaire, chaque utilisateur doit pouvoir poster des liens en rapport a
 
 Pour l'arbre de compétences, chaque compétence du référentiel doit présenter les mots-clés associés. Chaque utilisateur doit pouvoir voter pour appuyer les compétences des autres utilisateurs. 
 ### Livrables
-* Cahier des charges
+* Backlog
 * Kanban
 * Point projet quotidien par mail
 * Cahier des tests
