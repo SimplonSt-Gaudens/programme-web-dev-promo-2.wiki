@@ -20,6 +20,10 @@ SOON
 SOON
 
 # Dates à retenir
+## Libérez votre ordi
+- [Pour faire une pause pendant la prairie](https://maisondelavenirstgo.jimdo.com/2018/03/30/l-ordi-libre-des-solutions-gratuites-pour-vos-usages-num%C3%A9riques/)
+- 23 mai : Connected Girls, avec Cisco
+- 25-27 mai : Game Jam Saint-Gaudens.
 
 # Tools
 ___
