@@ -52,12 +52,12 @@ Ouvrir la console dév.
 * [La calculatrice node.js](https://github.com/SimplonSt-Gaudens/calc-node-correction)
 
 
-** Rendez tout ça pour dimanche minuit.  **
+#### Rendez tout ça pour dimanche minuit.
 
 ### Le retour du CV
 Reprenez votre CV, complétez-le et profitez d'un framework CSS au choix pour le rendre plus beau.   
 
-** Rendez-le pour dimanche minuit. ** 
+#### Rendez-le pour dimanche minuit.  
 
 
 ## Mercredi  
