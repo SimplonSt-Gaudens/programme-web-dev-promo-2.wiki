@@ -49,7 +49,7 @@ Ouvrir la console dév.
 
 ### Exercices
 * http://www.w3resource.com/javascript-exercises/javascript-dom-exercises.php
-* [La calculatrice node.js] (https://github.com/SimplonSt-Gaudens/calc-node-correction)
+* [La calculatrice node.js](https://github.com/SimplonSt-Gaudens/calc-node-correction)
 
 ### Le retour du CV
 Reprenez votre CV, complétez-le et profitez d'un framework CSS au choix pour le rendre plus beau.
