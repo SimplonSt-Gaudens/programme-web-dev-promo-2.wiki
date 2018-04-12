@@ -4,7 +4,7 @@
 * Réaliser un programme complet
 * Se faciliter la vie avec jQuery  
 
-## Mardi
+## Lundi
 ### Kata
 En Javascript, écrire une fonction “masquer()” telle que : 
 * 1 string en entrée
@@ -54,16 +54,14 @@ Ouvrir la console dév.
 * http://www.w3resource.com/javascript-exercises/javascript-dom-exercises.php
 * [La calculatrice node.js] (https://github.com/SimplonSt-Gaudens/calc-node-correction)
 
-### Un mois plus tard...
+### Le retour du CV
 Reprenez votre CV, complétez-le et profitez d'un framework CSS au choix pour le rendre plus beau.
-Rendez-le pour dimanche 08/01.  
+Rendez-le pour dimanche minuit.  
 
 
 ## Mercredi  
 ### Point matos   
 ### Révisions /correction des exercices rendus   
-### Show & Tell  
-Hootsuite
 
 ### jQuery, c'est parti!
 > Attention! Au cours de vos explorations pour vous former à jQuery, on vous parlera souvent d'AJAX. Pour l'instant, ne prêtez pas attention à cela. On en parlera plus tard.
@@ -90,12 +88,12 @@ Hootsuite
 ![Bug](http://www.mongodbspain.com/wp-content/uploads/2014/02/2585-dbe24bb5_680_400.jpg)
 * [Le debugger de ChromeDevTools] (https://developers.google.com/web/tools/chrome-devtools/javascript/add-breakpoints)
 
-#### Exercices à rendre dimanche 08/01
+#### Exercices à rendre dimanche
 * [J'aime les pandas] (https://github.com/SimplonSt-Gaudens/love-pandas)
 * [Le bouton magique] (https://github.com/SimplonSt-Gaudens/jquery-switcher)
 * [Formulaire de bienvenue] (https://github.com/SimplonSt-Gaudens/jq-bienvenue)
 
-## Jeudi
+## Vendredi
 ### Le moment rassurant
 ![Not alone](http://www.nobledeedsandhotbaths.com/wp-content/uploads/2015/03/keep-calm-cause-you-are-not-alone.jpg)
 * [Le désespoir du développeur] (https://www.vikingcodeschool.com/posts/why-learning-to-code-is-so-damn-hard)  
@@ -118,25 +116,13 @@ Vous pensez pouvoir utiliser cela pour vous faciliter la vie sur les exercices �
 ![UX UI](http://blog.lunaweb.fr/wp-content/uploads/2013/02/UX-UI-Infographie.png)
 * [Comprendre la différence en quelques images] (http://blogdummi.fr/infographie/ux-design-comprendre-design-experience-10-images/)
 
-#### Exercices à rendre dimanche 08/01
+#### Exercices à rendre dimanche
 * [Colors] (https://github.com/SimplonSt-Gaudens/jq-colors)
 * [La revanche du quatre-quarts] (https://github.com/SimplonSt-Gaudens/jq-cookie-clicker)
 
-## Vendredi  
-### La vie du codeur  
+### Lecture
 * [Cycle de vie du dev] (http://maitre-du-monde.fr/talks/master2student.html)  
-
-### Show & Tell  
-* Visual Studio Code par David
-
-* Licences logiciel par Thibault
-* OS par Aymeric
-* Canvas par Carole
-
-### Un peu de jQuery pour finir la semaine
 * [Et si vous n'aviez pas besoin de jQuery?] (http://youmightnotneedjquery.com/)
-
-### Plein de liens
 * [L'auto-complétion dans votre terminal!] (http://www.howtogeek.com/195207/use-tab-completion-to-type-commands-faster-on-any-operating-system/)
 * [Marre de saisir vos login/mdp pour github?] (https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/)
 * [Petit récap sur les fonctions javascript] (http://slides.com/rodolphe/javascript-basics-20-21-22-23-64#/)
