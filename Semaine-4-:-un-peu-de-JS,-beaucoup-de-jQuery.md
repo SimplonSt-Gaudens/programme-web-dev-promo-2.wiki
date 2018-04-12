@@ -46,18 +46,18 @@ Ouvrir la console dév.
 ### Manipuler le DOM
 * [Présentation](http://boulogne.simplon.co/wp-content/uploads/2015/12/Tutoriel-Javascript-DOM.pdf)
 * [Tester en ligne : HyperDev!](https://gomix.com/)  
+* http://www.w3resource.com/javascript-exercises/javascript-dom-exercises.php
 
 ### Exercices
-* http://www.w3resource.com/javascript-exercises/javascript-dom-exercises.php
 * [La calculatrice node.js](https://github.com/SimplonSt-Gaudens/calc-node-correction)
 
 
-**Rendez tout ça pour dimanche minuit.  **
+** Rendez tout ça pour dimanche minuit.  **
 
 ### Le retour du CV
 Reprenez votre CV, complétez-le et profitez d'un framework CSS au choix pour le rendre plus beau.   
 
-**Rendez-le pour dimanche minuit. ** 
+** Rendez-le pour dimanche minuit. ** 
 
 
 ## Mercredi  
@@ -130,19 +130,6 @@ Vous pensez pouvoir utiliser cela pour vous faciliter la vie sur les exercices �
 * [Encore plus de javascript](https://alligator.io/)
 * [Et toujours des tutos!](http://www.tutset.com/)
 * [Awesome!](https://github.com/sindresorhus/awesome)
-
-### Bonus   
-#### Développez une appli pour gérer votre Pomodoro. 
-![Screencap](https://camo.githubusercontent.com/c95df0dc2e865b83bc11ff68c99b1eb6cf032337/68747470733a2f2f7777772e657665726e6f74652e636f6d2f6c2f41414534657048486234564f3636514a75682d656b684e43647155722d7065454a6f4d422f696d6167652e706e67)
-* décider de la tâche à effectuer ;
-* démarrer le minuteur (25 minutes) ;
-* travailler sur la tâche jusqu'à ce que le minuteur sonne et la noter comme faite ;
-* prendre une courte pause (5 minutes) ;
-* tous les quatre pomodori prendre une pause un peu plus longue (15-20 minutes).
-* Bonus : utilisez la méthode Pomodoro pour travailler sur ce projet. 
-![Mind blown](https://media.giphy.com/media/EldfH1VJdbrwY/giphy.gif)
-
-#### Bonus!
 * [Des tonnes de cours gratuits en vidéo sur Khan Academy](https://www.khanacademy.org/computing) 
 
 
