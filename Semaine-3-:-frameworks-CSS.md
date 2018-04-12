@@ -3,7 +3,7 @@
 * Retrouvailles avec Bootstrap
 * Découvrir et comparer d’autres frameworks CSS   
 
-## Lundi
+## Mercredi
 ### Débrief prairie
 Posez les ordis, on va discuter.
 ![Talk](https://media.giphy.com/media/39yUYeQqKiAKckxZ5z/source.gif)
@@ -22,24 +22,30 @@ Installation des outils nécessaires pour son environnement de travail:
 ### Les différents frameworks
 * [SemanticUI](http://semantic-ui.com/)
 * [Zurb Foundation](http://foundation.zurb.com/)
-* [Twitter Bootstrap](http://getbootstrap.com/)  
+* [Twitter Bootstrap](http://getbootstrap.com/) 
+* [Bulma](https://bulma.io/) 
 
 ### Projet AirBnB
 Par groupe vous allez refaire le site de AirBnB avec les framework CSS qui vous seront assignés par table :
-* Table 1 : Foundation
+* Table 1 : Bulma
 * Table 2 : Bootstrap
 * Table 3 : Semantic UI
 * Table 4 : Foundation  
+**A rendre avant dimanche minuit!**
 
-## Mardi
+## Jeudi
 ### Projet AirBnB :  le retour!
 Par groupe vous allez refaire le site de AirBnB avec les framework CSS qui vous seront assignés par table. Cette fois, on fait tourner les frameworks
-* Table 1 : Semantic UI
+* Table 1 : Bulma
 * Table 2 : Bootstrap
 * Table 3 : Foundation
 * Table 4 : Semantic UI  
+**A rendre avant dimanche minuit!**
 
-## Mercredi
+### Bonus
+Et si vous utilisiez tous ces nouveaux outils pour améliorer votre CV?  
+
+## Vendredi
 ### Interlude prise de tête
 #### Kata : synthétiser une liste
 En TDD, écrivez une fonction qui réduise une liste d'entiers positifs sous la forme d'intervalles.
@@ -53,22 +59,6 @@ Exemples :
 Pour le reste de la journée, codingame en compétition ou codewars, au choix de chacun.
 Dans tous les cas : notez quelque part tout ce que vous aurez appris aujourd'hui. 
 A 16h30, on arrête tout pour restituer ce que chacun aura appris.
-
-## Jeudi
-### Projet AirBnB :  la vengeance!
-Allez, c'est reparti pour faire tourner les frameworks.
-Cette fois, c'est simple, vous allez plancher sur celui que vous n'avez pas encore vu! 
-
-### Bonus
-Et si vous utilisiez tous ces nouveaux outils pour améliorer votre CV?  
-
-## Vendredi
-
-Exercice intro au javascript [Mini-CRM](https://github.com/SimplonSt-Gaudens/mini-crm)
-
-### Blast from the past
-Vous vous souvenez de la ToDoList en Js?
-<http://todomvc.com/>
 
 ### Un peu de lecture
 #### Culture web
