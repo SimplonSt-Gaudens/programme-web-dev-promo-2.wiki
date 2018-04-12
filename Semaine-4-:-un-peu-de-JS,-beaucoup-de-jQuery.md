@@ -10,9 +10,6 @@ En Javascript, écrire une fonction “masquer()” telle que :
 * 1 string en entrée
 * remplace tous les caractères sauf les 4 derniers par “#”
 
-### Révision express
-Node.js, c'est quoi?  
-
 ### Quelques notions essentielles pour la suite
 ####Les types en Js
 Dans l'adresse du navigateur, tapez about:blank
