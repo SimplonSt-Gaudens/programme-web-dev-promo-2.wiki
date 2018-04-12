@@ -76,28 +76,27 @@ Reprenez votre CV, complétez-le et profitez d'un framework CSS au choix pour le
 * Avoir des outils pour les formulaires
 
 #### Plein de liens!
-* [Présentation] (http://boulogne.simplon.co/wp-content/uploads/2016/01/Tutoriel-Javascript-JQuery-Consolidation.pdf)
-* [En bref] (http://putaindecode.io/fr/articles/js/de-jquery-a-vanillajs/)
-* [Codecademy] (https://www.codecademy.com/learn/jquery)
-* [Site de référence] (http://learn.jquery.com/about-jquery/how-jquery-works/)  
-* [Tutoriels pour jQuery] (https://www.grafikart.fr/tutoriels/jquery)
+* [Présentation](http://boulogne.simplon.co/wp-content/uploads/2016/01/Tutoriel-Javascript-JQuery-Consolidation.pdf)
+* [En bref](http://putaindecode.io/fr/articles/js/de-jquery-a-vanillajs/)
+* [Codecademy](https://www.codecademy.com/learn/jquery)
+* [Site de référence](http://learn.jquery.com/about-jquery/how-jquery-works/)  
+* [Tutoriels pour jQuery](https://www.grafikart.fr/tutoriels/jquery)
 * openclassrooms est toujours votre ami (pas autant que google mais presque)
-* [RTFM : l'API jQuery] (http://api.jquery.com/)
-* [Mémento jQuery] (https://openclassrooms.com/courses/un-site-web-dynamique-avec-jquery/memento-des-principales-fonctions)
+* [RTFM : l'API jQuery](http://api.jquery.com/)
+* [Mémento jQuery](https://openclassrooms.com/courses/un-site-web-dynamique-avec-jquery/memento-des-principales-fonctions)
 
 #### Debug
-![Bug](http://www.mongodbspain.com/wp-content/uploads/2014/02/2585-dbe24bb5_680_400.jpg)
-* [Le debugger de ChromeDevTools] (https://developers.google.com/web/tools/chrome-devtools/javascript/add-breakpoints)
+* [Le debugger de ChromeDevTools](https://developers.google.com/web/tools/chrome-devtools/javascript/add-breakpoints)
 
 #### Exercices à rendre dimanche
-* [J'aime les pandas] (https://github.com/SimplonSt-Gaudens/love-pandas)
-* [Le bouton magique] (https://github.com/SimplonSt-Gaudens/jquery-switcher)
-* [Formulaire de bienvenue] (https://github.com/SimplonSt-Gaudens/jq-bienvenue)
+* [J'aime les pandas](https://github.com/SimplonSt-Gaudens/love-pandas)
+* [Le bouton magique](https://github.com/SimplonSt-Gaudens/jquery-switcher)
+* [Formulaire de bienvenue](https://github.com/SimplonSt-Gaudens/jq-bienvenue)
 
 ## Vendredi
 ### Le moment rassurant
 ![Not alone](http://www.nobledeedsandhotbaths.com/wp-content/uploads/2015/03/keep-calm-cause-you-are-not-alone.jpg)
-* [Le désespoir du développeur] (https://www.vikingcodeschool.com/posts/why-learning-to-code-is-so-damn-hard)  
+* [Le désespoir du développeur](https://www.vikingcodeschool.com/posts/why-learning-to-code-is-so-damn-hard)  
 
 ### Randori
 En Javascript, écrire une fonction “maxEtMin()”telle que : 
@@ -111,26 +110,26 @@ En Javascript, écrire une fonction “maxEtMin()”telle que :
 
 ### C'est beau, ça bouge : jQuery UI 
 Vous pensez pouvoir utiliser cela pour vous faciliter la vie sur les exercices à rendre cette semaine?
-* [Le site qui va bien] (https://jqueryui.com/)
+* [Le site qui va bien](https://jqueryui.com/)
 
 ### UX? UI?
 ![UX UI](http://blog.lunaweb.fr/wp-content/uploads/2013/02/UX-UI-Infographie.png)
-* [Comprendre la différence en quelques images] (http://blogdummi.fr/infographie/ux-design-comprendre-design-experience-10-images/)
+* [Comprendre la différence en quelques images](http://blogdummi.fr/infographie/ux-design-comprendre-design-experience-10-images/)
 
 #### Exercices à rendre dimanche
-* [Colors] (https://github.com/SimplonSt-Gaudens/jq-colors)
-* [La revanche du quatre-quarts] (https://github.com/SimplonSt-Gaudens/jq-cookie-clicker)
+* [Colors](https://github.com/SimplonSt-Gaudens/jq-colors)
+* [La revanche du quatre-quarts](https://github.com/SimplonSt-Gaudens/jq-cookie-clicker)
 
 ### Lecture
-* [Cycle de vie du dev] (http://maitre-du-monde.fr/talks/master2student.html)  
-* [Et si vous n'aviez pas besoin de jQuery?] (http://youmightnotneedjquery.com/)
-* [L'auto-complétion dans votre terminal!] (http://www.howtogeek.com/195207/use-tab-completion-to-type-commands-faster-on-any-operating-system/)
-* [Marre de saisir vos login/mdp pour github?] (https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/)
-* [Petit récap sur les fonctions javascript] (http://slides.com/rodolphe/javascript-basics-20-21-22-23-64#/)
-* [Du javascript partout] (http://www.javascriptoo.com/)
-* [Encore plus de javascript] (https://alligator.io/)
-* [Et toujours des tutos!] (http://www.tutset.com/)
-* [Awesome!] (https://github.com/sindresorhus/awesome)
+* [Cycle de vie du dev](http://maitre-du-monde.fr/talks/master2student.html)  
+* [Et si vous n'aviez pas besoin de jQuery?](http://youmightnotneedjquery.com/)
+* [L'auto-complétion dans votre terminal!](http://www.howtogeek.com/195207/use-tab-completion-to-type-commands-faster-on-any-operating-system/)
+* [Marre de saisir vos login/mdp pour github?](https://help.github.com/articles/generating-a-new-ssh-key-and-adding-it-to-the-ssh-agent/)
+* [Petit récap sur les fonctions javascript](http://slides.com/rodolphe/javascript-basics-20-21-22-23-64#/)
+* [Du javascript partout](http://www.javascriptoo.com/)
+* [Encore plus de javascript](https://alligator.io/)
+* [Et toujours des tutos!](http://www.tutset.com/)
+* [Awesome!](https://github.com/sindresorhus/awesome)
 
 ### Bonus   
 #### Développez une appli pour gérer votre Pomodoro. 
