@@ -14,7 +14,10 @@ CSS101
 ## Certification
 
 ## Présentations
-
+- 18/04 : IDE
+- 19/04 : Git/Github
+- 20/04 : Agile / Cycle en V
+- 21/04 : Flexbox / CSSGrid
 
 ## Dates
 ### Stage
