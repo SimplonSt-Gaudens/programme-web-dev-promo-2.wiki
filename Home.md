@@ -11,6 +11,8 @@ CSS101
 ### 23/04 minuit 
 - Donut Whole
 - Carte de visite
+- CV
+- One Million Lines
 
 ## Certification
 
