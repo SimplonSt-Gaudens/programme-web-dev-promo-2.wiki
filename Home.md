@@ -6,8 +6,6 @@ ___
 >Si vous le pouvez, envoyez directement un lien vers votre travail en ligne via github pages.
 >Quoi qu'il arrive, exo fait ou pas, fini ou pas, envoyez un mail! 
 
-### 17/04 minuit
-CSS101
 ### 23/04 minuit 
 - Donut Whole
 - Carte de visite
