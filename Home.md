@@ -15,10 +15,17 @@ ___
 ## Certification
 
 ## Présentations
-- 18/04 : IDE
-- 19/04 : Git/Github
-- 20/04 : Agile / Cycle en V
-- 21/04 : Flexbox / CSSGrid
+* Mardi : algorithme
+* Mercredi : pair-programming
+* Jeudi : veille technologique
+* Vendredi : Métiers du web 
+      - Quels sont les métiers du web ?
+       - Quel est la mission principale de chaque métier ?
+       - A quel moment interviennent-ils ?
+       - Sur quelle partie du site internet interviennent-ils ?
+       - Quelles interactions existent entre ces différents métiers ?
+* Lundi : tests unitaires
+
 
 ## Dates
 ### Stage
