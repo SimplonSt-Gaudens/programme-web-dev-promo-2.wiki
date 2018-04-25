@@ -7,11 +7,10 @@ ___
 * Si vous le pouvez, envoyez directement un lien vers votre travail en ligne via github pages ou autre.
 * Quoi qu'il arrive, exo fait ou pas, fini ou pas, envoyez un mail! 
 
-### 23/04 minuit 
-- Donut Whole
-- Carte de visite
-- CV
-- One Million Lines
+### 30/04 minuit 
+- Labyrinthe Scratch
+- Calculatrice
+- Nombre Mystère
 
 ## Certification
 
