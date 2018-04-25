@@ -47,6 +47,7 @@ ___
 
 * [Ressources](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Ressources)
 * [Emprunter des livres en arbre mort sur place](https://docs.google.com/spreadsheets/d/1XLyvNaUFpL06gwviZ_gcGra4o-asw27DyISZPre9MKg/edit?usp=sharing)
+* [Apprendre javascript](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Apprendre-javascript)
 
 # Programme
 ___
