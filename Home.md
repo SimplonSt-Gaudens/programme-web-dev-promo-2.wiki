@@ -11,6 +11,7 @@ ___
 - Labyrinthe Scratch
 - Calculatrice
 - Nombre Mystère
+- Défi Intégration
 
 ## Certification
 
@@ -28,14 +29,10 @@ ___
 
 
 ## Dates
-### Stage
-SOON
-
-### Fin de formation 
-SOON
-
-### Certification
-SOON
+- semaine de vacances la semaine du 15 août,
+- deuxième semaine de vacances la semaine du 3 décembre.
+- stage du 10 décembre au 22 février (11 semaines pour tenir compte des jours fériés voire éventuellement une semaine off pour les fêtes selon les entreprises).
+- Fin de formation le 8 mars 2019
 
 # Dates à retenir
 - [Le 27 avril, libérez votre ordi](https://maisondelavenirstgo.jimdo.com/2018/03/30/l-ordi-libre-des-solutions-gratuites-pour-vos-usages-num%C3%A9riques/)
