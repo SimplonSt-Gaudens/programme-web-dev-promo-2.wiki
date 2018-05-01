@@ -3,6 +3,7 @@ Welcome to the programme-web-dev wiki!
 # Rendu
 ___
 * N'oubliez pas pour chaque rendu de bien mettre [stgau_formateurs@framalistes.org](simplon_stgau_formateurs@framalistes.org) en copie et de déposer le tout sur votre github! 
+* Un exo = un repo!
 * Dans votre mail, indiquez bien l'adresse de CHAQUE repository! 
 * Si vous le pouvez, envoyez directement un lien vers votre travail en ligne via github pages ou autre.
 * Quoi qu'il arrive, exo fait ou pas, fini ou pas, envoyez un mail! 
