@@ -11,7 +11,7 @@ Posez les ordis, on va discuter.
 ### Installation des outils
 Installation des outils nécessaires pour son environnement de travail:
 * [Caddy server](https://caddyserver.com/)
-* [NodeJS](https://nodejs.org/en/)
+* [Node.js](https://nodejs.org/en/)
 * [NPM](https://www.npmjs.com/)
 * [Browser-Sync](https://www.browsersync.io/) 
 
