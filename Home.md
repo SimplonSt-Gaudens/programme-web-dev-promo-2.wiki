@@ -27,6 +27,7 @@ ___
 - 23 mai : Connected Girls, avec Cisco
 - 25-27 mai : Game Jam Saint-Gaudens
 - semaine du 11 juin : heures de code.
+- du 4 au 15 juin : stagiaire (Benjamin).
 
 # Tools
 ___
