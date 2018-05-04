@@ -8,38 +8,25 @@ ___
 * Si vous le pouvez, envoyez directement un lien vers votre travail en ligne via github pages ou autre.
 * Quoi qu'il arrive, exo fait ou pas, fini ou pas, envoyez un mail! 
 
-### 30/04 minuit 
-- Labyrinthe Scratch
-- Calculatrice
-- Nombre Mystère
-- Défi Intégration
-- ToDoList
+### 06/05 minuit 
+- AirBnB x 2
 
 ## Certification
 
 ## Présentations
-* Mardi : algorithme
-* Mercredi : pair-programming
-* Jeudi : veille technologique
-* Vendredi : Métiers du web 
-      - Quels sont les métiers du web ?
-       - Quel est la mission principale de chaque métier ?
-       - A quel moment interviennent-ils ?
-       - Sur quelle partie du site internet interviennent-ils ?
-       - Quelles interactions existent entre ces différents métiers ?
-* Lundi : tests unitaires
 
 
 ## Dates
+- **Lundi 21 juin non-travaillé**,
 - semaine de vacances la semaine du 15 août,
 - deuxième semaine de vacances la semaine du 3 décembre.
 - stage du 10 décembre au 22 février (11 semaines pour tenir compte des jours fériés voire éventuellement une semaine off pour les fêtes selon les entreprises).
 - Fin de formation le 8 mars 2019
 
 # Dates à retenir
-- [Le 27 avril, libérez votre ordi](https://maisondelavenirstgo.jimdo.com/2018/03/30/l-ordi-libre-des-solutions-gratuites-pour-vos-usages-num%C3%A9riques/)
 - 23 mai : Connected Girls, avec Cisco
-- 25-27 mai : Game Jam Saint-Gaudens.
+- 25-27 mai : Game Jam Saint-Gaudens
+- semaine du 11 juin : heures de code.
 
 # Tools
 ___
