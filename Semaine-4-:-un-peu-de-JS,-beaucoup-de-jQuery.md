@@ -50,8 +50,7 @@ Ouvrir la console dév.
 
 ### Exercices
 * [La calculatrice node.js](https://github.com/SimplonSt-Gaudens/calc-node-correction)
-* Le retour du CV
-Reprenez votre CV, complétez-le et profitez d'un framework CSS au choix pour le rendre plus beau.   
+* Le retour du CV : reprenez votre CV, complétez-le et profitez d'un framework CSS au choix pour le rendre plus beau.   
 
 #### Rendez tout ça pour dimanche minuit. 
 
