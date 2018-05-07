@@ -1,4 +1,4 @@
-# Semaine 8
+# Semaine 5
 ## Objectifs 
 * Lâcher un peu Javascript
 * Maîtriser CSSGrid et Flexbox
@@ -11,13 +11,7 @@
 ### Flex
 Introduit avec CSS3, Flex est un outil qui permet enfin de disposer vos éléments comme vous le souhaitez. C'est beau, responsif et pratique. Ne vous étonnez donc pas de trouver des tonnes de documentation, tutoriels et autres sites de référence.   
 
-En groupes de trois à quatre personnes, préparez le meilleur support possible pour faire découvrir Flex et CSS Grid. 
-* Groupe 1 : Carole, Lesly, Gena et Jef.
-* Groupe 2 : Thibault, Cyril, Julien et David.
-* Groupe 3 : Jérôme, Aylmeric et Odile.
-* Groupe 4 : Raphaël, Patrick, Quentin et Kevin. 
-
-**Présentation prévue vendredi après-midi.**
+**Présentation prévue mardi 22 mai matin, rendu pour le 21 mai minuit (lundi c'est férié)**
 
 #### Quelques liens
 * [Des liens, beaucoup de liens](https://github.com/afonsopacifer/awesome-flexbox)
@@ -31,6 +25,26 @@ En groupes de trois à quatre personnes, préparez le meilleur support possible 
 * [Froggy](http://flexboxfroggy.com/)
 * [Flexbox Defense](http://www.flexboxdefense.com/)
 * [Un dernier jeu pour la route](https://www.flexboxgame.com/)
+
+### CSS Grid
+CSS Grid est un module de la spécification CSS permettant de gérer l'alignement, la taille et la position d'éléments.
+
+#### QUelques liens
+* [Grid Garden](http://cssgridgarden.com/)
+* [Specs MDN](https://developer.mozilla.org/fr/docs/Web/CSS/CSS_Grid_Layout)
+* [La spec officielle](https://drafts.csswg.org/css-grid/)
+* [Playground chez Mozilla](https://mozilladevelopers.github.io/playground/css-grid/)
+* [Grid par l'exemple](https://gridbyexample.com/)
+* [Grid en vidéo par Wes Bos](https://cssgrid.io/)
+* [Griddy](http://griddy.io/)
+* [Grid par l'exemple en vidéo](https://www.youtube.com/playlist?list=PLQkVA6z3dFvbnBJetfYDAF3-cG_ubgdZR)
+
+### Consignes
+En groupes de trois à quatre personnes, préparez le meilleur support possible pour faire découvrir Flex et CSS Grid, leurs différences et complémentarités.
+* Comment les utiliser?
+* Avec quels navigateurs?
+* Comment les comparer?
+
 
 ## Mardi
 ### Kata : décomposition en produit de facteurs premiers
