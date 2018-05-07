@@ -76,7 +76,7 @@ Ils sont au nombre de deux :
 - [AdC] un arbre de compétences en ligne.
 Ils reviennent plusieurs fois en cours de formation afin de mettre à profit les nouvelles compétences des apprenants. 
 
-* A rendre pour vendredi soir minuit! *
+> A rendre pour vendredi soir minuit!
 
 #### Répartition
 Les apprenants se répartissent aussi équitablement que possible entre les deux projets. 
