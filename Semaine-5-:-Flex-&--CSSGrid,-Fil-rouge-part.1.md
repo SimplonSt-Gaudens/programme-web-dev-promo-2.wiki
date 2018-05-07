@@ -37,7 +37,7 @@ CSS Grid est un module de la spécification CSS permettant de gérer l'alignemen
 * [Griddy](http://griddy.io/)
 * [Grid par l'exemple en vidéo](https://www.youtube.com/playlist?list=PLQkVA6z3dFvbnBJetfYDAF3-cG_ubgdZR)
 
-### Consignes
+### Flex VS CSS Grid : Consignes
 En groupes de trois à quatre personnes, préparez le meilleur support possible pour faire découvrir Flex et CSS Grid, leurs différences et complémentarités.
 * Comment les utiliser?
 * Avec quels navigateurs?
