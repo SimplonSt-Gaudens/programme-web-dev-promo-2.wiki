@@ -69,7 +69,7 @@ Your goal in this kata is to implement an difference function, which subtracts o
 
 ```difference([1,2,2,2,3],[2]) == [1,3]```
 
-#### Projets fil rouge : 1ère partie
+### Projets fil rouge : 1ère partie
 Ces projets sont conçus pour être utiles aux apprenants. 
 Ils sont au nombre de deux : 
 - [Glossaire] un glossaire en ligne reprenant toutes les notions et termes abordés en cours de formation.
