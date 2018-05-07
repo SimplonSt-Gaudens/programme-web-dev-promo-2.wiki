@@ -69,4 +69,25 @@ Your goal in this kata is to implement an difference function, which subtracts o
 
 ```difference([1,2,2,2,3],[2]) == [1,3]```
 
-## Vendredi
+#### Projets fil rouge : 1ère partie
+Ces projets sont conçus pour être utiles aux apprenants. 
+Ils sont au nombre de deux : 
+- [Glossaire] un glossaire en ligne reprenant toutes les notions et termes abordés en cours de formation.
+- [AdC] un arbre de compétences en ligne.
+Ils reviennent plusieurs fois en cours de formation afin de mettre à profit les nouvelles compétences des apprenants. 
+
+#### Répartition
+Les apprenants se répartissent aussi équitablement que possible entre les deux projets. 
+* Sur l'un d'entre eux, on devrait avoir un groupe de 3 et un groupe 4.
+* Sur l'autre, on aura donc deux groupes de 4.
+
+Les groupes en question vont s'emparer du projet et le porter tout au long de la formation.
+
+#### Objectifs
+* Produire une ébauche du site
+
+#### Livrables 
+* Kanban
+* Point projet quotidien par mail (PPP : produit, prévu, problème)
+* Wireframes au format papier
+* Templates HTML/CSS
