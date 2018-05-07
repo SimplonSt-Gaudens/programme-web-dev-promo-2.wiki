@@ -1,7 +1,7 @@
 # Semaine 5
 ## Objectifs 
 * Lâcher un peu Javascript
-* Maîtriser CSSGrid et Flexbox
+* Maîtriser CSSGrid et Flex
 
 ## Lundi
 ### Correction des exercices rendus
