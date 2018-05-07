@@ -8,8 +8,14 @@ ___
 * Si vous le pouvez, envoyez directement un lien vers votre travail en ligne via github pages ou autre.
 * Quoi qu'il arrive, exo fait ou pas, fini ou pas, envoyez un mail! 
 
-### 06/05 minuit 
-- AirBnB x 2
+### 13/05 minuit 
+- CV V2
+- Calculatrice node.js
+- J'aime les pandas
+- Le bouton magique
+- Formulaire de bienvenue
+- Colors
+- La revanche du quatre-quarts
 
 ## Certification
 
