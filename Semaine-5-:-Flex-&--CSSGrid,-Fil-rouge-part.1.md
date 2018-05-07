@@ -27,7 +27,7 @@ Introduit avec CSS3, Flex est un outil qui permet enfin de disposer vos élémen
 ### CSS Grid
 CSS Grid est un module de la spécification CSS permettant de gérer l'alignement, la taille et la position d'éléments.
 
-#### QUelques liens
+#### Quelques liens
 * [Grid Garden](http://cssgridgarden.com/)
 * [Specs MDN](https://developer.mozilla.org/fr/docs/Web/CSS/CSS_Grid_Layout)
 * [La spec officielle](https://drafts.csswg.org/css-grid/)
