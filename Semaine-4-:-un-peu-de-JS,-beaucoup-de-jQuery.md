@@ -50,20 +50,13 @@ Ouvrir la console dév.
 
 ### Exercices
 * [La calculatrice node.js](https://github.com/SimplonSt-Gaudens/calc-node-correction)
-
-
-#### Rendez tout ça pour dimanche minuit.
-
-### Le retour du CV
+* Le retour du CV
 Reprenez votre CV, complétez-le et profitez d'un framework CSS au choix pour le rendre plus beau.   
 
-#### Rendez-le pour dimanche minuit.  
+#### Rendez tout ça pour dimanche minuit. 
 
 
 ## Mercredi  
-### Point matos   
-### Révisions
-
 ### jQuery, c'est parti!
 > Attention! Au cours de vos explorations pour vous former à jQuery, on vous parlera souvent d'AJAX. Pour l'instant, ne prêtez pas attention à cela. On en parlera plus tard.
 ![Run, you fools!](https://img.buzzfeed.com/buzzfeed-static/static/enhanced/terminal01/2011/4/28/16/enhanced-buzz-28256-1304022880-33.jpg)
@@ -92,6 +85,9 @@ Reprenez votre CV, complétez-le et profitez d'un framework CSS au choix pour le
 * [J'aime les pandas](https://github.com/SimplonSt-Gaudens/love-pandas)
 * [Le bouton magique](https://github.com/SimplonSt-Gaudens/jquery-switcher)
 * [Formulaire de bienvenue](https://github.com/SimplonSt-Gaudens/jq-bienvenue)
+
+### Révisions
+
 
 ## Vendredi
 ### Le moment rassurant
