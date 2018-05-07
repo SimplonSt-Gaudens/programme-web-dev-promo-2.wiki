@@ -11,8 +11,6 @@
 ### Flex
 Introduit avec CSS3, Flex est un outil qui permet enfin de disposer vos éléments comme vous le souhaitez. C'est beau, responsif et pratique. Ne vous étonnez donc pas de trouver des tonnes de documentation, tutoriels et autres sites de référence.   
 
-**Présentation prévue mardi 22 mai matin, rendu pour le 21 mai minuit (lundi c'est férié)**
-
 #### Quelques liens
 * [Des liens, beaucoup de liens](https://github.com/afonsopacifer/awesome-flexbox)
 * [Les patterns](http://www.flexboxpatterns.com/gallery)
@@ -45,6 +43,7 @@ En groupes de trois à quatre personnes, préparez le meilleur support possible 
 * Avec quels navigateurs?
 * Comment les comparer?
 
+**Présentation prévue mardi 22 mai matin, rendu pour le 21 mai minuit (lundi c'est férié)**
 
 ## Mardi
 ### Kata : décomposition en produit de facteurs premiers
