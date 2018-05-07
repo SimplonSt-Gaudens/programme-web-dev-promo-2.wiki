@@ -20,8 +20,6 @@ En groupes de trois à quatre personnes, préparez le meilleur support possible 
 **Présentation prévue vendredi après-midi.**
 
 #### Quelques liens
-* [Comment ça marche?](http://flex.simplon-lyon.fr/)
-* [Cheat sheet](http://www.alsacreations.com/xmedia/tools/flexbox-cheatsheet.pdf)
 * [Des liens, beaucoup de liens](https://github.com/afonsopacifer/awesome-flexbox)
 * [Les patterns](http://www.flexboxpatterns.com/gallery)
 * [Un autre bon moyen de commencer](https://css-tricks.com/snippets/css/a-guide-to-flexbox/)
@@ -30,7 +28,6 @@ En groupes de trois à quatre personnes, préparez le meilleur support possible 
 * [Un dernier guide](http://codepen.io/enxaneta/full/adLPwv/)
 
 #### Apprendre par la pratique
-* [Quelques exercices](http://cyrilvernier.net/teaching/draft/exercices-flexbox.html)
 * [Froggy](http://flexboxfroggy.com/)
 * [Flexbox Defense](http://www.flexboxdefense.com/)
 * [Un dernier jeu pour la route](https://www.flexboxgame.com/)
@@ -60,10 +57,3 @@ Your goal in this kata is to implement an difference function, which subtracts o
 ```difference([1,2,2,2,3],[2]) == [1,3]```
 
 ## Vendredi
-### Restitutions
-* David : les ressources pour la veille technologique
-* Jérôme : l'économie sociale et solidaire
-
-
-### Un petit lien pour la route
-* [MindMapping](https://framindmap.org/c/login)
