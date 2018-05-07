@@ -5,6 +5,11 @@
 * Se faciliter la vie avec jQuery  
 
 ## Lundi
+### Veille de la semaine
+* Mercredi : Materialize (CSS)
+* Vendredi : SEO
+* Lundi prochain : Pug.js
+
 ### Kata
 En Javascript, écrire une fonction “masquer()” telle que : 
 * 1 string en entrée
