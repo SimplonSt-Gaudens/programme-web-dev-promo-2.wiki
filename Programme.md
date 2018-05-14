@@ -3,6 +3,7 @@ Le programme, semaine par semaine.
 * [Pour la prairie (semaine 1 & 2)](https://drive.google.com/drive/folders/16bJsNQ61oFTF0Cm0rZBreBjLa7Y-svpa?usp=sharing)
 * [Semaine 3 : frameworks CSS](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Semaine-3-:-frameworks-CSS)
 * [Semaine 4 : JS + jQuery](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Semaine-4-:-un-peu-de-JS,-beaucoup-de-jQuery)
+* [Semaine 5 : Flex, Grid & Fil rouge](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Semaine-5-:-Flex-&--CSSGrid,-Fil-rouge-part.1)
 ___
 
 ## Transverse
