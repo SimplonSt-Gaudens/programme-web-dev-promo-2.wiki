@@ -2,7 +2,7 @@ Welcome to the programme-web-dev wiki!
 
 # Rendu
 ___
-> * N'oubliez pas pour chaque rendu de bien mettre [stgau_formateurs@framalistes.org](simplon_stgau_formateurs@framalistes.org) en copie et de déposer le tout sur votre github! 
+> * N'oubliez pas pour chaque rendu de bien mettre [stgo_dreamteam@framalistes.org](simplon_stgau_formateurs@framalistes.org) en copie et de déposer le tout sur votre github! 
 > * Si ça ne marche pas : ldevernay@simplon.co & gpailha@simplon.co
 > * Un exo = un repo!
 > * Dans votre mail, indiquez bien l'adresse de CHAQUE repository! 
