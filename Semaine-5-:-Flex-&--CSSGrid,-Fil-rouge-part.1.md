@@ -24,6 +24,12 @@ Introduit avec CSS3, Flex est un outil qui permet enfin de disposer vos élémen
 * [Encore un tuto](https://la-cascade.io/flexbox-guide-complet/)
 * [Un dernier guide](http://codepen.io/enxaneta/full/adLPwv/)
 
+#### Les sites réalisés par la promo 1
+* https://carole1975.github.io/ProjetFlex/
+* https://dilou89.github.io/Flexbox/
+* https://patrick31000.github.io/Pr-sentation-Flexbox/
+* https://julien31210.github.io/Site-Flex/
+
 #### Apprendre par la pratique
 * [Froggy](http://flexboxfroggy.com/)
 * [Flexbox Defense](http://www.flexboxdefense.com/)
