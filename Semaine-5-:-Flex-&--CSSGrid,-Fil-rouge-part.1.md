@@ -7,6 +7,11 @@
 ### Correction des exercices rendus
 
 ### Veille de la semaine
+* Mardi : ARIA (Guillaume)
+* Mercredi : DNS (Clément)
+* Jeudi : Linting en JS
+* Vendredi : Strict mode en JS
+* Lundi prochain : GRDP
 
 ### Flex
 Introduit avec CSS3, Flex est un outil qui permet enfin de disposer vos éléments comme vous le souhaitez. C'est beau, responsif et pratique. Ne vous étonnez donc pas de trouver des tonnes de documentation, tutoriels et autres sites de référence.   
