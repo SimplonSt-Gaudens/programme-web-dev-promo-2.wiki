@@ -12,7 +12,7 @@ ___
 ### 18/05 minuit 
 * Projet Fil Rouge - 1ère partie
 
-### 20/05 minuit
+### 21/05 minuit
 * Projets Flex/Grid
 * Pour ceux qui ne l'ont pas encore fait : un article sur Medium, à partir d'une veille quotidienne déjà effectuée. N'oubliez pas de nous envoyer le lien vers l'article ainsi que votre pseudo sur Medium.
 
