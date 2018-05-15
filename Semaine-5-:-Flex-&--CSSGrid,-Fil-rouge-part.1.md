@@ -54,6 +54,12 @@ En groupes de trois à quatre personnes, préparez le meilleur support possible 
 * Avec quels navigateurs?
 * Comment les comparer?
 
+#### Livrables 
+* Kanban
+* Point projet quotidien par mail (PPP : produit, prévu, problème)
+* Wireframes au format papier
+* Templates HTML/CSS
+
 **Présentation prévue mardi 22 mai matin, rendu pour le 21 mai minuit (lundi c'est férié)**
 
 ## Mardi
