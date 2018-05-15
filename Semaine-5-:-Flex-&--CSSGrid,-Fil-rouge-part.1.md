@@ -114,3 +114,6 @@ Les groupes en question vont s'emparer du projet et le porter tout au long de la
 ### Heures de code
 Dès la semaine prochaine, on attaque les heures de code. 
 Ca se passe par là pour s'y former : https://hourofcode.com/fr/how-to
+
+### Liens utiles
+Il serait peut-être temps de renseigner vos liens utiles (Github, LinkedIn, Medium, CV, etc), non?
