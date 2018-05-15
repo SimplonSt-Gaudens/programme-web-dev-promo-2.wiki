@@ -50,8 +50,8 @@ Chaque semaine :
 * Lundi : correction des exercices, définir les restitutions de la semaine
 * Mardi : kata
 * Mercredi : révisions en livecoding
-* Jeudi : randori + atelier/MasterClass
-* Vendredi : évaluation     
+* Jeudi : randori
+* Vendredi : ça dépend
 
 # Nos apprenants ont un incroyable talent (voire plusieurs)
 ___
