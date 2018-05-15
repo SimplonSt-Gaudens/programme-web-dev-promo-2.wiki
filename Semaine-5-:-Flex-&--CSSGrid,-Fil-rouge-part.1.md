@@ -110,3 +110,7 @@ Les groupes en question vont s'emparer du projet et le porter tout au long de la
 * Point projet quotidien par mail (PPP : produit, prévu, problème)
 * Wireframes au format papier
 * Templates HTML/CSS
+
+### Heures de code
+Dès la semaine prochaine, on attaque les heures de code. 
+Ca se passe par là pour s'y former : https://hourofcode.com/fr/how-to
