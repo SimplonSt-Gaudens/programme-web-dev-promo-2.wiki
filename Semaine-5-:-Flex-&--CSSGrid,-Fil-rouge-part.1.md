@@ -112,8 +112,9 @@ Les groupes en question vont s'emparer du projet et le porter tout au long de la
 * Templates HTML/CSS
 
 ### Heures de code
-Dès la semaine prochaine, on attaque les heures de code. 
-Ca se passe par là pour s'y former : https://hourofcode.com/fr/how-to
+Dès la semaine prochaine, on attaque les heures de code.   
+Ca se passe par là pour s'y former : https://hourofcode.com/fr/how-to   
+[Et vous trouverez tous les documents nécessaires sur le drive.](https://drive.google.com/drive/folders/1GwdtltF2iu4-6xko0pkPVcbAvVRCgO3j?usp=sharing)
 
 ### Liens utiles
 [Il serait peut-être temps de renseigner vos liens utiles (Github, LinkedIn, Medium, CV, etc), non?](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Promo-%232)
