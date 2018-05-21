@@ -65,7 +65,7 @@ Commençons par modéliser un des acteurs objets découverts : la boîte aux let
 ```Javascript
 let bal = {}
 ```
-Voilà on crée un objet en Javascript ! Mais vu d'ici il ne semble pas faire grand chose...
+Voilà on a crée un objet en Javascript ! Mais vu d'ici il ne semble pas faire grand chose...
 A quoi sert notre boîte aux lettres ?
 - A y déposer du courrier
 - A le stocker en attendant qu'on le retire après la dure journée de formation ! 😉 
@@ -80,7 +80,7 @@ let bal = {
     retirerCourrier: function(){...}
 }
 ```
-Mais vous allez dire : "ce n'est pas du Javascript ça ??" Et bien oui et non.. C'est du [Json](http://json.org) (Javascript Objet Notation).
+Mais vous allez dire : "ce n'est pas du Javascript ça ??" Et bien oui et non.. Nous avons utilisé un [littéral initialisateur](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Opérateurs/Initialisateur_objet) au format [Json](http://json.org) (Javascript Objet Notation).
 
 
 
