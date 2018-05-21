@@ -22,7 +22,7 @@ ___
 
 
 ## Dates
-- **Lundi 21 juin non-travaillé**,
+- **Lundi 28 mai non-travaillé**,
 - semaine de vacances la semaine du 15 août,
 - deuxième semaine de vacances la semaine du 3 décembre.
 - stage du 10 décembre au 22 février (11 semaines pour tenir compte des jours fériés voire éventuellement une semaine off pour les fêtes selon les entreprises).
