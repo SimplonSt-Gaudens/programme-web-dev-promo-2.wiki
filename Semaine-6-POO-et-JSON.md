@@ -52,16 +52,22 @@ Définition extraite de [wikipédia](https://fr.wikipedia.org/wiki/Programmation
 >Il consiste en la définition et l'interaction de briques logicielles appelées objets ; un objet représente un concept, une idée ou toute entité du monde physique, comme une voiture, une personne ou encore une page d'un livre. Il possède une structure interne et un comportement, et il sait interagir avec ses pairs. Il s'agit donc de représenter ces objets et leurs relations ; l'interaction entre les objets via leurs relations permet de concevoir et réaliser les fonctionnalités attendues, de mieux résoudre le ou les problèmes. Dès lors, l'étape de modélisation revêt une importance majeure et nécessaire pour la POO. C'est elle qui permet de transcrire les éléments du réel sous forme virtuelle.
 
 #### Un facteur fait sa tournée...
-Vous allez donc découvrir la notion de POO à travers un didacticiel concret se terminant par un exercice.
+Vous allez découvrir la notion de POO à travers un didacticiel concret se terminant par un exercice.
 La question de la POO s'aborde sur deux axes : 
-- La conception : Rechercher une correspondance entre les objets du monde réel (sujet de l'exercice) et les objets à créer dans le programme (le  virtuel). On parle également de design, de modélisation
+- La conception : rechercher une correspondance entre les objets du monde réel (sujet de l'exercice) et les objets à créer dans le programme (le  virtuel). On parle également de design, de modélisation.
 - La technique : création, manipulation des objets dans le code du langage de programmation choisi.
 
 Le facteur fait sa tournée. Comment représenter cette problématique dans du code ?
 Dans un premier temps il faut chercher à identifier les **acteurs** (tous types d'acteurs : personnes, choses, concepts...) et les *actions* qui ont une place importante dans la réalisation de sa tournée c'est à dire sans lesquels la tâche à effectuer ne pourrait être réalisable. 
 Lors de sa tournée le **facteur** *dépose* **les courriers** dans des **boîtes aux lettres**.
 
+Commençons par modéliser un des acteurs objets découverts : la boîte aux lettres
+```Javascript
+let bal = {
+courriers:[] 
+}
 
+```
 
 
  
