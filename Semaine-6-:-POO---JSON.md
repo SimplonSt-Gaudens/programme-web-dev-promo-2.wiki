@@ -59,8 +59,6 @@ Tout le contraire de la vie professionnelle (à laquelle l'éducation nationale 
 
 * Découvrons maintenant les classes (au sens POO = Programmation Orientée Objet). Une classe est un objet qui a des attributs et des méthodes. On utilise des variables pour représenter ses attributs (poids, vitesse) et des fonctions pour modéliser les méthodes (avance()). Pour modéliser une  classe en javascript (et donc caler tout ça), on utilise... une fonction.  
 
-![I quit](https://cdn.meme.am/cache/instances/folder986/58150986.jpg)
-
 * Exemple :    
 
 
