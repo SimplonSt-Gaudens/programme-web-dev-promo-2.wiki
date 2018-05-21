@@ -135,9 +135,7 @@ Tout le contraire de la vie professionnelle (à laquelle l'éducation nationale 
 
 #### Le plein de liens
 * [Introduction sur MDN](https://developer.mozilla.org/fr/docs/Web/JavaScript/Introduction_%C3%A0_JavaScript_orient%C3%A9_objet)
-* [Kingdom of Nouns](http://steve-yegge.blogspot.fr/2006/03/execution-in-kingdom-of-nouns.html)
 * [Grafikart : POO en Js](https://www.grafikart.fr/tutoriels/javascript/poo-javascript-object-466)
-* [Openclassrooms](https://openclassrooms.com/courses/dynamisez-vos-sites-web-avec-javascript/les-objets-5)
 * [Le chapitre POO dans Eloquent Javascript](http://fr.eloquentjavascript.net/chapter8.html)
 * [POO, prototype et Js](http://sebastien-dupire.info/faire-de-la-poo-avec-javascript.html)
 * [Prototypage et héritage](http://blog.xebia.fr/2013/06/10/javascript-retour-aux-bases-constructeur-prototype-et-heritage/)
