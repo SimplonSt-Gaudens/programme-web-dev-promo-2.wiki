@@ -195,8 +195,8 @@ Créez une classe Panier avec :
 
 
 ### Quelques vidéos pour se changer les idées
-* [Les gardiens du nouveau monde] (https://www.youtube.com/watch?v=t5tBsVX5g0g)
-* [Aaron Schwartz] (https://www.youtube.com/watch?v=gpvcc9C8SbM)
+* [Les gardiens du nouveau monde](https://www.youtube.com/watch?v=t5tBsVX5g0g)
+* [Aaron Schwartz](https://www.youtube.com/watch?v=gpvcc9C8SbM)
 
 ### Il est de retour!
 ![Killer tomatoes](https://images-na.ssl-images-amazon.com/images/M/MV5BOTExZmViMGYtNTBiMy00NmJlLThkNmEtOWFiMWVjMmZmOGUxXkEyXkFqcGdeQXVyMTQ2MjQyNDc@._V1_UX182_CR0,0,182,268_AL_.jpg)
@@ -212,9 +212,8 @@ Créez une classe Panier avec :
 
 ## Mercredi
 ### Révisions
-#### [jQuery](http://babylon-design.com/apprendre-et-comprendre-jquery-1-3/)
-#### Le scope en javascript
-
+### Le scope en javascript
+* [JS : the good parts](http://gnab.github.io/js-workshop/#1)
 * [MDN : Scope](https://developer.mozilla.org/en-US/docs/Glossary/Scope)
 * [MDN : Variable](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Statements/var)
 * [MDN : Memory Management](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Memory_Management)
@@ -262,7 +261,6 @@ Créez une classe Panier avec :
 * Ecrivez une fonction minutesTillMidnight(heure), où _heure_ est sous la forme "HH:MM".
 * Cette fonction renvoie le nombre de minutes qui séparent _heure_ de minuit.
 
-### Interlude : JSON
 ### JSON, comment ça marche?
 ![Jason?](http://static1.comicvine.com/uploads/original/13/135089/5440740-9779688409-39705.jpg)
 Non, pas lui.
@@ -286,7 +284,7 @@ Non, pas lui.
 * Et pour l'instant, c'est tout ce dont vous aurez besoin.  
 
 #### Quelques liens pour la forme 
-* [MDN](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Objets_globaux/JSON)
+* [MDN](https://developer.mozilla.org/en-US/docs/Learn/JavaScript/Objects/JSON)
 * [Avec un exemple, c'est plus simple](https://www.mkyong.com/javascript/how-to-access-json-object-in-javascript/)
 
 ### Mise en application
@@ -303,13 +301,6 @@ var diaporama1 = new Diaporama("photos1.txt", "idElementImg" );
 ```
 
 ## Vendredi
-### Show & tell
-* Jérôme : Js Coding Challengers, p5.js
-* Patrick : Angular
-* Julien : TDD
-* Quentin : strict mode en Js
-* Thibault [Guest star] : cloud computing.
-
 ### Ergonomie & accessibilité
 
 * [8 universal web design principles](http://conversionxl.com/8-universal-web-design-principles-you-should-to-know/)
@@ -352,14 +343,8 @@ var diaporama1 = new Diaporama("photos1.txt", "idElementImg" );
 
 [Accessibilité checklist 2](https://checklists.opquast.com/fr/accessibility-second-step/)
 
-### Hop, deux petits outils pour coder proprement
-* [Jasmine](https://jasmine.github.io/)
-* [JsHint :](http://jshint.com/) est disponible en ligne, à télécharger et même sous la forme de plugin pour vos éditeurs de texte préférés.
-
 ### Et quelques liens en bonus
+
 * [S'améliorer avec Js](http://developer.telerik.com/featured/leveling-up-your-javascript/)
 * [Un peu de veille](http://www.scoop.it/u/thao-phan-dinh)
 * [Ce qu'il vous faut pour gérer les dates](https://momentjs.com)
-
-### Heure de code
-Très bientot, vous allez animer des heures de code dans des écoles. [Pour cela, voici déjà un petit lien pour vous familiariser avec ce genre d'atelier.](https://hourofcode.com/fr/how-to) Lisez, essayez et prévoyez le déroulement de votre heure de code.
