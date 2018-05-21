@@ -47,8 +47,18 @@ Tout le contraire de la vie professionnelle (à laquelle l'éducation nationale 
 ### Les bases de Js
 * [Au cas où, on reprend du début.](http://jstherightway.org/)
 
-### Programmation Orientée Objet
-# 
+### Programmation Orientée Objet : 
+Définition extraite de [wikipédia](https://fr.wikipedia.org/wiki/Programmation_orientée_objet) sur la POO
+>Il consiste en la définition et l'interaction de briques logicielles appelées objets ; un objet représente un concept, une idée ou toute entité du monde physique, comme une voiture, une personne ou encore une page d'un livre. Il possède une structure interne et un comportement, et il sait interagir avec ses pairs. Il s'agit donc de représenter ces objets et leurs relations ; l'interaction entre les objets via leurs relations permet de concevoir et réaliser les fonctionnalités attendues, de mieux résoudre le ou les problèmes. Dès lors, l'étape de modélisation revêt une importance majeure et nécessaire pour la POO. C'est elle qui permet de transcrire les éléments du réel sous forme virtuelle.
+
+#### Un facteur fait sa tournée...
+Vous allez donc découvrir la notion de POO à travers un didacticiel concret se terminant par un exercice.
+La question de la POO s'aborde sur deux axes : 
+- La conception : Rechercher une correspondance entre les objets du monde réel (sujet de l'exercice) et les objets à créer dans le programme (le  virtuel). On parle également de design, de modélisation
+- La technique : création, manipulation des objets dans le code
+
+
+ 
 ![POO](http://t1.gstatic.com/images?q=tbn:ANd9GcTIA_mgUb46gZvViMuIZFJYbOUgFQctUk3MSJAD9_sWj0hieRCLLp4-PjA)
 #### Classes
 * Petit rappel : jusque-là tout était simple. Les variables sont des objets. Les fonctions sont des actions. Ex : si je veux un ballon, je définis une variable. Pour taper dedans, je définis une fonction.
