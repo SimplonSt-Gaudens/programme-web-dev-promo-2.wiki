@@ -127,7 +127,7 @@ maison2 = new Habitation("Route de St go");
 ```
 De cette manière lorsque l'on instancie une maison à partir du modèle Habitation cette maison possède une boîte aux lettres.
 
-
+Maintenant que vous savez tout (ou presque) sur la POO il ne vous reste plus qu'à aider le facteur à terminer sa tournée pour vendredi en TDD bien entendu ! 🥇 
 
 
 
