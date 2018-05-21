@@ -46,7 +46,7 @@ Tout le contraire de la vie professionnelle (à laquelle l'éducation nationale 
 ### Restitution de la semaine : Qui? Quoi?
 
 ### Les bases de Js
-* [Au cas où, on reprend du début.] (http://jstherightway.org/)
+* [Au cas où, on reprend du début.](http://jstherightway.org/)
 
 ### Programmation Orientée Objet
 ![POO](http://t1.gstatic.com/images?q=tbn:ANd9GcTIA_mgUb46gZvViMuIZFJYbOUgFQctUk3MSJAD9_sWj0hieRCLLp4-PjA)
