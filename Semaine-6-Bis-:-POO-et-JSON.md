@@ -58,7 +58,7 @@ La question de la POO s'aborde sur deux axes :
 - La technique : création, manipulation des objets dans le code du langage de programmation choisi.
 
 Le facteur fait sa tournée. Comment représenter cette problématique dans du code ?
-Dans un premier temps il faut chercher à identifier les **acteurs** (tous types d'acteurs : personnes, choses, concepts...) et les *actions* qui ont une place importante dans la réalisation de sa tournée c'est à dire sans lesquelles la tâche à effectuer ne pourrait être réalisable. 
+Dans un premier temps il faut chercher à identifier les **acteurs** (tout types d'acteurs : personnes, choses, concepts...) et les *actions* qui ont une place importante dans la réalisation de sa tournée c'est à dire sans lesquelles la tâche à effectuer ne pourrait être réalisable. 
 Lors de sa tournée le **facteur** *dépose* **les courriers** dans des **boîtes aux lettres**.
 
 Commençons par modéliser un des acteurs objets découverts : la boîte aux lettres
