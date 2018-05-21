@@ -81,8 +81,24 @@ let bal = {
 }
 ```
 Mais vous allez dire : "ce n'est pas du Javascript ça ??" Et bien oui et non.. Nous avons utilisé un [littéral initialisateur](https://developer.mozilla.org/fr/docs/Web/JavaScript/Reference/Opérateurs/Initialisateur_objet) au format [Json](http://json.org) (Javascript Objet Notation).
+Ce qu'il faut savoir c'est qu'en Javascript il y a plusieurs façons de créer un objet. Bien que nous utiliserons principalement les initialisateurs voici comment peut également s'écrire l'exemple ci-dessus.
 
+```Javascript
+let bal = new Object();
+bal.courriers = [];
+bal.deposerCourrier = function(courrier){...};
+bal.retirerCourrier = function(){...};
+```
+Vous ferez votre choix entre l'une et l'autre façon d'écrire.
+Comment utilise t-on un objet ? Comment accède t-on a ses propriétés ? Comment appelle t-on ses méthodes ?
+```Javascript
+bal.courriers
+bal.deposerCourrier(courrierx)
+```
+[Utiliser les objets](https://developer.mozilla.org/fr/docs/Web/JavaScript/Guide/Utiliser_les_objets). 
 
+**Premier exercice** : en TDD compléter le code ci-dessus  pour déposer et retirer le courrier de la boîte aux lettres.
+Maintenant que nous avons modélisé notre premier objet, revenons à la conception. Ce n'est pas la boîte aux lettres qui a une adresse, c'est l'habitation. Le **facteur** *dépose* le **courrier** dans la **boîte aux lettres** d'une habitation sise à une adresse.
 
 
 
