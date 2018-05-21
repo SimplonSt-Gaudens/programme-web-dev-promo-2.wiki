@@ -2,10 +2,9 @@
 ## Objectifs 
 * Revoir les bases de Js
 * Aborder la Programmation Orientée Objet
-* Découvrir le webdesign et l'ergonomie
 
 ## Lundi
-### Présentation Paint
+### Présentation Fil Rouge + Flex/Grid
 
 ### Débriefing
 * Travailler en équipe, c'est une vraie compétence :
