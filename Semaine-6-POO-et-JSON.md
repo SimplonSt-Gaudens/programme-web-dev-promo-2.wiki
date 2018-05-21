@@ -63,11 +63,27 @@ Lors de sa tournée le **facteur** *dépose* **les courriers** dans des **boîte
 
 Commençons par modéliser un des acteurs objets découverts : la boîte aux lettres
 ```Javascript
-let bal = {
-courriers:[] 
-}
-
+let bal = {}
 ```
+Voilà on crée un objet en Javascript ! Mais vu d'ici il ne semble pas faire grand chose...
+A quoi sert notre boîte aux lettres ?
+- A y déposer du courrier
+- A le stocker en attendant qu'on le retire après la dure journée de formation ! 😉 
+- Et évidemment à le retirer
+
+Comment cela se représente t-il ?
+
+```Javascript
+let bal = {
+    courriers: [],
+    deposerCourrier: function(courrier){...},
+    retirerCourrier: function(){...}
+}
+```
+Mais vous allez dire : "ce n'est pas du Javascript ça ??" Et bien oui et non.. C'est du [Json](http://json.org) (Javascript Objet Notation).
+
+
+
 
 
  
