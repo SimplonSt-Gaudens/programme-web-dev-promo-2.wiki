@@ -113,8 +113,19 @@ let habitation = {
 Le problème maintenant est que si devons modéliser les maisons d'un village, il faudrait dupliquer 200 fois ce code en changeant l'adresse. Le développeur étant un fénéant devant l'éternel (dixit Laurent 😉 ) il a inventé un système pour créer plus simplement les objets à partir d'un modèle.
 
 ```Javascript
-
+function Habitation(adresse){
+    this.adresse = adresse;
+    this.bal = {
+        courriers: [],
+        deposerCourrier: function(courrier){...},
+        retirerCourrier: function(){...}
+    }
+}
+maison1 = new Habitation("Chemin des développeurs");
+maison2 = new Habitation("Route de St go");
+[...]
 ```
+De cette manière lorsque l'on instancie une maison à partir du modèle Habitation cette maison possède une boîte aux lettres.
 
 
 
