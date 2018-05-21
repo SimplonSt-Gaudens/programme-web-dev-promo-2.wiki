@@ -58,14 +58,14 @@ La question de la POO s'aborde sur deux axes :
 - La technique : création, manipulation des objets dans le code du langage de programmation choisi.
 
 Le facteur fait sa tournée. Comment représenter cette problématique dans du code ?
-Dans un premier temps il faut chercher à identifier les **acteurs** (tous types d'acteurs : personnes, choses, concepts...) et les *actions* qui ont une place importante dans la réalisation de sa tournée c'est à dire sans lesquels la tâche à effectuer ne pourrait être réalisable. 
+Dans un premier temps il faut chercher à identifier les **acteurs** (tous types d'acteurs : personnes, choses, concepts...) et les *actions* qui ont une place importante dans la réalisation de sa tournée c'est à dire sans lesquelles la tâche à effectuer ne pourrait être réalisable. 
 Lors de sa tournée le **facteur** *dépose* **les courriers** dans des **boîtes aux lettres**.
 
 Commençons par modéliser un des acteurs objets découverts : la boîte aux lettres
 ```Javascript
 let bal = {}
 ```
-Voilà on a crée un objet en Javascript ! Mais vu d'ici il ne semble pas faire grand chose...
+Voilà on a créé un objet en Javascript ! Mais vu d'ici il ne semble pas faire grand chose...
 A quoi sert notre boîte aux lettres ?
 - A y déposer du courrier
 - A le stocker en attendant qu'on le retire après la dure journée de formation ! 😉 
@@ -125,7 +125,7 @@ maison1 = new Habitation("Chemin des développeurs");
 maison2 = new Habitation("Route de St go");
 [...]
 ```
-De cette manière lorsque l'on instancie une maison à partir du modèle Habitation cette maison possède une boîte aux lettres.
+De cette manière lorsque l'on instancie une maison à partir du modèle **Habitation** cette maison possède une boîte aux lettres.
 
 Maintenant que vous savez tout (ou presque) sur la POO il ne vous reste plus qu'à aider le facteur à terminer sa tournée pour vendredi en TDD bien entendu ! 🥇 
 
