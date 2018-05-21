@@ -301,7 +301,6 @@ var diaporama1 = new Diaporama("photos1.txt", "idElementImg" );
 ### Ergonomie & accessibilité
 
 * [8 universal web design principles](http://conversionxl.com/8-universal-web-design-principles-you-should-to-know/)
-* [Loi de Hick](http://uxdesign.smashingmagazine.com/2012/02/23/redefining-hicks-law/)
 * [Loi de Fitts](http://glossaire.infowebmaster.fr/loi-de-fitts/)
 
 [:memo: Design principles](http://www.sylvantech.com/~talin/projects/ui_design.html)
@@ -328,7 +327,6 @@ var diaporama1 = new Diaporama("photos1.txt", "idElementImg" );
 ##### Inspiration
 + [Dribbble](https://dribbble.com) : réseau social / portfolio pour designers
 + [Behance](https://www.behance.net) : réseau social / portfolio pour designers ( racheté par Adobe )
-+ [ffffound](http://ffffound.com) : flux d'images diverses
 
 ### UI, Ergonomie, UX
 
