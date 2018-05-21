@@ -40,7 +40,6 @@ Tout le contraire de la vie professionnelle (à laquelle l'éducation nationale 
 
     * [Communication Non Violente (CNV)](http://apprendreaeduquer.fr/972/)
     * [Girafe ou chacal ?](http://www.mieux-apprendre.com/outils/autres-outils/article/chacal-ou-girafe)
-    * [Le langage de la girafe](http://www.krauthammer.com/chfr/articles/entrainez-vous-a-parler-le-langage-de-la-girafe-la-communication-non-violente-cnv)
     * [Wiki CNV](https://fr.wikipedia.org/wiki/Communication_non-violente)
 
 ### Restitution de la semaine : Qui? Quoi?
