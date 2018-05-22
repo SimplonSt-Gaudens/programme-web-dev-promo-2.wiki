@@ -3,7 +3,7 @@
 * Revoir les bases de Js
 * Aborder la Programmation Orientée Objet
 
-## Lundi
+## Mardi
 ### Présentation Fil Rouge + Flex/Grid
 
 ### Débriefing
@@ -175,7 +175,6 @@ Créez une classe Panier avec :
 
 **Bonus :** reprendre cet exemple en ajoutant une classe Viennoiserie qui hérite de la classe Produit en lui ajoutant l'attribut booléen _frais_. 
 
-## Mardi
 ### Kata : développer un nombre
 * Rédigez une fonction expandedForm qui écrive un nombre sous sa forme développée.
 * **Exemple **: 
