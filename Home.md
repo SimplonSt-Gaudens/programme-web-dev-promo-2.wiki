@@ -9,12 +9,14 @@ ___
 > * Si vous le pouvez, envoyez directement un lien vers votre travail en ligne via github pages ou autre.
 > * Quoi qu'il arrive, exo fait ou pas, fini ou pas, envoyez un mail! 
 
-### 18/05 minuit 
-* Projet Fil Rouge - 1ère partie
 
-### 21/05 minuit
-* Projets Flex/Grid
-* Pour ceux qui ne l'ont pas encore fait : un article sur Medium, à partir d'une veille quotidienne déjà effectuée. N'oubliez pas de nous envoyer le lien vers l'article ainsi que votre pseudo sur Medium.
+### 25/05 minuit
+* Facteur
+* Chrono
+* Marchande
+* Pomodoro
+* Diaporama sans POO
+* Diaporama avec POO
 
 ## Certification
 
