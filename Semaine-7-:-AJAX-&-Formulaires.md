@@ -51,7 +51,7 @@ Créer une liste déroulante avec les noms des clients de la base et  lorsque  q
 * [Avant de commencer: tuto en ligne de commande](https://github.com/azat-co/expressworks)
 
 ###### Les consignes
-sur une page, prévoyez les fonctionnalités suivantes : 
+sur une page, prévoyez les fonctionnalités suivantes :   
 **Step 1 : Météo**
 Afficher la météo de Toulouse (température en °C et description). Utilisez une requête vers OpenWeather.
 
