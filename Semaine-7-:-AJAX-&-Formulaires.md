@@ -64,8 +64,8 @@ Récupérer la latitude et la longitude de Saint-Gaudens. Utiliser une requête 
 **Step 4 : Itinéraire**
 Récupérer le temps et la distance d'un itinéraire de Toulouse à St Gaudens. Utiliser une requête vers GoogleMaps API.
 
-**Bonus : Tout-en-un**
-L'utilisateur saisit une ville pour obtenir : 
+**Bonus : Tout-en-un**    
+L'utilisateur saisit une ville pour obtenir :    
 * la météo
 * l'heure
 * la latitude et la longitude
