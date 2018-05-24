@@ -45,7 +45,7 @@
 Créer  un fichier JSON  contenant  des  informations  sur  un client (nom, prénom, âge, profession, email, téléphone etc...) 
 Créer une liste déroulante avec les noms des clients de la base et  lorsque  que  vous  sélectionnez  un  client,  l'ensemble de ses  informations apparaissent plus bas avec AJAX. 
 
-##### API
+##### Trouve ma ville
 * [Avant de commencer : ExpressJs](http://expressjs.com/fr/)
 * [Avant de commencer : ExpressJS sur OC](https://openclassrooms.com/courses/des-applications-ultra-rapides-avec-node-js/le-framework-express-js)
 * [Avant de commencer: tuto en ligne de commande](https://github.com/azat-co/expressworks)
