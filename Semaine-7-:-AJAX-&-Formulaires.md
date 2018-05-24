@@ -51,7 +51,7 @@ Créer une liste déroulante avec les noms des clients de la base et  lorsque  q
 * [Avant de commencer: tuto en ligne de commande](https://github.com/azat-co/expressworks)
 
 ###### Les consignes
-sur une page, prévoyez les fonctionnalités suivantes :   
+Sur une page, prévoyez les fonctionnalités suivantes :   
 **Step 1 : Météo**
 Afficher la météo de Toulouse (température en °C et description). Utilisez une requête vers OpenWeather.
 
@@ -83,9 +83,7 @@ Développez la fonction getMiddle(input_text) :
 * getMiddle("A") renvoie "A"
 
 
-
 ## Mercredi
-
 
 ### On reprend Ajax calmement
 
@@ -203,7 +201,7 @@ requete.send();
 
 ## Mercredi
 ### DRY : Don't Repeat Yourself
-#### Création d'un "template" / *boilerplate* de dossier pour nouveau projet web####
+#### Création d'un "template" / *boilerplate* de dossier pour nouveau projet web
 
 L'idée est de mettre en pratique le principe du **DRY**. Il est nécessaire d'essayer de **repenser et d'améliorer continuellement ses méthodes, outils, organisation...** (  sans non plus y passer tout son temps... :) )
 
