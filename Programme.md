@@ -5,6 +5,7 @@ Le programme, semaine par semaine.
 * [Semaine 4 : JS + jQuery](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Semaine-4-:-un-peu-de-JS,-beaucoup-de-jQuery)
 * [Semaine 5 : Flex, Grid & Fil rouge](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Semaine-5-:-Flex-&--CSSGrid,-Fil-rouge-part.1)
 * [Semaine 6 : POO et JSON](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Semaine-6-:-POO-et-JSON)
+* [Semaine 7 : AJAX & Formulaires](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Semaine-7-:-AJAX-&-Formulaires)
 ___
 
 ## Transverse
