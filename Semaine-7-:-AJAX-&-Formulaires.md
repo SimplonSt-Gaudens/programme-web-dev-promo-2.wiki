@@ -7,10 +7,10 @@
 ### Correction des exercices rendus
 
 ### Veille de la semaine
-* mardi : media-queries,
-* mercredi : les rôles dans une équipe Agile,
-* jeudi : Merise,
-* vendredi : UML.
+* mercredi : media-queries,
+* jeudi : les rôles dans une équipe Agile,
+* vendredi : Merise,
+* lundi : UML.
 
 ### Ajax
 ![C'est du propre](http://scrat.hellocoton.fr/img/classic/avis-ajax-5000-je-nettoie-tout-distribues-gratuitement-13137164.jpg)
