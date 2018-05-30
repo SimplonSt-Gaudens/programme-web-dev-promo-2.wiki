@@ -4,6 +4,10 @@
 * Découvrir des modules indispensables
 * Commencer à découvrir le back avec JS
 
+### Objectif bonus    
+Créez un compte sur codingame et envoyez-le-nous avant dimanche minuit.    
+Vous devez être au moins niveau 3.
+
 ## Lundi
 ### Correction des exos
 ### Veille de la semaine
@@ -34,17 +38,49 @@
 * https://codeburst.io/all-about-node-js-you-wanted-to-know-25f3374e0be7
 * https://writingjavascript.org/development-environments/
 * https://blog.risingstack.com/history-of-node-js/
-* https://medium.freecodecamp.org/before-you-bury-yourself-in-packages-learn-the-node-js-runtime-itself-f9031fbd8b69    
+* https://medium.freecodecamp.org/before-you-bury-yourself-in-packages-learn-the-node-js-runtime-itself-f9031fbd8b69
 
-## Mardi
-### Kata (PHP) 
+### Exercices
+#### Nombre mystère, le retour
+Refaites l'exercice du Nombre Mystère en utilisant Express et sans utiliser Math.random. 
+L'utilisateur dispose d'un champ de saisie pour proposer un nombre. 
+
+#### Chat
+Créez une application permettant à plusieurs personnes de s'échanger des messages.    
+Pour cela, jetez un oeil à Express et Socket.io.    
+En plus de chaque message, afficher le nom de l'utilisateur connecté ainsi que l'heure à laquelle le message a été ajouté.    
+Hébergez votre site sur Heroku pour pouvoir le tester plus facilement.
+
+##### Bonus   
+Un utilisateur peut poster des images, des gifs et des vidéos.
+Utilisez Firebase pour gérer la connexion des utilisateurs.
+Profitez-en aussi pour conserver un historique des messages.
+    
+
+## Mardi 
+### Victor!
+### Prosoluce en guest
 
 ## Mercredi
+### Kata : Mastermind    
+Ecrivez une fonction (mastermind). L'utilisateur va devoir deviner une chaîne de trois lettres générée aléatoirement. Chacune de ces lettres est A, B, C, D ou E. L'utilisateur a droit à trois tentatives. A chaque tentative, on lui renvoie soit :
+
+    ok (l'utilisateur a bien deviné).
+    ko avec le détail pour chaque lettres (Non si la lettre n'est pas dans la chaîne à trouver, presque si elle y est mais pas à l'emplacement indiqué, oui si la lettre indiquée est la bonne).
+
+Exemple L'utilisateur doit deviner la chaîne ABD.
+
+    Premier essai : EAD renvoie [Non, presque, oui]
+    Deuxième essai : ACD renvoie [oui, non, oui]
+    Troisième essai : AAD renvoie [oui, presque, oui] et "perdu" (trois tentatives effectuées). Si l'utilisateur avait saisi ABD, il aurait eu comme message "gagné!".
+
 ### Révisions
 
 ## Jeudi 
-### Randori (PHP)
+### Randori    
+Pas de randori mais jetez un oeil à vendredi.
 
-## Vendredi
-### Présentations
+## Vendredi    
+### Codingame!!!    
+En groupe ou en solo, en fonction de votre avancement pour l'objectif bonus de la semaine.
 
