@@ -4,7 +4,7 @@
 * Consolider les acquis
 
 ## Objectif bonus   
-* Publier un article sur Medium 
+* Publier un article sur Medium (de la veille, ce que vous avez appris pendant la GameJam, etc)
 
 ## Objectif bonus pour Julien
 * Se créer un compte sur Medium et créer un article
