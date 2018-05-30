@@ -3,6 +3,12 @@
 * Continuer sur Javascript
 * Consolider les acquis
 
+## Objectif bonus   
+* Publier un article sur Medium 
+
+## Objectif bonus pour Julien
+* Se créer un compte sur Medium et créer un article
+
 ## Mardi
 ### Correction des exercices rendus
 
