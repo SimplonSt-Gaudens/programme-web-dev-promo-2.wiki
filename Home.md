@@ -10,11 +10,12 @@ ___
 > * Quoi qu'il arrive, exo fait ou pas, fini ou pas, envoyez un mail! 
 
 
-### 25/05 minuit
+### 03/06 minuit
 * Formulaire client
 * Trouve ma ville
 * Gestion d'utilisateurs
 * Blog
+* Medium!!!
 
 ## Certification
 
