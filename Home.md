@@ -11,12 +11,10 @@ ___
 
 
 ### 25/05 minuit
-* Facteur
-* Chrono
-* Marchande
-* Pomodoro
-* Diaporama sans POO
-* Diaporama avec POO
+* Formulaire client
+* Trouve ma ville
+* Gestion d'utilisateurs
+* Blog
 
 ## Certification
 
