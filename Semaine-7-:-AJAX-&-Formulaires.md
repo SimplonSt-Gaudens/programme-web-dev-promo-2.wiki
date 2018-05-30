@@ -199,7 +199,7 @@ requete.open("get", "users.txt", true);
 requete.send();
 ```
 
-## Mercredi
+## Jeudi
 ### DRY : Don't Repeat Yourself
 #### Création d'un "template" / *boilerplate* de dossier pour nouveau projet web
 
