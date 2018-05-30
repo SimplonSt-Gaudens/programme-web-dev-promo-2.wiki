@@ -76,6 +76,11 @@ Exemple L'utilisateur doit deviner la chaîne ABD.
 
 ### Révisions
 
+### Exercices
+#### Super Paint!
+Avec Socket.io et p5.js, créez un Paint collaboratif: plusieurs personnes dessinent en direct et en même temps sur le même support.
+**Travaillez par groupes de 3.**
+
 ## Jeudi 
 ### Randori    
 Pas de randori mais jetez un oeil à vendredi.
