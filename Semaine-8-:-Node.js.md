@@ -14,8 +14,7 @@
 * Lundi : SQL
 
 ### Découverte en autonomie
-[Pourquoi?](
-* https://medium.com/the-node-js-collection/why-the-hell-would-you-use-node-js-4b053b94ab8e)   
+[Pourquoi?](https://medium.com/the-node-js-collection/why-the-hell-would-you-use-node-js-4b053b94ab8e)   
 
 #### Vidéo de présentation
 * https://www.youtube.com/playlist?list=PLVHlCYNvnqYqjnypg2Czw4vVjTL2gB7_e
