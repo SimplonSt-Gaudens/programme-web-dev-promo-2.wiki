@@ -10,7 +10,7 @@
 * Mardi: p5.js
 * Mercredi: backbone.js
 * Jeudi : Taiga
-* Vendredi : ember
+* Vendredi : IIFE
 * Lundi : SQL
 
 ### Découverte en autonomie
@@ -21,6 +21,7 @@
 * https://www.edx.org/course/introduction-node-js-microsoft-dev283x     
 
 #### Tutos 
+* https://openclassrooms.com/courses/des-applications-ultra-rapides-avec-node-js
 * https://github.com/workshopper/learnyounode   
 * https://codeburst.io/node-js-by-example-part-1-668376cd4f96
 * https://codeburst.io/understanding-and-debugging-in-nodejs-fe6d7ab2f362
