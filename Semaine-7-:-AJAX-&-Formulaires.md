@@ -61,21 +61,20 @@ Sur une page, prévoyez les fonctionnalités suivantes :
 **Step 1 : Météo**
 Afficher la météo de Toulouse (température en °C et description). Utilisez une requête vers OpenWeather.
 
-**Step 2 : Heure**
-Afficher l'heure actuelle en France, l'heure de Tokyo et de San Francisco. Utiliser une requête vers TimeApi. Vous pouvez utiliser MomentJS pour rendre la manipulation des dates plus simples.
-
-**Step 3 : Adresse**
+**Step 2 : Adresse**
 Récupérer la latitude et la longitude de Saint-Gaudens. Utiliser une requête vers GoogleMaps Api (pas la peine de clé API si vous ne faites pas bcp de requêtes).
 
-**Step 4 : Itinéraire**
+**Step 3 : Itinéraire**
 Récupérer le temps et la distance d'un itinéraire de Toulouse à St Gaudens. Utiliser une requête vers GoogleMaps API.
 
 **Bonus : Tout-en-un**    
 L'utilisateur saisit une ville pour obtenir :    
-* la météo
+* la mété
 * l'heure
 * la latitude et la longitude
 * le temps et la distance depuis St Gaudens.
+
+**Bonus ultime : affichez l'heure**
 
 ### Kata
 Développez la fonction getMiddle(input_text) : 
