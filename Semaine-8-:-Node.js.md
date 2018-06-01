@@ -45,19 +45,19 @@ Vous devez être au moins niveau 3.
 
 ### Exercices
 #### Nombre mystère, le retour
-Refaites l'exercice du Nombre Mystère en utilisant Express et sans utiliser Math.random. 
+Refaites l'exercice du Nombre Mystère en utilisant Express et sans utiliser Math.random.  
 L'utilisateur dispose d'un champ de saisie pour proposer un nombre. 
 
 #### Chat
 Créez une application permettant à plusieurs personnes de s'échanger des messages.    
 Pour cela, jetez un oeil à Express et Socket.io.    
 En plus de chaque message, afficher le nom de l'utilisateur connecté ainsi que l'heure à laquelle le message a été ajouté.    
-Hébergez votre site sur Heroku pour pouvoir le tester plus facilement.
+Hébergez votre site sur Heroku pour pouvoir le tester plus facilement.   
 
 ##### Bonus   
-Un utilisateur peut poster des images, des gifs et des vidéos.
-Utilisez Firebase pour gérer la connexion des utilisateurs.
-Profitez-en aussi pour conserver un historique des messages.
+* Un utilisateur peut poster des images, des gifs et des vidéos.
+* Utilisez Firebase pour gérer la connexion des utilisateurs.
+* Profitez-en aussi pour conserver un historique des messages.
     
 
 ## Mardi 
@@ -66,16 +66,17 @@ Profitez-en aussi pour conserver un historique des messages.
 
 ## Mercredi
 ### Kata : Mastermind    
-Ecrivez une fonction (mastermind). L'utilisateur va devoir deviner une chaîne de trois lettres générée aléatoirement. Chacune de ces lettres est A, B, C, D ou E. L'utilisateur a droit à trois tentatives. A chaque tentative, on lui renvoie soit :
+Ecrivez une fonction (mastermind).   
+L'utilisateur va devoir deviner une chaîne de trois lettres générée aléatoirement. Chacune de ces lettres est A, B, C, D ou E.   
+L'utilisateur a droit à trois tentatives.   
+* ok (l'utilisateur a bien deviné).
+* ko avec le détail pour chaque lettres (Non si la lettre n'est pas dans la chaîne à trouver, presque si elle y est mais pas à l'emplacement indiqué, oui si la lettre indiquée est la bonne).
 
-    ok (l'utilisateur a bien deviné).
-    ko avec le détail pour chaque lettres (Non si la lettre n'est pas dans la chaîne à trouver, presque si elle y est mais pas à l'emplacement indiqué, oui si la lettre indiquée est la bonne).
-
-Exemple L'utilisateur doit deviner la chaîne ABD.
-
-    Premier essai : EAD renvoie [Non, presque, oui]
-    Deuxième essai : ACD renvoie [oui, non, oui]
-    Troisième essai : AAD renvoie [oui, presque, oui] et "perdu" (trois tentatives effectuées). Si l'utilisateur avait saisi ABD, il aurait eu comme message "gagné!".
+#### Exemple 
+L'utilisateur doit deviner la chaîne ABD.
+* Premier essai : EAD renvoie [Non, presque, oui]
+* Deuxième essai : ACD renvoie [oui, non, oui]
+* Troisième essai : AAD renvoie [oui, presque, oui] et "perdu" (trois tentatives effectuées). Si l'utilisateur avait saisi ABD, il aurait eu comme message "gagné!".
 
 ### Révisions
 
@@ -90,8 +91,6 @@ Pas de randori mais jetez un oeil à vendredi.
 
 ## Vendredi    
 Vos formateurs sont à Toulouse donc vous êtes livrés à vous-mêmes. 
-Pour ceux qui veulent, on vous propose...    
 
-### Codingame!!!    
-En groupe ou en solo, en fonction de votre avancement pour l'objectif bonus de la semaine.
+![On a oublié Kevin!](http://images.mentalfloss.com/sites/default/files/styles/width-constrained-728/public/home_alone2.jpg)
 
