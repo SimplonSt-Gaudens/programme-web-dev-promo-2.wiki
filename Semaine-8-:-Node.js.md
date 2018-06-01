@@ -34,6 +34,9 @@ Vous devez être au moins niveau 3.
 * https://blog.risingstack.com/node-hero-tutorial-getting-started-with-node-js/
 * https://github.com/azat-co/practicalnode
 
+##### Et encore un peu d'Express
+* https://github.com/azat-co/expressworks
+
 #### Théorie 
 * https://codeburst.io/all-about-node-js-you-wanted-to-know-25f3374e0be7
 * https://writingjavascript.org/development-environments/
