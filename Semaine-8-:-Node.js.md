@@ -33,6 +33,7 @@ Vous devez être au moins niveau 3.
 * https://glitch.com/edit/#!/node-beginner?path=README.md:1:0
 * https://blog.risingstack.com/node-hero-tutorial-getting-started-with-node-js/
 * https://github.com/azat-co/practicalnode
+* http://nicholasjohnson.com/node/course/exercises/
 
 ##### Et encore un peu d'Express
 * https://github.com/azat-co/expressworks
