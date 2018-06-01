@@ -82,7 +82,8 @@ L'utilisateur doit deviner la chaîne ABD.
 
 ### Exercices
 #### Super Paint!
-Avec Socket.io et p5.js, créez un Paint collaboratif: plusieurs personnes dessinent en direct et en même temps sur le même support.
+Avec Socket.io et p5.js, créez un Paint collaboratif: plusieurs personnes dessinent en direct et en même temps sur le même support.    
+Un indice s'est glissé quelque part sur cette page, saurez-vous le trouver?
 **Travaillez par groupes de 3.**
 
 ## Jeudi 
@@ -93,4 +94,5 @@ Pas de randori mais jetez un oeil à vendredi.
 Vos formateurs sont à Toulouse donc vous êtes livrés à vous-mêmes. 
 
 ![On a oublié Kevin!](http://images.mentalfloss.com/sites/default/files/styles/width-constrained-728/public/home_alone2.jpg)
+[.](https://www.youtube.com/watch?v=bjULmG8fqc8)
 
