@@ -86,6 +86,10 @@ Avec Socket.io et p5.js, créez un Paint collaboratif: plusieurs personnes dessi
 Pas de randori mais jetez un oeil à vendredi.
 
 ## Vendredi    
+Vos formateurs sont à Toulouse donc vous êtes livrés à vous-mêmes. 
+![](https://gph.is/2bwvuJ6)
+Pour ceux qui veulent, on vous propose...
+
 ### Codingame!!!    
 En groupe ou en solo, en fonction de votre avancement pour l'objectif bonus de la semaine.
 
