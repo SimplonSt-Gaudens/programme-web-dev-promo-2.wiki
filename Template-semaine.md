@@ -6,40 +6,16 @@
 
 ## Lundi
 ### Correction des exos
-### Choisir les présentations de vendredi
+### Veille de la semaine
 
 ## Mardi
-### Kata (PHP) 
+### Kata 
 
 ## Mercredi
 ### Révisions
 
 ## Jeudi 
-### Randori (PHP)
+### Randori
 
 ## Vendredi
-### Présentations
 
-
-## Liens
-### CV/Insertion
-
-### Agile
-
-### PHP
-
-### SQL
-
-### Javascript
-
-### HTML/CSS
-
-### Git
-
-### Game
-
-### Design
-
-### MISC DEV
-
-### MISC
