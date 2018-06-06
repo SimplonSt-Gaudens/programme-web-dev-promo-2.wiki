@@ -55,21 +55,27 @@ Tant pis, c'est reparti!
 
 UML permet de réaliser plusieurs types de diagrammes.
 Concrètement, on en utilise surtout quatre :
-* Diagramme de classes (très proche de la modélisation entité/association) -> modèle objet/BDD
-* Diagramme de cas d'utilisation (qui peut faire quoi?) -> user stories
-* Diagramme de séquence : interactions entre les différents systèmes
-* Diagramme d'activité : enchaînement des écrans
+* Diagramme de classes 
+* Diagramme de cas d'utilisation 
+* Diagramme de séquence
+* Diagramme d'activité
 
 ##### Diagramme de classes  
+> (très proche de la modélisation entité/association) -> modèle objet/BDD   
+
 ![Class](https://camo.githubusercontent.com/98c2c1290a5f5bf66d28bad001da27e1e859c720/687474703a2f2f7374696365662e756e69762d6c656d616e732e66722f6e756d2f766f6c323031302f30332d616c6f6e736f2f696d616765732f7374696365665f323031305f616c6f6e736f5f303330312e6a7067)
 
 ##### Diagramme de cas d'utilisation   
+> (qui peut faire quoi?) -> user stories    
+
 ![Pas class](https://camo.githubusercontent.com/5db6c9d8766f41db2d58a7d94e7a7e4d6712d2c6/687474703a2f2f312e62702e626c6f6773706f742e636f6d2f2d49585147487474356d2d632f554a6b384e6852654861492f4141414141414141476e4d2f3437365448427a736656412f73313630302f72656c6174696f6e2d6361732d7574696c69736174696f6e2e706e67)    
 
 #####  Diagramme de séquence     
+> Interactions entre les différents systèmes
 ![Sequence](https://camo.githubusercontent.com/8dcbf3a90ba9d98c20745c9478db9e43c97d671b/687474703a2f2f7777772e69626d2e636f6d2f737570706f72742f6b6e6f776c6564676563656e7465722f5353365242585f31312e342e322f636f6d2e69626d2e73612e6f6f6d6574686f642e646f632f696d616765732f756d6c73657175656e63656469616772616d2e676966)
 
 ##### Diagramme d'activité    
+> Enchaînement des écrans  
 
 ![Activite](https://camo.githubusercontent.com/d8c9f61c68775c5a4a7c62d79d535a3d29b8c8db/68747470733a2f2f73647a2d75706c6f61642e73332e616d617a6f6e6177732e636f6d2f70726f642f75706c6f61642f6578656d706c652532306469616772253230616374697669742543332541392e706e67)
 
