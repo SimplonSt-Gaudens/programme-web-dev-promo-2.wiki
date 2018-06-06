@@ -13,7 +13,7 @@
 * Jeudi : Les jointures en SQL
 * Lundi : Procédures stockées avec MySQL
 
-### Modèle Entité/Association
+### Modèle Entité/Association (=MCD)
 * Propriété
 * Entité
 * Relation     
