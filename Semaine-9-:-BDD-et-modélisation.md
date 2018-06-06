@@ -9,10 +9,9 @@
 ### La veille de la semaine
 * Lundi : SQL
 * Mardi : IIFE
-* Mercredi : Licences logiciels
-* Jeudi : économie sociale et solidaire
-* Vendredi : Green IT
-* Lundi : Grav
+* Mercredi : ESS
+* Jeudi : Les jointures en SQL
+* Lundi : Procédures stockées avec MySQL
 
 ### Modèle Entité/Association
 * Propriété
@@ -87,8 +86,11 @@ Note : le diagramme d'activité peut se substituer au diagramme de séquence.
 * [Cours en ligne qui pique les yeux](http://uml.free.fr/cours/i-p20.html)
 * [Analyse et conception avec UML](http://www.uml-sysml.org/uml/lanalyse-et-la-conception-architecturale)
 
+##### Indispensable!
+* [Des tonnes d'exemples à partir de cas réels](http://www.vertabelo.com/blog)
+
 ##### Exercice : cinéma (suite)
-Reprenez l'exercice d'hier : modélisez l'application avec UML (diagramme de classes + cas d'utilisation et plus si affinités).
+Avec les mêmes trinômes, reprenez l'exercice d'hier : modélisez l'application avec UML (diagramme de classes + cas d'utilisation et plus si affinités).
 
 ## Mercredi
 ### Bases de données (SQL)
@@ -112,11 +114,41 @@ Attention, impossible de revenir en arrière une fois la requête SQL lancée et
 ![oopsie](https://camo.githubusercontent.com/7025fb66c06e618e9e59489f87d8cba04cc4a4b6/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f413046474362626f6f486531792f67697068792e676966)
 
 ### Ressources  
-* [SQL + JS](https://github.com/SimplonTlse02/prez/blob/master/2017-01_sql-101.pdf)
+* [Prez SQL + JS](https://github.com/SimplonTlse02/prez/blob/master/2017-01_sql-101.pdf)
+* [Comprendre les bases de données](http://www.base-de-donnees.com/)
 * [Requêtes SQL en bref](https://www.syncfusion.com/ebooks/sql_queries_succinctly)
+* [Intro aux BDD](http://www.lsis.org/espinasseb/Supports/BD/IntroBdDetSGBD-4p.pdf)
+* [On reprend tout](http://www.lsis.org/espinasseb/Supports/BD/Rappels-BD%20Relationnelles-4p.pdf)
+* [Développez.com](https://laurent-audibert.developpez.com/Cours-BD/?page=conception-des-bases-de-donnees-modele-a)
+* [OC](https://openclassrooms.com/courses/administrez-vos-bases-de-donnees-avec-mysql)
+* [Introduction aux bases de données](https://www.guru99.com/introduction-to-database-sql.html)
+* [Le même avec SQL](https://www.guru99.com/sql.html)
+* [En vidéo et en français (et en bien habillé)](https://www.youtube.com/watch?v=RyyzW13Y0vg&index=1&list=PLcOmJ-JvAV1c_ypwtELBZ1a6XUmpDnd_3)
+* [Langage SQL](http://www.lsis.org/espinasseb/Supports/BD/LangageSQL-4p.pdf)
+* [Tout MySQL](https://www.techotopia.com/index.php/MySQL_Essentials)
+* [Tuto MySQL](http://www.mysqltutorial.org/)
+* [Un autre tuto MySQL](http://www.dofactory.com/sql/tutorial)
+* [Construire une requête](http://www.webanalytix.fr/quelle-requete-sql-faire/)
+
+#### Cheat sheet
+* [Cheat Sheet SQL](http://www.cheat-sheets.org/sites/sql.su/)
+* [Une autre cheat sheet plus jolie](http://files.zeroturnaround.com/pdf/zt_sql_cheat_sheet.pdf)
+* [Encore une autre](http://cse.unl.edu/~sscott/ShowFiles/SQL/CheatSheet/SQLCheatSheet.html)
+* [SQL en résumé](https://towardsdatascience.com/sql-cheat-sheet-for-interviews-6e5981fa797b)
+
+##### Apprendre en jouant
+* [Zoo](http://sqlzoo.net/wiki/SQL_Tutorial)
+* [Bolt](https://sqlbolt.com/)
+
+#### Outils
+* [DB Fiddle](https://www.db-fiddle.com/)
+* [SQL Pad](http://rickbergfalk.github.io/sqlpad/)
+* [Mysql Workbench(https://www.mysql.com/products/workbench/)  
+* [Quick DBD](https://www.quickdatabasediagrams.com/)
+* [DbNinja](https://www.dbninja.com/)
 
 #### Exercice : cinéma (suite et fin)
-Reprenez l'exercice d'hier et d'avant-hier.
+Avec les mêmes trinômes, reprenez l'exercice d'hier et d'avant-hier. Cette fois, vous avez jusqu'à dimanche minuit, le temps de bien tout digérer.   
 Grâce à vos nouveaux super-pouvoirs de SQL, créez la base de données pour le logiciel du cinéma. 
 On attend de voir les requêtes de création de la base de données. 
 Comment récupérer la liste des clients?
