@@ -91,9 +91,44 @@ Note : le diagramme d'activité peut se substituer au diagramme de séquence.
 Reprenez l'exercice d'hier : modélisez l'application avec UML (diagramme de classes + cas d'utilisation et plus si affinités).
 
 ## Mercredi
+### Bases de données (SQL)
+Jusque-là, pour stocker des données, vous utilisiez JSON, XML et localstorage.
+Voici enfin un outil vraiment fait pour ça : les bases de données!    
+
+![Magie magie](https://camo.githubusercontent.com/5d360714d1b4434ccb114dd166474dcda8e9b3d5/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f4e534f764251643543425a78532f67697068792e676966)  
+
+En résumé, une base de données est généralement propre à une application. Dedans, vous trouverez des tables.
+Chaque table correspond grosso-modo à un type d'objet.
+Dans chaque table vous trouverez
+
+* des colonnes qui correspondent chacune à une propriété de cet objet.
+* des lignes qui correspondent chacune à un objet.
+
+Pour que ce ne soit pas trop le bordel, chaque ligne a une clé qui permet de retrouver facilement un objet. Pour manipuler une base de données, on utilise un langage spécifique : SQL ou l'un de ses dérivés.
+Il en existe d'autres mais ce sont les plus utilisés.
+
+Attention, impossible de revenir en arrière une fois la requête SQL lancée et vous risquez de souvent vous planter au début.    
+
+![oopsie](https://camo.githubusercontent.com/7025fb66c06e618e9e59489f87d8cba04cc4a4b6/68747470733a2f2f6d656469612e67697068792e636f6d2f6d656469612f413046474362626f6f486531792f67697068792e676966)
+
+### Ressources  
+* [SQL + JS](https://github.com/SimplonTlse02/prez/blob/master/2017-01_sql-101.pdf)
+* [Requêtes SQL en bref](https://www.syncfusion.com/ebooks/sql_queries_succinctly)
+
+#### Exercice : cinéma (suite et fin)
+Reprenez l'exercice d'hier et d'avant-hier.
+Grâce à vos nouveaux super-pouvoirs de SQL, créez la base de données pour le logiciel du cinéma. 
+On attend de voir les requêtes de création de la base de données. 
+Comment récupérer la liste des clients?
+Comment récupérer la liste des films?
+Comment récupérer la liste des clients qui ont vu un film donné?
+Comment récupérer la liste des clients qui ont vu un film cette semaine?
+Comment savoir si une salle est pleine?
+
 ### Révisions
 
 ## Jeudi 
 ### Randori
+[Raindrops](https://github.com/simplonco/php-raindrops)
 
 ## Vendredi
