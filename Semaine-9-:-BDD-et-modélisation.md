@@ -34,6 +34,12 @@ On commence quand vous voulez/pouvez.
 #### BONUS 
 Le client s'interroge sur la possibilité de mettre en place un système de carte de fidélité.
 
+### MCD, MLD, WTF?    
+En très résumé : 
+* MCD (Modèle conceptuel de données) = diagramme Entité/Association
+* MLD (Modèle logique de données) = Merise.   
+[Pour passer de l'un à l'autre](http://www.lsis.org/espinasseb/Supports/BD/Rappels-BD%20Relationnelles-4p.pdf)   
+Concrètement, c'est bien de connaître le MLD et de savoir l'obtenir à partir du MCD. Ca peut même être posé en question lors de la certif. Mais dans la pratique vous aurez surtout besoin du MCD et d'UML.   
 
 ## Mardi
 ### Kata   
