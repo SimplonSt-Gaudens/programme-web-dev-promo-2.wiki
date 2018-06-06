@@ -24,14 +24,14 @@
 * [Une autre](http://cui.unige.ch/%7Enerima/modeleEA3.pdf)
 * [Encore une autre](https://perso.liris.cnrs.fr/marc.plantevit/documents/C5ER.pdf)
 
-#### Exercice : cinéma (tchi tcha)
+### Exercice : cinéma (tchi tcha)
 En vue de la mise en place d'un logiciel de réservation de places de cinéma, modélisez en trinômes la base de données attendue grâce au modèle entité-association.   
 
 Le client attend que vous leur présentiez ce que vous avez fait ce soir à partir de 16h. Vous avez 5 min chrono pour y réfléchir puis 5 min chrono pour poser des questions.     
 Après, le client repart et vous vous débrouillez!     
 On commence quand vous voulez/pouvez.     
 
-##### BONUS 
+#### BONUS 
 Le client s'interroge sur la possibilité de mettre en place un système de carte de fidélité.
 
 
@@ -96,7 +96,7 @@ Note : le diagramme d'activité peut se substituer au diagramme de séquence.
 ##### Indispensable!
 * [Des tonnes d'exemples à partir de cas réels](http://www.vertabelo.com/blog)
 
-##### Exercice : cinéma (suite)
+### Exercice : cinéma (suite)
 Avec les mêmes trinômes, reprenez l'exercice d'hier : modélisez l'application avec UML (diagramme de classes + cas d'utilisation et plus si affinités).
 
 ## Mercredi
@@ -150,11 +150,11 @@ Attention, impossible de revenir en arrière une fois la requête SQL lancée et
 #### Outils
 * [DB Fiddle](https://www.db-fiddle.com/)
 * [SQL Pad](http://rickbergfalk.github.io/sqlpad/)
-* [Mysql Workbench(https://www.mysql.com/products/workbench/)  
+* [Mysql Workbench](https://www.mysql.com/products/workbench/)  
 * [Quick DBD](https://www.quickdatabasediagrams.com/)
 * [DbNinja](https://www.dbninja.com/)
 
-#### Exercice : cinéma (suite et fin)
+### Exercice : cinéma (suite et fin)
 Avec les mêmes trinômes, reprenez l'exercice d'hier et d'avant-hier. Cette fois, vous avez jusqu'à dimanche minuit, le temps de bien tout digérer.   
 Grâce à vos nouveaux super-pouvoirs de SQL, créez la base de données pour le logiciel du cinéma. 
 On attend de voir les requêtes de création de la base de données. 
