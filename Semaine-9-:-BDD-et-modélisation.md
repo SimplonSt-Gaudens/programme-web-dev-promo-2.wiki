@@ -25,7 +25,7 @@
 * [Une autre](http://cui.unige.ch/%7Enerima/modeleEA3.pdf)
 * [Encore une autre](https://perso.liris.cnrs.fr/marc.plantevit/documents/C5ER.pdf)
 
-#### Mise en pratique   
+#### Exercice : cinéma (tchi tcha)
 En vue de la mise en place d'un logiciel de réservation de places de cinéma, modélisez en trinômes la base de données attendue grâce au modèle entité-association.   
 
 Le client attend que vous leur présentiez ce que vous avez fait ce soir à partir de 16h. Vous avez 5 min chrono pour y réfléchir puis 5 min chrono pour poser des questions.     
@@ -76,6 +76,19 @@ Concrètement, on en utilise surtout quatre :
 
 Note : le diagramme d'activité peut se substituer au diagramme de séquence. 
 ![Activite>Sequence](https://camo.githubusercontent.com/b3ddb4ad953713f3ad2afea19a42ff9ef5e6f41e/68747470733a2f2f73647a2d75706c6f61642e73332e616d617a6f6e6177732e636f6d2f70726f642f75706c6f61642f7377696d6c616e65732e706e67)
+
+##### Ressources  
+* [Tuto OC](https://openclassrooms.com/courses/debutez-l-analyse-logicielle-avec-uml/uml-c-est-quoi)
+* [Diagrammes de classes](https://fr.slideshare.net/MireilleBF/uml-classes-par-les-exemples)
+* [Encore du diagramme de classes](https://www.ibm.com/developerworks/rational/library/content/RationalEdge/sep04/bell/)
+* [Cas d'utilisation et diagramme de classe (What else?)](https://fr.slideshare.net/naydnabil/uml-cas-dutilisation-35085090)
+* [Cours en ligne](http://www-inf.it-sudparis.eu/cours/CSC4002/EnLigne/Cours/CoursUML/index.html)
+* [Développez.com](https://laurent-audibert.developpez.com/Cours-UML/)
+* [Cours en ligne qui pique les yeux](http://uml.free.fr/cours/i-p20.html)
+* [Analyse et conception avec UML](http://www.uml-sysml.org/uml/lanalyse-et-la-conception-architecturale)
+
+##### Exercice : cinéma (suite)
+Reprenez l'exercice d'hier : modélisez l'application avec UML (diagramme de classes + cas d'utilisation et plus si affinités).
 
 ## Mercredi
 ### Révisions
