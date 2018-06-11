@@ -154,8 +154,8 @@ Les attributs de la table logique deviennent les champs de la table physique. Po
 (schéma exemple table CLIENT)
 
 #### Quelques liens : 
-[Introduction à la méthode Merise](http://www.sousdoues.com/formations/merise/tutoriel-merise-1-introduction-a-la-methode/)
-[Initiation Merise]([Introduction à la méthode Merise](http://www.sousdoues.com/formations/merise/tutoriel-merise-1-introduction-a-la-methode/))
+* [Introduction à la méthode Merise](http://www.sousdoues.com/formations/merise/tutoriel-merise-1-introduction-a-la-methode/)
+* [Initiation Merise]([Introduction à la méthode Merise](http://www.sousdoues.com/formations/merise/tutoriel-merise-1-introduction-a-la-methode/))
 
 
  
