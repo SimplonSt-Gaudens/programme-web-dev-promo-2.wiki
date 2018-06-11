@@ -224,7 +224,9 @@ Note : le diagramme d'activité peut se substituer au diagramme de séquence.
 Avec les mêmes trinômes, reprenez l'exercice d'hier : modélisez l'application avec UML (diagramme de classes + cas d'utilisation et plus si affinités). Présentation jeudi matin.
 Rendu papier.
 
-## Mercredi
+### Révisions
+
+## Jeudi
 ### Bases de données (SQL)
 Jusque-là, pour stocker des données, vous utilisiez JSON, XML et localstorage.
 Voici enfin un outil vraiment fait pour ça : les bases de données!    
@@ -289,10 +291,7 @@ Comment récupérer la liste des clients qui ont vu un film donné?
 Comment récupérer la liste des clients qui ont vu un film cette semaine?
 Comment savoir si une salle est pleine?
 
-### Révisions
-
-## Jeudi 
 ### Randori
 [Raindrops](https://github.com/simplonco/php-raindrops)
 
-## Vendredi
+## Vendredi 
