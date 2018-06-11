@@ -70,7 +70,7 @@ Les données d'un système d'information peuvent être stockées et manipulées 
 Un système de gestion de bases de données (SGBD) est un logiciel qui nous permet de créer, de modifier et d'exploiter des bases de données. Ce système constitue donc notre interface pour accéder aux données.
 
 Utilisateur -----------> SGBD----------->Données (BD)
-#### La méthode d'analyse MERISE
+### La méthode d'analyse MERISE
 MERISE est une méthode d'analyse qui permet d'établir une représentation claire et précise du système d'information.
 Elle est définie en trois parties : 
 
