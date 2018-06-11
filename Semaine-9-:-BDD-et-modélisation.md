@@ -135,8 +135,6 @@ La clé étrangère représente un champ (ou des champs) qui pointe vers la clé
 * Relation avec cardinalitées (x,n) et (x,n) ou x = 0 ou 1
 Il y a création d’une table supplémentaire ayant comme clé primaire une clé composée des identifiants des 2 entités. Lorsque la relation contient des propriétés, celles-ci deviennent attributs de la table supplémentaire. 
 
-schéma exemple (FACTURE, ARTICLE)
-
 ### Modèle physique de données (MPD)
 Le modèle physique de données se base sur un modèle logique de données. Il est composé de tables physiques. Chaque table logique du MLD correspondra à une table physique du MPD.
 
