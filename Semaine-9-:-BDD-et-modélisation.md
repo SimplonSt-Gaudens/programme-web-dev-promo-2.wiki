@@ -88,7 +88,7 @@ Il est représenté par un formalisme qui s’appelle : Modèle physique des don
 
 Ces 3 étapes sont nécessaires pour traduire un système d'information en une base de données :
 
- #### Analyse -----> #### MCD -----> #### MLD -----> #### MPD ------> BD
+ #### Analyse -----> MCD ----->  MLD ----->  MPD ------> BD
 
 
 
