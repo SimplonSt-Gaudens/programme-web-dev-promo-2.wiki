@@ -30,6 +30,7 @@ En vue de la mise en place d'un logiciel de réservation de places de cinéma, m
 Le client attend que vous leur présentiez ce que vous avez fait demain matin. Vous avez 5 min chrono pour y réfléchir puis 5 min chrono pour poser des questions.     
 Après, le client repart et vous vous débrouillez!     
 On commence quand vous voulez/pouvez.     
+Rendu papier.
 
 #### BONUS 
 Le client s'interroge sur la possibilité de mettre en place un système de carte de fidélité.
@@ -105,6 +106,7 @@ Note : le diagramme d'activité peut se substituer au diagramme de séquence.
 
 ### Exercice : cinéma (suite)
 Avec les mêmes trinômes, reprenez l'exercice d'hier : modélisez l'application avec UML (diagramme de classes + cas d'utilisation et plus si affinités). Présentation mercredi matin.
+Rendu papier.
 
 ## Mercredi
 ### Bases de données (SQL)
