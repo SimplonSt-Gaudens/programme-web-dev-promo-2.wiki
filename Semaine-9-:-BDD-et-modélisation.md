@@ -107,8 +107,6 @@ Par exemple, il est nécessaire d'ajouter un code client dans l'entité CLIENT c
 #### Relation :
 Une relation décrit un lien entre deux ou plusieurs entités. Chaque relation possède un nom qui est généralement constitué par un verbe à l'infinitif). Chaque relation a obligatoirement un identifiant, qui est composé par les identifiants des entités auxquelles elle est liée. L'occurence d'une relation est représentée par les occurrences des entités liées à la relation. (Occurrence : CLIENT 1, CLIENT 2... Chacun de ces clients représente une occurrence de l'entité CLIENT). Ce lien est relié par le biais de traits appelés : cardinalités.
 
-(schéma exemple de relation entre un client et une commande)
-
 #### Cardinalités
 Une cardinalité est définie comme ceci : minimum, maximum.
 Les cardinalités les plus répandues sont les suivantes : 0,N ; 1,N ; 0,1 ; 1,1. On peut toutefois tomber sur des règles de gestion imposantes cardinalités avec des valeurs particulières, mais cela reste assez exceptionnel et la présence de ces cardinalités imposera  l'implantation de traitements supplémentaires.
