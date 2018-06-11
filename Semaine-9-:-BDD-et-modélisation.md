@@ -60,13 +60,38 @@ Dans les systèmes d'information nous retrouvons généralement les traitements 
   * Recherche des données
 
 Exemple: Le propriétaire d'une vidéothèque reçoit une livraison de nouvelles cassettes vidéo. Pour chaque cassette vidéo, il lit le titre, le producteur et la durée et sauvegarde ces informations dans la base de données de la vidéothèque. Il a donc utilisé un traitement d'ajout de données afin de transformer les informations entrantes (titre, producteur, durée) en données.
-Merise est une méthode d'analyse qui permet d'établir une représentation claire et précise du système d'information
 
 #### La représentation informatique des données : 
 
 En bref pour reprendre ce que nous a présenté Geoffrey : 
 
 Les données d'un système d'information peuvent être stockées et manipulées à l'aide d'un outil informatique spécialisé dans ce domaine. Actuellement les Systèmes de Gestion de Bases de Données (SGBD, exemples : ORACLE, INFORMIX, DB2, PARADOX, ACCESS, etc...) constituent le type de logiciel le mieux adapté pour informatiser la plupart des systèmes d'information. Sachant que les tables représentent la base de stockage d'une base de données, on peut représenter n'importe quel système d'information par un ensemble de tables dont chacune contient un certain nombre de champs de données.
+Un système de gestion de bases de données (SGBD) est un logiciel qui nous permet de créer, de modifier et d'exploiter des bases de données. Ce système constitue donc notre interface pour accéder aux données.
+
+Utilisateur -----------> SGBD----------->Données (BD)
+#### La méthode d'analyse MERISE
+MERISE est une méthode d'analyse qui permet d'établir une représentation claire et précise du système d'information.
+MERISE est définie en trois parties : 
+
+ * Le niveau conceptuel : 
+Il décrit l'ensemble des données du système d'information, sans tenir compte de l'implémentation informatique de ces données. Il indique la signification des données, représenté par un formalisme qui s’appelle : Modèle conceptuel des données (MCD)
+
+ * Le niveau logique : 
+Il se base sur le modèle conceptuel des données, en prenant en compte l'implémentation du système d'information par un SGBD.
+Ce niveau introduit la notion de tables logiques, et établit la première étape vers la constitution des tables sur un SGBD.
+Il est représenté par un formalisme qui s’appelle : Modèle logique des données (MLD)
+
+ * Le niveau physique : 
+Il fait référence au modèle logique des données.
+C’est à partir de ce niveau que l’on pourra créer la base de données.
+Il est représenté par un formalisme qui s’appelle : Modèle physique des données (MPD)
+
+Ces 3 étapes sont nécessaires pour traduire un système d'information en une base de données :
+
+ #### Analyse -----> #### MCD -----> #### MLD -----> #### MPD ------> BD
+
+
+
 
 
 
