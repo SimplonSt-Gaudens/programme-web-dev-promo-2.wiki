@@ -95,21 +95,23 @@ Ces 3 étapes sont nécessaires pour traduire un système d'information en une b
 
 Le modèle conceptuel de données (MCD) fait référence à tous les objets du système d'information et aux relations entre les objets. Le formalisme utilisé est connu sous le nom de "Schéma Entité-Relation". Il se base autour de 3 concepts principaux, les entités, les relations et les propriétés.
 
-#### Entités : une entité permet de modéliser un ensemble d'objets concrets ou abstraits de caractéristiques comparables.
+#### Entités 
+Une entité permet de modéliser un ensemble d'objets concrets ou abstraits de caractéristiques comparables.
 Une entité est caractérisée  par son nom et ses propriétés. Nom de l'entité  : CLIENT
-#### Propriété : une propriété est une donnée élémentaire d'une entité. Nom, Prénom, Adresse, Code postal, Ville
 
-#### Du singulier au pluriel : 
-Un type d'entité (ou entité-type) est une classe d'entités ayant en commun un ensemble de propriété. Le type d'entité CLIENT symbolise le client-type, lequel a pour propriétés (aussi appeler attributs) son Nom, son Adresse etc. Quant à eux, les clients proprement dits sont les entités, les instances ou encore les occurrences de la classe CLIENT. Tout cela pour dire qu'un nom d'entité-type s'écrit de préférence au singulier : CLIENT Mais pas CLIENTS
 
+#### Propriété 
+Une propriété est une donnée élémentaire d'une entité. Nom, Prénom, Adresse, Code postal, Ville
 Pour faire référence à chaque occurrence d'une entité, l'entité doit être munie d'un identifiant. L'identifiant est composé d'une ou de plusieurs propriétés de l'entité. A chaque valeur de l'identifiant doit correspondre une et une seule occurrence de l'entité.
 Par exemple, il est nécessaire d'ajouter un code client dans l'entité CLIENT car les propriétés existantes ne sont pas nécessairement uniques (ex Nom du client). Le code client permet donc l' unicité du client. La ou les propriétés qui constituent l'identifiant sont soulignées.
 
-#### Relation (ou association) : une relation décrit un lien entre deux ou plusieurs entités. Chaque relation possède un nom qui est généralement constitué par un verve à l'infinitif). Chaque relation a obligatoirement un identifiant, qui est composé par les identifiants des entités auxquelles elle est liée. L'occurence d'une relation est représentée par les occurrences des entités liées à la relation. (Occurrence : CLIENT 1, CLIENT 2... Chacun de ces clients représente une occurrence de l'entité CLIENT). Ce lien est relié par le biais de traits appelés : cardinalités.
+#### Relation :
+Une relation décrit un lien entre deux ou plusieurs entités. Chaque relation possède un nom qui est généralement constitué par un verve à l'infinitif). Chaque relation a obligatoirement un identifiant, qui est composé par les identifiants des entités auxquelles elle est liée. L'occurence d'une relation est représentée par les occurrences des entités liées à la relation. (Occurrence : CLIENT 1, CLIENT 2... Chacun de ces clients représente une occurrence de l'entité CLIENT). Ce lien est relié par le biais de traits appelés : cardinalités.
 
 (schéma exemple de relation entre un client et une commande)
 
-#### Cardinalités : Une cardinalité est définie comme ceci : minimum, maximum
+#### Cardinalités
+Une cardinalité est définie comme ceci : minimum, maximum
 La cardinalité minimale exprime le nombre de fois minimum où une occurrence d'une entité participe à une relation. Cette cardinalité est généralement 0 ou 1.
 * Cardinalité minimale = 0 : Certaines occurrences de l'entité ne participent pas à la relation
 * Cardinalité minimale = 1 : Chaque occurrence de l'entité participe au moins une fois à la relation
