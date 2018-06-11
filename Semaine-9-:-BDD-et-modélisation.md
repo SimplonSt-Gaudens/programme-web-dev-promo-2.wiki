@@ -50,7 +50,8 @@ Output : l'année est-elle bissextile?
 
 ### La méthode Merise
 Le but c'est d'apprendre le concept et non pas de faire une thèse.
-Un système d'information contient des données et les traitements nécessaires pour assimiler et stocker les informations entrantes te produire les informations sortantes.
+#### Le système d'information : 
+Contient des données et les traitements nécessaires pour assimiler et stocker les informations entrantes et produire les informations sortantes.
 Dans les systèmes d'information nous retrouvons généralement les traitements suivants : 
   * Consultation des données
   * Calculs des données
@@ -71,7 +72,7 @@ Un système de gestion de bases de données (SGBD) est un logiciel qui nous perm
 Utilisateur -----------> SGBD----------->Données (BD)
 #### La méthode d'analyse MERISE
 MERISE est une méthode d'analyse qui permet d'établir une représentation claire et précise du système d'information.
-MERISE est définie en trois parties : 
+Elle est définie en trois parties : 
 
  * Le niveau conceptuel : 
 Il décrit l'ensemble des données du système d'information, sans tenir compte de l'implémentation informatique de ces données. Il indique la signification des données, représenté par un formalisme qui s’appelle : Modèle conceptuel des données (MCD)
@@ -98,12 +99,15 @@ Le modèle conceptuel de données (MCD) fait référence à tous les objets du s
 Une entité est caractérisée  par son nom et ses propriétés. Nom de l'entité  : CLIENT
 #### Propriété : une propriété est une donnée élémentaire d'une entité. Nom, Prénom, Adresse, Code postal, Ville
 
-Du singulier au pluriel : Un type d'entité (ou entité-type) est une classe d'entités ayant en commun un ensemble de propriété. Le type d'entité CLIENT symbolise le client-type, lequel a pour propriétés (aussi appeler attributs) son Nom, son Adresse etc. Quant à eux, les clients proprement dits sont les entités, les instances ou encore les occurrences de la classe CLIENT. Tout cela pour dire qu'un nom d'entité-type s'écrit de préférence au singulier : CLIENT Mais pas CLIENTS
+#### Du singulier au pluriel : 
+Un type d'entité (ou entité-type) est une classe d'entités ayant en commun un ensemble de propriété. Le type d'entité CLIENT symbolise le client-type, lequel a pour propriétés (aussi appeler attributs) son Nom, son Adresse etc. Quant à eux, les clients proprement dits sont les entités, les instances ou encore les occurrences de la classe CLIENT. Tout cela pour dire qu'un nom d'entité-type s'écrit de préférence au singulier : CLIENT Mais pas CLIENTS
 
 Pour faire référence à chaque occurrence d'une entité, l'entité doit être munie d'un identifiant. L'identifiant est composé d'une ou de plusieurs propriétés de l'entité. A chaque valeur de l'identifiant doit correspondre une et une seule occurrence de l'entité.
 Par exemple, il est nécessaire d'ajouter un code client dans l'entité CLIENT car les propriétés existantes ne sont pas nécessairement uniques (ex Nom du client). Le code client permet donc l' unicité du client. La ou les propriétés qui constituent l'identifiant sont soulignées.
 
 #### Relation (ou association) : une relation décrit un lien entre deux ou plusieurs entités. Chaque relation possède un nom qui est généralement constitué par un verve à l'infinitif). Chaque relation a obligatoirement un identifiant, qui est composé par les identifiants des entités auxquelles elle est liée. L'occurence d'une relation est représentée par les occurrences des entités liées à la relation. (Occurrence : CLIENT 1, CLIENT 2... Chacun de ces clients représente une occurrence de l'entité CLIENT). Ce lien est relié par le biais de traits appelés : cardinalités.
+
+(schéma exemple de relation entre un client et une commande)
 
 #### Cardinalités : Une cardinalité est définie comme ceci : minimum, maximum
 La cardinalité minimale exprime le nombre de fois minimum où une occurrence d'une entité participe à une relation. Cette cardinalité est généralement 0 ou 1.
@@ -112,6 +116,36 @@ La cardinalité minimale exprime le nombre de fois minimum où une occurrence d'
 La cardinalité maximale exprime le nombre de fois maximum où une occurrence d'une entité participe à une relation. Cette cardinalité vaut souvent 1 ou n, avec n indiquant une valeur >1 mais pas connue.
 * Cardinalité maximale = 1 : Chaque occurrence de l'entité participe au plus une seule fois à la relation.
 * Cardinalité maximale = n : Chaque occurrence de l'entité peut participer plusieurs fois à la relation.
+
+(schéma exemple de quelques occurrences de la relation «OBTENIR»)
+
+### Modèle logique de données (MLD)
+Le modèle logique de données se base sur un modèle conceptuel des données. Il est composé de tables logique reliées entre elles par des flèches.
+
+#### Passage du MCD au MLD
+* Entité : L'entité est transformée en table. Les propriétés de l'entités deviennent les attributs de la table. L'identifiant de l'entité devient la clé primaire de la table.
+Clé primaire : attribut unique
+
+(schéma exemple entité CLIENT)
+
+* Relation avec cardinalitées (x,n) et (x,1) ou x = 0 ou 1
+On copie la clé primaire de la table dont la cardinalité est (x,n) dans la table dont la cardinalité est (x,1). L’attribut est appelé clé étrangère. Les deux tables sont liées par une flèche qui pointe de la table à clé étrangère vers la table qui contient la clé primaire correspondante.
+
+(schéma exemple sur la relation CLIENT, FACTURE) 
+
+* Relation avec cardinalitées (x,n) et (x,n) ou x = 0 ou 1
+Il y a création d’une table supplémentaire ayant comme clé primaire une clé composée des identifiants des 2 entités. Lorsque la relation contient des propriétés, celles-ci deviennent attributs de la table supplémentaire. 
+
+schéma exemple (FACTURE, ARTICLE)
+
+### Modèle physique de données (MPD)
+Le modèle physique de données se base sur un modèle logique de données. Il est composé de tables physiques. Chaque table logique du MLD correspondra à une table physique du MPD.
+
+* Passage du MLD au MPD
+Les attributs de la table logique deviennent les champs de la table physique. Pour chaque champ on indiquera un no, son type et sa longueur.
+
+schéma exemple table CLIENT
+ 
 
 
 
