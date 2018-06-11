@@ -111,7 +111,8 @@ Une relation décrit un lien entre deux ou plusieurs entités. Chaque relation p
 (schéma exemple de relation entre un client et une commande)
 
 #### Cardinalités
-Une cardinalité est définie comme ceci : minimum, maximum
+Une cardinalité est définie comme ceci : minimum, maximum.
+Les cardinalités les plus répandues sont les suivantes : 0,N ; 1,N ; 0,1 ; 1,1. On peut toutefois tomber sur des règles de gestion imposantes cardinalités avec des valeurs particulières, mais cela reste assez exceptionnel et la présence de ces cardinalités imposera  l'implantation de traitements supplémentaires.
 La cardinalité minimale exprime le nombre de fois minimum où une occurrence d'une entité participe à une relation. Cette cardinalité est généralement 0 ou 1.
 * Cardinalité minimale = 0 : Certaines occurrences de l'entité ne participent pas à la relation
 * Cardinalité minimale = 1 : Chaque occurrence de l'entité participe au moins une fois à la relation
@@ -126,12 +127,16 @@ Le modèle logique de données se base sur un modèle conceptuel des données. I
 
 #### Passage du MCD au MLD
 * Entité : L'entité est transformée en table. Les propriétés de l'entités deviennent les attributs de la table. L'identifiant de l'entité devient la clé primaire de la table.
-Clé primaire : attribut unique
+* Clé primaire : attribut unique
 
 (schéma exemple entité CLIENT)
 
 * Relation avec cardinalitées (x,n) et (x,1) ou x = 0 ou 1
 On copie la clé primaire de la table dont la cardinalité est (x,n) dans la table dont la cardinalité est (x,1). L’attribut est appelé clé étrangère. Les deux tables sont liées par une flèche qui pointe de la table à clé étrangère vers la table qui contient la clé primaire correspondante.
+* Clé étrangère : 
+La clé étrangère représente un champ (ou des champs) qui pointe vers la clé primaire d’une autre table. L’objectif de la clé étrangère est d’assurer l’intégrité référentielle des données. En d’autres mots, seules les valeurs devant apparaître dans la base de données sont permises.
+
+
 
 (schéma exemple sur la relation CLIENT, FACTURE) 
 
@@ -146,7 +151,13 @@ Le modèle physique de données se base sur un modèle logique de données. Il e
 * Passage du MLD au MPD
 Les attributs de la table logique deviennent les champs de la table physique. Pour chaque champ on indiquera un no, son type et sa longueur.
 
-schéma exemple table CLIENT
+(schéma exemple table CLIENT)
+
+#### Quelques liens : 
+[Introduction à la méthode Merise](http://www.sousdoues.com/formations/merise/tutoriel-merise-1-introduction-a-la-methode/)
+[Initiation Merise]([Introduction à la méthode Merise](http://www.sousdoues.com/formations/merise/tutoriel-merise-1-introduction-a-la-methode/))
+
+
  
 
 
