@@ -149,7 +149,7 @@ schéma exemple (FACTURE, ARTICLE)
 Le modèle physique de données se base sur un modèle logique de données. Il est composé de tables physiques. Chaque table logique du MLD correspondra à une table physique du MPD.
 
 * Passage du MLD au MPD
-Les attributs de la table logique deviennent les champs de la table physique. Pour chaque champ on indiquera un no, son type et sa longueur.
+Les attributs de la table logique deviennent les champs de la table physique. Pour chaque champ on indiquera un nom, son type et sa longueur.
 
 (schéma exemple table CLIENT)
 
