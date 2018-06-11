@@ -48,7 +48,7 @@ Concrètement, c'est bien de connaître le MLD et de savoir l'obtenir à partir 
 Input : une année.
 Output : l'année est-elle bissextile?
 
-###La méthode Merise
+### La méthode Merise
 Le but c'est d'apprendre le concept et non pas de faire une thèse.
 Un système d'information contient des données et les traitements nécessaires pour assimiler et stocker les informations entrantes te produire les informations sortantes.
 Dans les systèmes d'information nous retrouvons généralement les traitements suivants : 
@@ -62,7 +62,7 @@ Dans les systèmes d'information nous retrouvons généralement les traitements 
 Exemple: Le propriétaire d'une vidéothèque reçoit une livraison de nouvelles cassettes vidéo. Pour chaque cassette vidéo, il lit le titre, le producteur et la durée et sauvegarde ces informations dans la base de données de la vidéothèque. Il a donc utilisé un traitement d'ajout de données afin de transformer les informations entrantes (titre, producteur, durée) en données.
 Merise est une méthode d'analyse qui permet d'établir une représentation claire et précise du système d'information
 
-####La représentation informatique des données : 
+#### La représentation informatique des données : 
 
 En bref pour reprendre ce que nous a présenté Geoffrey : 
 
