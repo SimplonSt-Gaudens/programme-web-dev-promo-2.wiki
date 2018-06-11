@@ -48,6 +48,31 @@ Concrètement, c'est bien de connaître le MLD et de savoir l'obtenir à partir 
 Input : une année.
 Output : l'année est-elle bissextile?
 
+###La méthode Merise
+Le but c'est d'apprendre le concept et non pas de faire une thèse.
+Un système d'information contient des données et les traitements nécessaires pour assimiler et stocker les informations entrantes te produire les informations sortantes.
+Dans les systèmes d'information nous retrouvons généralement les traitements suivants : 
+  * Consultation des données
+  * Calculs des données
+  * Ajout de données
+  * suppression des données
+  * Modification des données
+  * Recherche des données
+
+Exemple: Le propriétaire d'une vidéothèque reçoit une livraison de nouvelles cassettes vidéo. Pour chaque cassette vidéo, il lit le titre, le producteur et la durée et sauvegarde ces informations dans la base de données de la vidéothèque. Il a donc utilisé un traitement d'ajout de données afin de transformer les informations entrantes (titre, producteur, durée) en données.
+Merise est une méthode d'analyse qui permet d'établir une représentation claire et précise du système d'information
+
+####La représentation informatique des données : 
+
+En bref pour reprendre ce que nous a présenté Geoffrey : 
+
+Les données d'un système d'information peuvent être stockées et manipulées à l'aide d'un outil informatique spécialisé dans ce domaine. Actuellement les Systèmes de Gestion de Bases de Données (SGBD, exemples : ORACLE, INFORMIX, DB2, PARADOX, ACCESS, etc...) constituent le type de logiciel le mieux adapté pour informatiser la plupart des systèmes d'information. Sachant que les tables représentent la base de stockage d'une base de données, on peut représenter n'importe quel système d'information par un ensemble de tables dont chacune contient un certain nombre de champs de données.
+
+
+
+
+
+
 ### UML    
 Christopher vous l'a déjà présenté alors c'est bon.
 Non?
