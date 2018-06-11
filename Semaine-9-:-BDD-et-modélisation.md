@@ -120,8 +120,6 @@ La cardinalité maximale exprime le nombre de fois maximum où une occurrence d'
 * Cardinalité maximale = 1 : Chaque occurrence de l'entité participe au plus une seule fois à la relation.
 * Cardinalité maximale = n : Chaque occurrence de l'entité peut participer plusieurs fois à la relation.
 
-(schéma exemple de quelques occurrences de la relation «OBTENIR»)
-
 ### Modèle logique de données (MLD)
 Le modèle logique de données se base sur un modèle conceptuel des données. Il est composé de tables logique reliées entre elles par des flèches.
 
@@ -129,16 +127,10 @@ Le modèle logique de données se base sur un modèle conceptuel des données. I
 * Entité : L'entité est transformée en table. Les propriétés de l'entités deviennent les attributs de la table. L'identifiant de l'entité devient la clé primaire de la table.
 * Clé primaire : attribut unique
 
-(schéma exemple entité CLIENT)
-
 * Relation avec cardinalitées (x,n) et (x,1) ou x = 0 ou 1
 On copie la clé primaire de la table dont la cardinalité est (x,n) dans la table dont la cardinalité est (x,1). L’attribut est appelé clé étrangère. Les deux tables sont liées par une flèche qui pointe de la table à clé étrangère vers la table qui contient la clé primaire correspondante.
 * Clé étrangère : 
 La clé étrangère représente un champ (ou des champs) qui pointe vers la clé primaire d’une autre table. L’objectif de la clé étrangère est d’assurer l’intégrité référentielle des données. En d’autres mots, seules les valeurs devant apparaître dans la base de données sont permises.
-
-
-
-(schéma exemple sur la relation CLIENT, FACTURE) 
 
 * Relation avec cardinalitées (x,n) et (x,n) ou x = 0 ou 1
 Il y a création d’une table supplémentaire ayant comme clé primaire une clé composée des identifiants des 2 entités. Lorsque la relation contient des propriétés, celles-ci deviennent attributs de la table supplémentaire. 
@@ -150,8 +142,6 @@ Le modèle physique de données se base sur un modèle logique de données. Il e
 
 * Passage du MLD au MPD
 Les attributs de la table logique deviennent les champs de la table physique. Pour chaque champ on indiquera un nom, son type et sa longueur.
-
-(schéma exemple table CLIENT)
 
 #### Quelques liens : 
 * [Introduction à la méthode Merise](http://www.sousdoues.com/formations/merise/tutoriel-merise-1-introduction-a-la-methode/)
