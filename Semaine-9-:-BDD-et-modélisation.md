@@ -158,26 +158,12 @@ Les attributs de la table logique deviennent les champs de la table physique. Po
 * [Initiation Merise](http://www.sousdoues.com/formations/merise/tutoriel-merise-1-introduction-a-la-methode/)
 * [Clés étrangères au niveau du MPD et du MLD](http://www.base-de-donnees.com/cle-etrangere/)
 
-
+### Exercice : cinéma (suite)
+Avec les mêmes trinômes, reprenez l'exercice d'hier : modélisez l'application avec Merise. Présentation jeudi matin.
+Rendu papier.
  
 
-
-
-
- 
-
-
-
-
-
-
-
-
-
-
-
-
-
+## Mercredi
 ### UML    
 Christopher vous l'a déjà présenté alors c'est bon.
 Non?
@@ -235,7 +221,7 @@ Note : le diagramme d'activité peut se substituer au diagramme de séquence.
 * [Des tonnes d'exemples à partir de cas réels](http://www.vertabelo.com/blog)
 
 ### Exercice : cinéma (suite)
-Avec les mêmes trinômes, reprenez l'exercice d'hier : modélisez l'application avec UML (diagramme de classes + cas d'utilisation et plus si affinités). Présentation mercredi matin.
+Avec les mêmes trinômes, reprenez l'exercice d'hier : modélisez l'application avec UML (diagramme de classes + cas d'utilisation et plus si affinités). Présentation jeudi matin.
 Rendu papier.
 
 ## Mercredi
