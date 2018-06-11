@@ -27,7 +27,7 @@
 ### Exercice : cinéma (tchi tcha)
 En vue de la mise en place d'un logiciel de réservation de places de cinéma, modélisez en trinômes la base de données attendue grâce au modèle entité-association.   
 
-Le client attend que vous leur présentiez ce que vous avez fait ce soir à partir de 16h. Vous avez 5 min chrono pour y réfléchir puis 5 min chrono pour poser des questions.     
+Le client attend que vous leur présentiez ce que vous avez fait demain matin. Vous avez 5 min chrono pour y réfléchir puis 5 min chrono pour poser des questions.     
 Après, le client repart et vous vous débrouillez!     
 On commence quand vous voulez/pouvez.     
 
@@ -104,7 +104,7 @@ Note : le diagramme d'activité peut se substituer au diagramme de séquence.
 * [Des tonnes d'exemples à partir de cas réels](http://www.vertabelo.com/blog)
 
 ### Exercice : cinéma (suite)
-Avec les mêmes trinômes, reprenez l'exercice d'hier : modélisez l'application avec UML (diagramme de classes + cas d'utilisation et plus si affinités).
+Avec les mêmes trinômes, reprenez l'exercice d'hier : modélisez l'application avec UML (diagramme de classes + cas d'utilisation et plus si affinités). Présentation mercredi matin.
 
 ## Mercredi
 ### Bases de données (SQL)
