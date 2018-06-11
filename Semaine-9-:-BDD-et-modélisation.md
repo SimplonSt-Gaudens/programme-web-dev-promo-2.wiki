@@ -66,7 +66,7 @@ Exemple: Le propriétaire d'une vidéothèque reçoit une livraison de nouvelles
 
 En bref pour reprendre ce que nous a présenté Geoffrey : 
 
-Les données d'un système d'information peuvent être stockées et manipulées à l'aide d'un outil informatique spécialisé dans ce domaine. Actuellement les Systèmes de Gestion de Bases de Données (SGBD, exemples : ORACLE, INFORMIX, DB2, PARADOX, ACCESS, etc...) constituent le type de logiciel le mieux adapté pour informatiser la plupart des systèmes d'information. Sachant que les tables représentent la base de stockage d'une base de données, on peut représenter n'importe quel système d'information par un ensemble de tables dont chacune contient un certain nombre de champs de données.
+Les données d'un système d'information peuvent être stockées et manipulées à l'aide d'un outil informatique spécialisé dans ce domaine. Actuellement les Systèmes de Gestion de Bases de Données (SGBD, exemples : à vous de voir les existants encore aujourd'hui. Oracle et d'autres...) constituent le type de logiciel le mieux adapté pour informatiser la plupart des systèmes d'information. Sachant que les tables représentent la base de stockage d'une base de données, on peut représenter n'importe quel système d'information par un ensemble de tables dont chacune contient un certain nombre de champs de données.
 Un système de gestion de bases de données (SGBD) est un logiciel qui nous permet de créer, de modifier et d'exploiter des bases de données. Ce système constitue donc notre interface pour accéder aux données.
 
 Utilisateur -----------> SGBD----------->Données (BD)
@@ -99,14 +99,13 @@ Le modèle conceptuel de données (MCD) fait référence à tous les objets du s
 Une entité permet de modéliser un ensemble d'objets concrets ou abstraits de caractéristiques comparables.
 Une entité est caractérisée  par son nom et ses propriétés. Nom de l'entité  : CLIENT
 
-
 #### Propriété 
-Une propriété est une donnée élémentaire d'une entité. Nom, Prénom, Adresse, Code postal, Ville
+Une propriété est une donnée élémentaire d'une entité. Nom, Prénom, Adresse, Code postal, Ville.
 Pour faire référence à chaque occurrence d'une entité, l'entité doit être munie d'un identifiant. L'identifiant est composé d'une ou de plusieurs propriétés de l'entité. A chaque valeur de l'identifiant doit correspondre une et une seule occurrence de l'entité.
-Par exemple, il est nécessaire d'ajouter un code client dans l'entité CLIENT car les propriétés existantes ne sont pas nécessairement uniques (ex Nom du client). Le code client permet donc l' unicité du client. La ou les propriétés qui constituent l'identifiant sont soulignées.
+Par exemple, il est nécessaire d'ajouter un code client dans l'entité CLIENT car les propriétés existantes ne sont pas nécessairement uniques (ex Nom du client). Le code client permet donc l'unicité du client. La ou les propriétés qui constituent l'identifiant sont soulignées.
 
 #### Relation :
-Une relation décrit un lien entre deux ou plusieurs entités. Chaque relation possède un nom qui est généralement constitué par un verve à l'infinitif). Chaque relation a obligatoirement un identifiant, qui est composé par les identifiants des entités auxquelles elle est liée. L'occurence d'une relation est représentée par les occurrences des entités liées à la relation. (Occurrence : CLIENT 1, CLIENT 2... Chacun de ces clients représente une occurrence de l'entité CLIENT). Ce lien est relié par le biais de traits appelés : cardinalités.
+Une relation décrit un lien entre deux ou plusieurs entités. Chaque relation possède un nom qui est généralement constitué par un verbe à l'infinitif). Chaque relation a obligatoirement un identifiant, qui est composé par les identifiants des entités auxquelles elle est liée. L'occurence d'une relation est représentée par les occurrences des entités liées à la relation. (Occurrence : CLIENT 1, CLIENT 2... Chacun de ces clients représente une occurrence de l'entité CLIENT). Ce lien est relié par le biais de traits appelés : cardinalités.
 
 (schéma exemple de relation entre un client et une commande)
 
