@@ -10,12 +10,8 @@ ___
 > * Quoi qu'il arrive, exo fait ou pas, fini ou pas, envoyez un mail! 
 
 
-### 03/06 minuit
-* Formulaire client
-* Trouve ma ville
-* Gestion d'utilisateurs
-* Blog
-* Medium!!!
+### 17/06 minuit
+* Cinéma : les requêtes SQL pour créer la base, les tables et récupérer les données demandées.
 
 ## Certification
 
