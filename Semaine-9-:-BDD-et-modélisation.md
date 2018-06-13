@@ -269,12 +269,13 @@ Attention, impossible de revenir en arrière une fois la requête SQL lancée et
 ### Exercice : cinéma (suite et fin)
 Avec les mêmes trinômes, reprenez l'exercice d'hier et d'avant-hier. Cette fois, vous avez jusqu'à dimanche minuit, le temps de bien tout digérer.   
 Grâce à vos nouveaux super-pouvoirs de SQL, créez la base de données pour le logiciel du cinéma. 
-On attend de voir les requêtes de création de la base de données. 
-Comment récupérer la liste des clients?
-Comment récupérer la liste des films?
-Comment récupérer la liste des clients qui ont vu un film donné?
-Comment récupérer la liste des clients qui ont vu un film cette semaine?
-Comment savoir si une salle est pleine?
+On attend de vous les requêtes de création de la base de données.   
+Mais aussi les requêtes suivantes : 
+* Comment récupérer la liste des clients?
+* Comment récupérer la liste des films?
+* Comment récupérer la liste des clients qui ont vu un film donné?
+* Comment récupérer la liste des clients qui ont vu un film cette semaine?
+* Comment savoir si une salle est pleine?
 
 ### Randori
 [Raindrops](https://github.com/simplonco/php-raindrops)
