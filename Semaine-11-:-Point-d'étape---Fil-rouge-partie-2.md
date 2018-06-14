@@ -1,0 +1,39 @@
+# Semaine 11 : Point d'étape + Fil rouge partie 2
+## Objectifs
+* Faire le point sur ce qu'on a appris
+* Produire des outils directement utilisables pour le Fil Rouge
+* Mettre en pratique ce qu'on a appris jusque-là
+
+## Lundi
+### Veille de la semaine
+### Point d'étape : Fullstack JS
+
+## Mardi
+### Kata 
+### Correction des exos
+### Fil rouge
+#### Objectifs
+Chaque utilisateur doit pouvoir alimenter le site et voir ce qui a été saisi par les autres.  
+Le site de chaque groupe doit être accessible en ligne.
+
+Pour le glossaire, chaque utilisateur doit pouvoir poster des liens en rapport avec un terme du glossaire. De plus, chaque utilisateur doit pouvoir voter pour les liens qui lui ont été les plus utiles.  
+
+Pour l'arbre de compétences, chaque compétence du référentiel doit présenter les mots-clés associés. Chaque utilisateur doit pouvoir voter pour appuyer les compétences des autres utilisateurs. 
+
+#### Livrables
+* Backlog
+* Kanban
+* Point projet quotidien par mail
+* Cahier des tests
+* Wireframes
+* Modèle de données
+* Version en ligne du site avec base de données (et identification des utilisateurs).
+
+## Mercredi
+### Révisions
+
+## Jeudi 
+### Randori
+
+## Vendredi
+
