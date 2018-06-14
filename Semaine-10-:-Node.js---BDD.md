@@ -37,8 +37,8 @@ Etre capable de persister des données depuis un applicatif Node.
 ## Livrables
 * Adresse du repo github.
 * Modèles de conception.
-* Hébergement sous Heroku
-A envoyer par mail :  simplon_stgau_formateurs@framalistes.org
+* Requêtes de création des bases/tables utilisées.
+* Version en ligne.
 
 ## DeadLine 
 A rendre avant dimanche minuit
