@@ -1,4 +1,3 @@
-# Semaine 11 : Point d'étape + Fil rouge partie 2
 ## Objectifs
 * Faire le point sur ce qu'on a appris
 * Produire des outils directement utilisables pour le Fil Rouge
@@ -7,6 +6,7 @@
 ## Lundi
 ### Veille de la semaine
 ### Point d'étape : Fullstack JS
+[C'est parti!](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Point-d'%C3%A9tape-1-:-Fullstack-JS)
 
 ## Mardi
 ### Kata 
