@@ -12,6 +12,8 @@
 ### Kata 
 ### Correction des exos
 ### Fil rouge
+Reprendre les groupes déjà mis en place sur ces projets.
+
 #### Objectifs
 Chaque utilisateur doit pouvoir alimenter le site et voir ce qui a été saisi par les autres.  
 Le site de chaque groupe doit être accessible en ligne.
@@ -28,6 +30,7 @@ Pour l'arbre de compétences, chaque compétence du référentiel doit présente
 * Wireframes
 * Modèle de données
 * Version en ligne du site avec base de données (et identification des utilisateurs).
+#### Rendu avant dimanche minuit.
 
 ## Mercredi
 ### Révisions
