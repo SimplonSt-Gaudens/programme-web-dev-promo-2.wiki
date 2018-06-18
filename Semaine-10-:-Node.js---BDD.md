@@ -70,7 +70,12 @@ Réaliser un applicatif node qui permet de gérer un blog :
 ### Lundi
 #### Stand Up (15 min.)
 #### Présentation du projet de la semaine
-#### Choisir les présentations de vendredi
+#### Veille
+* Mercredi : procédures stockées en SQL
+* Jeudi : OWASP
+* Vendredi : bcrypt
+* Lundi : cryptographie
+
 #### Brainstorming (10 min.)
 Qu'est-ce qu'une BDD ? à quoi sert-elle ? Il y a t-il différentes catégories de Bdd ? pourquoi ? et selon vous pourquoi vous fait-on travailler sur trois BDD différentes ?
 #### Etape du jour : Connexion à une des trois Bdd
