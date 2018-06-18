@@ -71,7 +71,7 @@ Réaliser un applicatif node qui permet de gérer un blog :
 #### Stand Up (15 min.)
 #### Présentation du projet de la semaine
 #### Veille
-* Mercredi : procédures stockées en SQL (Clément)
+* Mercredi : procédures stockées en MySQL (Clément)
 * Jeudi : OWASP (David)
 * Vendredi : bcrypt (Rachid)
 * Lundi : cryptographie (Sandrine)
