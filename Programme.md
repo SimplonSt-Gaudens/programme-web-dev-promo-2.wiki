@@ -8,6 +8,7 @@ Le programme, semaine par semaine.
 * [Semaine 7 : AJAX & Formulaires](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Semaine-7-:-AJAX-&-Formulaires)
 * [Semaine 8 : Node.js](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Semaine-8-:-Node.js)
 * [Semaine 9 : BDD et modélisation](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Semaine-9-:-BDD-et-mod%C3%A9lisation)
+* [Semaine 10 : Node.js et BDD](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Semaine-10-:-Node.js---BDD)
 ___
 
 ## Transverse
