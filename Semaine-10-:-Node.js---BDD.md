@@ -40,6 +40,11 @@ Etre capable de persister des données depuis un applicatif Node.
 * Requêtes de création des bases/tables utilisées.
 * Version en ligne.
 
+## Groupes
+SimonD, SimonR, Marion, Christopher et Vanessa. 
+Philippe, Geoffrey, Guillaume, David et Rachid.
+Clément, Valentin, Julien, Sandrine et Edmond.
+
 ## DeadLine 
 A rendre avant dimanche minuit
 
