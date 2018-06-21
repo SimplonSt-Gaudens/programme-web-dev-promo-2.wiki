@@ -10,9 +10,8 @@ ___
 > * Quoi qu'il arrive, exo fait ou pas, fini ou pas, envoyez un mail! 
 
 
-### 17/06 minuit
-* Cinéma : les requêtes SQL pour créer la base, les tables et récupérer les données demandées.
-* Dans [le drive de votre promo](https://drive.google.com/drive/folders/16bJsNQ61oFTF0Cm0rZBreBjLa7Y-svpa?usp=sharing), renseigner toutes les présentations que vous avez déjà effectuées, avec le lien vers les présentations réalisées pour l'occasion.
+### 24/06 minuit
+* Node et BDD 
 
 ## Certification
 
