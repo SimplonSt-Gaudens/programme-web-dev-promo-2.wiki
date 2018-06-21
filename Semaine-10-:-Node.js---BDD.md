@@ -41,9 +41,9 @@ Etre capable de persister des données depuis un applicatif Node.
 * Version en ligne.
 
 ## Groupes
-SimonD, SimonR, Marion, Christopher et Vanessa. 
-Philippe, Geoffrey, Guillaume, David et Rachid.
-Clément, Valentin, Julien, Sandrine et Edmond.
+* SimonD, SimonR, Marion, Christopher et Vanessa. 
+* Philippe, Geoffrey, Guillaume, David et Rachid.
+* Clément, Valentin, Julien, Sandrine et Edmond.
 
 ## DeadLine 
 A rendre avant dimanche minuit
@@ -79,7 +79,7 @@ Réaliser un applicatif node qui permet de gérer un blog :
 * Mercredi : procédures stockées en MySQL (Clément)
 * Jeudi : OWASP (David)
 * Vendredi : bcrypt (Rachid)
-* Lundi : cryptographie (Sandrine)
+* Mardi : cryptographie (Sandrine)
 
 #### Brainstorming (10 min.)
 Qu'est-ce qu'une BDD ? à quoi sert-elle ? Il y a t-il différentes catégories de Bdd ? pourquoi ? et selon vous pourquoi vous fait-on travailler sur trois BDD différentes ?
