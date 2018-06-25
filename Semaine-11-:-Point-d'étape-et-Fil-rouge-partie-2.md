@@ -5,6 +5,12 @@
 
 ## Lundi
 ### Veille de la semaine
+* Mardi : crypto (pas le chien de Superman)
+* Mercredi : CMS
+* Jeudi : W3C
+* Vendredi : ANSSI
+* Lundi prochain : WCAG
+
 ### Point d'étape : Fullstack JS
 [C'est parti!](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Point-d'%C3%A9tape-1-:-Fullstack-JS)
 
