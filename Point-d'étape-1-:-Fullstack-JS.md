@@ -38,4 +38,4 @@ Pas de panique :
 * Version en ligne
 * Repo github avec commits fréquents
 
-## Rendu avant ce soir 17h!
+## Rendu par mail avant ce soir 17h!
