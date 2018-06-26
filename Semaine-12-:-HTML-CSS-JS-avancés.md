@@ -5,8 +5,13 @@
 * Avoir tous les outils en main avant les projets pédagogiques
 
 ## Lundi 
-### Présentation des projets
-### Choisir les présentations de vendredi
+### Veille
+* Mardi : Green IT
+* Mercredi : Meteor
+* Jeudi : e-commerce
+* Vendredi : sujet au choix
+* Lundi : http://semver.org/
+
 ### Bref retour sur HTML/CSS
 * [Couleurs en CSS](http://www.quackit.com/css/css_color_codes.cfm)
 * [HTML/CSS avancé](http://learn.shayhowe.com/advanced-html-css/)
