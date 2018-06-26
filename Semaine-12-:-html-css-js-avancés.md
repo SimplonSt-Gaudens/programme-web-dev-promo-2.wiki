@@ -83,8 +83,8 @@ Pour ceux qui voudraient aller plus loin, [PostCSS](http://davidtheclark.com/its
 
 
 ## Mardi
-### Kata  
-Créez une fonction qui renvoie, à partir d'une chaîne de caractères, le nombre de voyelles (a,e,i,o,u,y) que celle-ci contient.
+### Kata : chiffre de César (partie 2)
+A partir d'un message chiffré, comment deviner le chiffrement et le message d'origine?
 
 ### Gulp
 Gulp est un task runner : il permet d'automatiser les tâches d'un projet (lancer le server, minifier les CSS, renommer ou déplacer des fichiers, etc). Du coup, c'est indispensable pour prolonger le principe du DRY déjà vu précédemment.   
