@@ -15,7 +15,7 @@
 [C'est parti!](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Point-d'%C3%A9tape-1-:-Fullstack-JS)
 
 ## Mardi
-### Kata 
+### Kata : tables de multiplication
 ### Correction des exos
 ### Fil rouge
 Reprendre les groupes déjà mis en place sur ces projets.
@@ -42,7 +42,11 @@ Pour l'arbre de compétences, chaque compétence du référentiel doit présente
 ### Révisions
 
 ## Jeudi 
-### Randori
+### Randori : le chiffre de César
+[Le principe](http://www.nymphomath.ch/crypto/cesar/index.html)
+Créez une fonction qui chiffre un message. 
+En entrée : le message et le chiffrement (entre 1 et 25).
+En sortie : le message chiffré.
 
 ## Vendredi
 
