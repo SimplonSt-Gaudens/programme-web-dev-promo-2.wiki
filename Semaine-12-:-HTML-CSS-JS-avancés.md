@@ -192,7 +192,18 @@ Et voilà!
         var greetAYoungster = greet.bind (null, "", 16);
         greetAYoungster ("Alex"); // "Hey, Alex."​
         greetAYoungster ("Emma Waterloo"); // "Hey, Emma Waterloo."​    
-```   
+```        
+
+Autre exemple :    
+```
+function cypher(add, mult, x){
+  return mult*x + add;
+}
+
+var cypherDelta = cypher.bind(null, 3, 2);
+
+cypherDelta(10); //23
+```
 
 ##### Emprunter une fonction   
 Marre de ces objets JSON qui ressemblent à des Array mais pas assez pour leur appliquer les fonctions propres aux Arrays?
