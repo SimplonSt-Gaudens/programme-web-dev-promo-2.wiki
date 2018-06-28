@@ -274,7 +274,6 @@ function decrypter(encryptedText, n)
 ## Vendredi
 
 ## Liens  
-(en gras, celui qu'il faut lire absolument)
 
 ### Bonnes pratiques pour dev  
 * [Bonnes pratiques](http://isobar-idev.github.io/code-standards/)
@@ -289,8 +288,6 @@ function decrypter(encryptedText, n)
 * [Histoire du web design](https://resilientwebdesign.com)
 
 ### Miscellaneous [others]
-* [Il n'y a pas d'âge pour commencer à coder](https://belitsoft.com/php-development-services/its-not-too-late-become-software-developer-after-age-35-40-or-50-top-10-true-great-success-stories)
-* **[Apprendre à rendre des exercices pas finis](https://medium.com/desk-of-van-schneider/perfectionism-killed-my-productivity-b9240aec5d2f#.67a04ci5u)**
 * [Reconnaître un bon développeur : pas évident](https://blog.professorbeekums.com/2017/01/how-do-you-know-developer-is-doing-good.html)
 * [Envie d'ajouter une certif google sur le CV? (au menu : digital marketing, SEO et autres bonnes choses qui vous seront utiles)](https://digitalactive.withgoogle.com/)
 
