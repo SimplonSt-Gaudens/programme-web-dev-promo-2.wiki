@@ -55,7 +55,6 @@ Et, quitte à faire, laissez-le carrément surveiller le dossier où vous écriv
 #### Compass   
 Et le mieux, dans tout ça, c'est qu'il existe un framework pour faire le boulot (et surtout les mixins) à notre place. En plus, Compass dispose de son propre reset.   
 * [Compass : un framework SASS](http://compass-style.org/)
-* [Compass inclut notamment Blueprint](https://blueprintcss.io/)
 * [SASS et Compass, comment ça marche?](https://code.tutsplus.com/tutorials/using-compass-and-sass-for-css-in-your-next-project--net-6520)
 
 Et des frameworks comme ça, il y en a plusieurs : 
