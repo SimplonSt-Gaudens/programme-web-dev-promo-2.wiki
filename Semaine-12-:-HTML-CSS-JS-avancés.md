@@ -38,19 +38,19 @@ Et, quitte à faire, laissez-le carrément surveiller le dossier où vous écriv
 #### Mais concrètement, à quoi ça sert?!
 * Emploi de variables   
 
-![variables](http://blogdummi.fr/wp-content/uploads/2015/05/Capture-d%E2%80%99%C3%A9cran-2015-05-15-%C3%A0-19.29.57-300x165.png)
+[variables](http://blogdummi.fr/wp-content/uploads/2015/05/Capture-d%E2%80%99%C3%A9cran-2015-05-15-%C3%A0-19.29.57-300x165.png)
 
 * Nesting   
 
-![nesting](http://blogdummi.fr/wp-content/uploads/2015/05/Capture-d%E2%80%99%C3%A9cran-2015-05-15-%C3%A0-19.33.14-300x217.png)
+[nesting](http://blogdummi.fr/wp-content/uploads/2015/05/Capture-d%E2%80%99%C3%A9cran-2015-05-15-%C3%A0-19.33.14-300x217.png)
 
 * Fichiers partiels   
 
-![partials](http://blogdummi.fr/wp-content/uploads/2015/05/Capture-d%E2%80%99%C3%A9cran-2015-05-15-%C3%A0-19.35.16-146x300.png)
+[partials](http://blogdummi.fr/wp-content/uploads/2015/05/Capture-d%E2%80%99%C3%A9cran-2015-05-15-%C3%A0-19.35.16-146x300.png)
 
 * Extensions de classes   
 
-![extends](http://blogdummi.fr/wp-content/uploads/2015/05/Capture-d%E2%80%99%C3%A9cran-2015-05-15-%C3%A0-19.39.34-300x293.png)
+[extends](http://blogdummi.fr/wp-content/uploads/2015/05/Capture-d%E2%80%99%C3%A9cran-2015-05-15-%C3%A0-19.39.34-300x293.png)
 
 * Mixins   
 
