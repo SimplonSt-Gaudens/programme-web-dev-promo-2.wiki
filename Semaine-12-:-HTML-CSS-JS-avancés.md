@@ -236,7 +236,6 @@ Et c'est parti!
 * [apply](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/apply)
 * [call](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Function/call)
 * [Tout ça c'est bien joli mais reprenons](http://javascriptissexy.com/javascript-apply-call-and-bind-methods-are-essential-for-javascript-professionals/)
-* [Mais si, voyons](https://alexperry.io/personal/2016/04/03/How-to-use-apply-bind-and-call.html)
 
 ## Jeudi
 ### Randori 
