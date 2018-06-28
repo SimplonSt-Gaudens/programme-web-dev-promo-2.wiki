@@ -43,7 +43,7 @@ Pour l'arbre de compétences, chaque compétence du référentiel doit présente
 
 ## Jeudi 
 ### Randori : le chiffre de César      
-[Le principe](http://www.nymphomath.ch/crypto/cesar/index.html)     
+[Le principe](https://www.dcode.fr/chiffre-cesar)     
 Créez une fonction qui chiffre un message.     
 En entrée : le message et le chiffrement (entre 1 et 25).     
 En sortie : le message chiffré.      
