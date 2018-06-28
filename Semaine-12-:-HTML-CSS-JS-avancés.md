@@ -272,11 +272,6 @@ function decrypter(encryptedText, n)
 * Pour chacun des utilisateurs, la couleur de la police change après connexion. La couleur choisie pour chaque utilisateur est spécifiée dans le fichier users.json. 
 
 ## Vendredi
-### Présentations
-* Gena : les salons de l'emploi en Haute-Garonne
-* Carole : backbone.js
-* David : CRM Grav
-* Julien : python
 
 ## Liens  
 (en gras, celui qu'il faut lire absolument)
@@ -292,15 +287,6 @@ function decrypter(encryptedText, n)
 * [Skeuomorphism](https://www.interaction-design.org/literature/article/skeuomorphism-is-dead-long-live-skeuomorphism)
 * [Design for non-designers](https://blog.prototypr.io/design-for-non-designers-part-2-74d7ab3124f6#.z2ia4a9fh)
 * [Histoire du web design](https://resilientwebdesign.com)
-* [Animations simples en CSS](https://stories.jotform.com/how-to-use-css-animations-like-a-pro-dfacc1e97338#.nx0bl6ue2)
-
-### Miscellaneous [dev]
-* [Free dev books (spéciale dédicace pour Jef)](https://devfreebooks.github.io/)
-* [Javascript en 2016](http://developer.telerik.com/topics/web-development/javascripts-journey-2016)
-* [jQuery et DOM (ça faisait longtemps)](https://www.sitepoint.com/comprehensive-jquery-dom-traversal/)
-* [Speech Synthesis API](https://www.smashingmagazine.com/2017/02/experimenting-with-speechsynthesis/)
-* [Tester les packages npm en ligne](https://runkit.com/npm)
-* [Dev en ligne avec Mozilla](https://thimble.mozilla.org/en-US/?ref=webmaker.org)
 
 ### Miscellaneous [others]
 * [Il n'y a pas d'âge pour commencer à coder](https://belitsoft.com/php-development-services/its-not-too-late-become-software-developer-after-age-35-40-or-50-top-10-true-great-success-stories)
