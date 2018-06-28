@@ -129,7 +129,7 @@ Dans un genre similaire, regardez du côté de Grunt et de npm (qui permet lui a
 * A rendre avant dimanche minuit.
 
 ### DIY : DRY
-* Reprenez votre template en y ajoutant des tâches gulp pour l'ensemble des tâches : démarrer le serveur, minify, uglify, etc.
+* Reprenez (ou créez) votre template en y ajoutant des tâches gulp pour l'ensemble des tâches : démarrer le serveur, minify, uglify, etc.
 
 
 ## Mercredi
