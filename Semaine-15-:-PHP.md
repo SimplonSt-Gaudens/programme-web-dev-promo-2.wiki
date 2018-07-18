@@ -150,6 +150,7 @@ php ­S 0.0.0.0:8000 ­t public
 ### En image cela donne ça
 
 ![](https://github.com/Gena99/Cours/blob/master/s15/Capture%20d'écran%202018-07-18%2016.22.17.png?raw=true)
+![](https://github.com/Gena99/Cours/blob/master/s15/Capture%20d'écran%202018-07-18%2017.13.17.png?raw=true)
 
 ### Exercices
 * [Attention, un exercice peut en cacher un autre et un autre et...](https://github.com/SimplonTlse02/php-exercise)
