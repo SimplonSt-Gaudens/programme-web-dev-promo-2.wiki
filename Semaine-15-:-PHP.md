@@ -195,7 +195,7 @@ Créez une fonction qui renvoie la somme de tous les entiers positifs du tableau
 * [TDD et PHPUnit](https://code.tutsplus.com/tutorials/lets-tdd-a-simple-app-in-php--net-26186)
 * [Concevoir son site web avec PHP et Mysql](https://openclassrooms.com/fr/courses/918836-concevez-votre-site-web-avec-php-et-mysql)
 * [Transmettre des données avec les formulaires](https://openclassrooms.com/fr/courses/918836-concevez-votre-site-web-avec-php-et-mysql/913099-transmettre-des-donnees-avec-les-formulaires)
-*[Gérer les dates en PHP](https://openclassrooms.com/fr/courses/1740466-gerer-les-dates-en-php)
+* [Gérer les dates en PHP](https://openclassrooms.com/fr/courses/1740466-gerer-les-dates-en-php)
 
 
 
