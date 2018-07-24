@@ -7,6 +7,12 @@
 ## Lundi 
 ### Présentation des projets
 ### Choisir les présentations
+* Mardi : Scrum - Christopher,
+* Mercredi : UI/UX - Simon D,
+* Jeudi : PHPUnit - Clément,
+* Vendredi : Grav - Julien / Couleurs - Guillaume,
+* Lundi : Wordpress - Sandrine.
+
 ### Les bases de PHP
 #### Origine  
 
