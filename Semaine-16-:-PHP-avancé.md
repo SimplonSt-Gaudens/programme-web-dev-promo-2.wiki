@@ -6,7 +6,7 @@
 Bonus : on va commencer à mettre de plus en plus de bouts d'anglais dans le programme.
 
 ## Lundi 
-### Choisir les présentations de vendredi
+### Choisir les sujets de veille
 ### Rappels
 [Quoi de mieux pour ça que se lancer dans des exercices?](https://github.com/SimplonReunion/php-cours-activites)
 
@@ -52,9 +52,7 @@ Given "listen" and a list of candidates like "enlists" "google" "inlets" "banana
 * Dorénavant, le lien vers Heroku devra accompagner le lien github pour chaque rendu d'exo PHP.
 
 ## Vendredi
-### Présentations
-* Jérôme : UX/UI
-* Gena : scrum
+
 
 ## Liens 
 ### Javascript
