@@ -1,4 +1,4 @@
-# Semaine 18
+# Semaine 17
 ## Objectif
 * Retrouver PHP
 * Re- découvrir les bases de données
