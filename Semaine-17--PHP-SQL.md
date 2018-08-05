@@ -25,7 +25,7 @@ Dans chaque table vous trouverez
 * des colonnes qui correspondent chacune à une propriété de cet objet.
 * des lignes qui correspondent chacune à un objet.  
 
-Pour que ce ne soit pas trop le bordel, chaque ligne a une clé qui permet de retrouver facilement un objet. 
+Pour que ce ne soit plus lisible, chaque ligne a une clé qui permet de retrouver facilement un objet. 
 Pour manipuler une base de données, on utilise un langage spécifique : SQL ou l'un de ses dérivés.   
 Il en existe d'autres mais ce sont les plus utilisés.  
 
