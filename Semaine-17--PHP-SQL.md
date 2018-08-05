@@ -1,7 +1,7 @@
 # Semaine 17
 ## Objectif
 * Retrouver PHP
-* Re- découvrir les bases de données
+* Reviser les bases de données
 * Faire fonctionner les deux ensemble
 
 ## Mardi
@@ -10,9 +10,9 @@
 
 ### Choisir les présentations de vendredi
 
-### Bases de données et SQL   
-Jusque-là, pour stocker des données, vous utilisiez JSON, XML et localstorage.   
-Voici enfin un outil vraiment fait pour ça : les bases de données!   
+### Langages, stockage des données, base de données. 
+Jusque-là, pour stocker des données, vous utilisiez le filestorage (JSON, XML) et le localstorage du navigateur. Mais rappelez-vous vous avez également déjà explorer l'intéraction entre Node et les diverses bases de données (Mongo, Sqlite...)  
+Nous allons voir maintenant comment faire intéragir PHP avec les bases de données.
    
 ![Waoh](https://media.giphy.com/media/NSOvBQd5CBZxS/giphy.gif)  
 
@@ -20,12 +20,12 @@ Voici enfin un outil vraiment fait pour ça : les bases de données!
 
 Comme déjà vu précédemment, en résumé, une base de données est généralement propre à une application.
 Dedans, vous trouverez des tables.  
-Chaque table correspond grosso-modo à un type d'objet.  
+Chaque table correspond généralement à un type d'objet.  
 Dans chaque table vous trouverez 
 * des colonnes qui correspondent chacune à une propriété de cet objet.
 * des lignes qui correspondent chacune à un objet.  
 
-Pour que ce ne soit plus lisible, chaque ligne a une clé qui permet de retrouver facilement un objet. 
+Afin d'identifier de manière unique un objet, chaque ligne a une clé qui permet de le retrouver facilement, et de le distinguer des autres objets. 
 Pour manipuler une base de données, on utilise un langage spécifique : SQL ou l'un de ses dérivés.   
 Il en existe d'autres mais ce sont les plus utilisés.  
 
@@ -48,6 +48,8 @@ Attention, impossible de revenir en arrière une fois la requête SQL lancée et
 * [Les joies du CRUD - partie 1](https://github.com/simplonco/php-exercises-crud1)
 
 ### Ressources
+On vous parle souvent de PHPMyAdmin, mais je vous invite à regarder ceci : 
+* [MySQLWorkbench](https://www.mysql.com/fr/products/workbench/)
 * [OC](https://openclassrooms.com/courses/concevez-votre-site-web-avec-php-et-mysql)
 * [OC again](https://openclassrooms.com/courses/concevez-votre-site-web-avec-php-et-mysql/lire-des-donnees-2)
 * Codecademy et SoloLearn vous proposent de bons tutos, comme d'habitude.
@@ -83,9 +85,7 @@ Hence the difference between the square of the sum of the first ten natural numb
 
 ## Vendredi
 ### Présentations
-* Jef : Crypto-monnaie
-* Aymeric : Phpunit 
-* Cyril : taiga
+
 
 ## Liens
 ### CV
