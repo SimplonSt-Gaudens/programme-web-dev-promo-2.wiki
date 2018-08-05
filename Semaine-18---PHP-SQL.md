@@ -1,7 +1,7 @@
 # Semaine 18
 ## Objectif
 * Retrouver PHP
-* Découvrir les bases de données
+* Re- découvrir les bases de données
 * Faire fonctionner les deux ensemble
 
 ## Mardi
@@ -15,8 +15,10 @@ Jusque-là, pour stocker des données, vous utilisiez JSON, XML et localstorage.
 Voici enfin un outil vraiment fait pour ça : les bases de données!   
    
 ![Waoh](https://media.giphy.com/media/NSOvBQd5CBZxS/giphy.gif)  
-  
-En résumé, une base de données est généralement propre à une application.
+
+### Révision des bases de données
+
+Comme déjà vu précédemment, en résumé, une base de données est généralement propre à une application.
 Dedans, vous trouverez des tables.  
 Chaque table correspond grosso-modo à un type d'objet.  
 Dans chaque table vous trouverez 
