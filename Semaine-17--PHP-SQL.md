@@ -48,7 +48,7 @@ Attention, impossible de revenir en arrière une fois la requête SQL lancée et
 * [Les joies du CRUD - partie 1](https://github.com/simplonco/php-exercises-crud1)
 
 ### Ressources
-On vous parle souvent de PHPMyAdmin, mais je vous invite à regarder ceci : 
+On vous parle souvent de PHPMyAdmin, mais je vous invite à regarder MySQLWorkbench : 
 * [MySQLWorkbench](https://www.mysql.com/fr/products/workbench/)
 * [OC](https://openclassrooms.com/courses/concevez-votre-site-web-avec-php-et-mysql)
 * [OC again](https://openclassrooms.com/courses/concevez-votre-site-web-avec-php-et-mysql/lire-des-donnees-2)
