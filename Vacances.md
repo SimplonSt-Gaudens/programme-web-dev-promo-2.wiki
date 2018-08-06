@@ -8,5 +8,15 @@
 * [Mode d'emploi bash](https://github.com/Idnan/bash-guide)
 * [Entraînements quotidiens](https://enkipro.com)
 * [Apprendre Node.Js](https://github.com/workshopper/learnyounode)
+* [OWASP Juice Shop](https://www.owasp.org/index.php/OWASP_Juice_Shop_Project)
+* [Google Gruyere](http://google-gruyere.appspot.com/)
+* [RootMe](https://www.root-me.org/?lang=en)
+* [SlaveHack](http://www.slavehack.com/)
+* [SlaveHack2](https://www.slavehack2.com/)
+* [MOOC officiel de l'ANSSI](https://secnumacademie.gouv.fr/)
+* [Pager Duty : Mots de passe, phishing, RGPD, etc](https://sudo.pagerduty.com/for_everyone/)
+* [Des supports de formation sur le secure coding et autres](http://opensecuritytraining.info/Training.html)
+* https://cyberini.com/
+* [Cyber Security Base](https://cybersecuritybase.github.io/introduction/)
 
 # Et surtout : bossez sur votre CV/portfolio
