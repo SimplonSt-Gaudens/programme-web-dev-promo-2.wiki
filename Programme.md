@@ -13,6 +13,8 @@ Le programme, semaine par semaine.
 * [Semaine 12 : HTML, CSS et JS avancés](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Semaine-12-:-HTML-CSS-JS-avanc%C3%A9s)
 * [Semaines 13 et 14 : projets pédagogiques](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Semaines-13-&-14-:-projets-p%C3%A9dagogiques)
 * [Semaine 15 : PHP](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Semaine-15-:-PHP)
+* [Semaine 16: PHP avancé](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Semaine-16-:-PHP-avanc%C3%A9)
+* [Semaine 17 : PHP + MySQL](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Semaine-17--PHP-SQL)
 ___
 
 ## Transverse
