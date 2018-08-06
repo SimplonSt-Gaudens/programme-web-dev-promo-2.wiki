@@ -8,6 +8,7 @@
 * [Mode d'emploi bash](https://github.com/Idnan/bash-guide)
 * [Entraînements quotidiens](https://enkipro.com)
 * [Apprendre Node.Js](https://github.com/workshopper/learnyounode)
+* [Apprendre SQL](https://www.eversql.com/best-and-fastest-way-to-learn-sql/)
 * [OWASP Juice Shop](https://www.owasp.org/index.php/OWASP_Juice_Shop_Project)
 * [Google Gruyere](http://google-gruyere.appspot.com/)
 * [RootMe](https://www.root-me.org/?lang=en)
