@@ -21,3 +21,4 @@
 * [Cyber Security Base](https://cybersecuritybase.github.io/introduction/)
 
 # Et surtout : bossez sur votre CV/portfolio
+[Hé oui!](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Insertion-pro)
