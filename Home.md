@@ -26,8 +26,7 @@ ___
 - Fin de formation le 8 mars 2019
 
 # Dates à retenir
-- semaine du 11 juin : heures de code.
-- du 4 au 15 juin : stagiaire (Benjamin).
+- semaine du 15 août : vacances!
 
 # Tools
 ___
