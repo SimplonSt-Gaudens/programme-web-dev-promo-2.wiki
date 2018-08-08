@@ -20,3 +20,4 @@ ___
 
 ## Transverse
 * [Bosser son anglais](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Bonus-:-bosser-son-anglais)
+* [Insertion pro](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Insertion-pro)
