@@ -79,18 +79,14 @@ Une dépendance s’illustre par une flèche en pointillée dans un diagramme de
 Exemple : un objet livre passé en paramètre de la méthode emprunter() pour une bibliothèque, cela peut être aussi un objet instancié localement dans une méthode.
 Généralement, les dépendances ne sont pas montrées dans un diagramme de classes car elles ne sont qu’une utilisation temporaire donc un détail de l’implémentation que l’on ne considère pas judicieux de mettre en avant.
 
+####Instance et intanciation
+
    Une instance, c'est tout simplement le résultat d'une instanciation. Une instanciation, c'est le fait d'instancier une classe. Instancier une classe, c'est se servir d'une classe afin qu'elle nous crée un objet. En gros, une instance est un objet.
-
 Une instance est une représentation particulière d'une classe.
-
 Lorsque l'on crée un objet, on réalise ce que l'on appelle une « instance de la classe ». C'est à dire que du moule, on en extrait un nouvel objet qui dispose de ses attributs et de ses méthodes. L'objet ainsi créé aura pour type le nom de la classe.
-
 Par exemple, les objets Hugo, Romain, Nicolas, Daniel sont des instances (objets) de la classe Personne.
-
 Lorsque l'on instancie une classe, on utilise le mot-clé new suivant du nom de la classe.
 Cette instruction appelle la méthode constructeur ( __construct() ) qui construit l'objet et le place en mémoire.
-
-
 
 #### Le principe d'encapsulation
 
@@ -107,7 +103,6 @@ class NomDeMaClasse
  ``` 
 #### Le constructeur
 Le constructeur est une méthode particulière. C'est elle qui est appelée implicitement à la création de l'objet (instanciation).
-
 Le programmeur est libre de définir des paramètres obligatoires à passer au constructeur ainsi qu'un groupe d'instructions à exécuter à l'instanciation de la classe. 
 
 
