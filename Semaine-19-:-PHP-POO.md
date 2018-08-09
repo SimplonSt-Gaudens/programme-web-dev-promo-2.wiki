@@ -24,12 +24,15 @@ La poo est un paradigme programmation informatique. Un objet représente un conc
 #### Les principes d'une bonne conception
 * [SOLID](http://blog.xebia.fr/2011/07/18/les-principes-solid/) 
 
-#### TDD
+#### TDD Test Driven Development
 * Aide à respecter les principes de conception
 On a parfois tendance à écrire plus de code que nécessaire. Il est assez facile d'oublier la fonctionnalité que nous souhaitons ajouter car nous sommes perdu·e·s dans la recherche d'un bogue ou dans un enchevêtrement de fonctions.
 Ecrire les tests en premier vous permet de vous souvenir de ce que vous êtes en train de construire. Vous pouvez le visualiser comme un fil rouge qui vous guide dans la jungle de votre programme !
 
 * [The vidéo qui rappelle les avantages principaux à suivre une démarche TDD :](https://vimeo.com/97516288)
+* [Ajouter une fonctionnalité en TDD red/Green](https://openclassrooms.com/fr/courses/4425126-testez-votre-projet-avec-python/4435400-ajoutez-une-fonctionnalite-en-tdd-red-green)
+* [Ajouter une fonctionnalité en TDD Refactorer](https://openclassrooms.com/fr/courses/4425126-testez-votre-projet-avec-python/4435414-ajoutez-une-fonctionnalite-en-tdd-refactorez)
+
 
 #### Des solutions éprouvées à des problèmes récurrents
 * Les design Patterns 
