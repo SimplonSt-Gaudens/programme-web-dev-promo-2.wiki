@@ -9,12 +9,27 @@
 ![POO](https://media.giphy.com/media/xT0BKmlssbs8Efrt60/giphy.gif)
 
 ### Programmation orientation objet
+Piqûre de rappel : 
 
-#### Au menu
-* inheritance
-* encapsulation
-* overriding
-* overloading
+La poo est un paradigme programmation informatique. Un objet représente un concept, une idée ou toute autre entité du monde physique, comme une voiture, une personne ou encore une page d’un livre. Il possède une structure interne d’un comportement, et il sait interagir avec ses pairs. Il s’agit donc de représenter ces objets et leurs relations ; l’interaction entre les objets via leur relation permet de concevoir et réaliser les fonctionnalités attendues. L’étape de modélisation revêt une importance majeure et nécessaire pour la POO. C’est elle qui permet de transcrire les éléments du réel sous forme virtuelle.
+
+* [SOLID](http://blog.xebia.fr/2011/07/18/les-principes-solid/)
+
+#### Créer et manipuler des objets
+#### Les relations des objets
+* Association
+* Composition
+* Agrégation
+* Héritage
+
+#### Les principes d'une bonne conception
+* [SOLID](http://blog.xebia.fr/2011/07/18/les-principes-solid/) 
+Acronyme basé sur 5 principes de base
+#### TDD
+* Aide à respecter les principes de conception
+#### Des solutions éprouvées à des problèmes récurrents
+* Les design Patterns 
+
 
 #### Exemple    
 ```  
