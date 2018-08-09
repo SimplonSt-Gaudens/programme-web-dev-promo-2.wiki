@@ -12,7 +12,7 @@
 
 Piqûre de rappel : Révisions sur le vocabulaire propre à la programmation orientée objet. 
 
-#### Les objets et les classes :
+#### Les objets :
 
 La POO est un paradigme de programmation informatique. Un objet représente un concept, une idée ou toute autre entité du monde physique, comme une voiture, une personne ou encore une page d’un livre. Il possède une structure interne d’un comportement, et il sait interagir avec ses pairs. Il s’agit donc de représenter ces objets et leurs relations ; l’interaction entre les objets via leur relation permet de concevoir et réaliser les fonctionnalités attendues. L’étape de modélisation revêt une importance majeure et nécessaire pour la POO. C’est elle qui permet de transcrire les éléments du réel sous forme virtuelle.
 Exemple : une voiture, une personne, un personnage, un animal, un nombre ou bien un compte bancaire peuvent être vus comme des objets.
@@ -25,7 +25,9 @@ Exemple : Une personne, par exemple, possèdent différents attributs qui lui so
 Les « méthodes » sont les actions applicables à un objet.
 Exemple : Un objet personne dispose des actions suivantes : manger, dormir, boire, marcher, courir... 
 
-Une classe est une entité regroupant des variables et des fonctions. Chacune de ces fonctions aura accès aux variables de cette entité. Dans le cas du personnage, nous aurons une fonction frapper(). Cette fonction devra simplement modifier la variable $degats du personnage en fonction de la variable $force. Une classe est donc un regroupement logique de variables et fonctions que tout objet issu de cette classe possédera.
+#### Les classes
+
+Une classe est une entité regroupant des variables et des fonctions. Chacune de ces fonctions aura accès aux variables de cette entité. Une classe est donc un regroupement logique de variables et fonctions que tout objet issu de cette classe possédera.
 Sachez qu'en réalité, on ne les appelle pas comme ça : il s'agit d'attributs (ou propriétés) et de méthodes.
 Un attribut désigne une variable et une méthode désigne une fonction.
 
@@ -63,10 +65,10 @@ Exemple : Un wagon-bar est un wagon avec quelque chose en plus (un bar).
 
 On tient compte que :
 
-les relations d’association, d’agrégation et de composition
-illustrent une relation de type « avoir » : X « a » Y
+les relations d’association, d’agrégation et de composition illustrent une relation de type « avoir » : X « a » Y
 la relation d’héritage illustre une relation de type « être » :
 X « est » Y En effet :
+
 Une personne a une voiture et non une personne est une voiture donc l’association
 un chat est un animal et non un chat a un animal donc l’héritage.
 
@@ -87,6 +89,7 @@ Par exemple, les objets Hugo, Romain, Nicolas, Daniel sont des instances (objets
 #### Le principe d'encapsulation
 
 L'un des gros avantages de la POO est que l'on peut masquer le code à l'utilisateur (l'utilisateur est ici celui qui se servira de la classe, pas celui qui chargera la page depuis son navigateur). Le concepteur de la classe a englobé dans celle-ci un code qui peut être assez complexe et il est donc inutile voire dangereux de laisser l'utilisateur manipuler ces objets sans aucune restriction. Ainsi, il est important d'interdire à l'utilisateur de modifier directement les attributs d'un objet : l'utilisateur de la classe doit se contenter d'invoquer les méthodes en ignorant les attributs. Il n'a pas à les trifouiller. Pour instaurer une telle contrainte, on dit que les attributs sont privés.
+
 ```
 <?php
 class NomDeMaClasse
@@ -95,7 +98,23 @@ class NomDeMaClasse
   // Constantes
   // Méthodes
 }
- ```        
+ ``` 
+#### Le constructeur
+Le constructeur est une méthode particulière. C'est elle qui est appelée implicitement à la création de l'objet (instanciation).
+
+Dans notre exemple, le constructeur n'a ni paramètre ni instruction. Le programmeur est libre de définir des paramètres obligatoires à passer au constructeur ainsi qu'un groupe d'instructions à exécuter à l'instanciation de la classe. 
+
+Instanciation d'une classe
+L'instanciation d'une classe est la phase de création des objets issus de cette classe.
+
+Lorsque l'on instancie une classe, on utilise le mot-clé new suivant du nom de la classe.
+
+Cette instruction appelle la méthode constructeur ( __construct() ) qui construit l'objet et le place en mémoire.
+
+Voici un exemple qui illustre 4 instances différentes de la classes Personne.
+
+
+       
 #### Exemple    
 ```  
 class Vehicule {
