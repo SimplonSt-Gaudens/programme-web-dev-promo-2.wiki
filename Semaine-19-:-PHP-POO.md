@@ -14,15 +14,15 @@ Piqûre de rappel : Révisions sur les définitions
 
 La POO est un paradigme programmation informatique. Un objet représente un concept, une idée ou toute autre entité du monde physique, comme une voiture, une personne ou encore une page d’un livre. Il possède une structure interne d’un comportement, et il sait interagir avec ses pairs. Il s’agit donc de représenter ces objets et leurs relations ; l’interaction entre les objets via leur relation permet de concevoir et réaliser les fonctionnalités attendues. L’étape de modélisation revêt une importance majeure et nécessaire pour la POO. C’est elle qui permet de transcrire les éléments du réel sous forme virtuelle.
 
-### Les objets et les classes :
+#### Les objets et les classes :
 Un « objet » est une représentation d'une chose matérielle ou immatérielle du réel à laquelle on associe des propriétés et des actions.
 Exemple : une voiture, une personne, un personnage, un animal, un nombre ou bien un compte bancaire peuvent être vus comme des objets.
 
-### Attributs ou données membres
+#### Attributs ou données membres
 Les « attributs » (aussi appelés « données membres ») sont les caractères propres à un objet.
 Exemple : Une personne, par exemple, possèdent différents attributs qui lui sont propres comme le nom, le prénom, la couleur des yeux, le sexe, la couleur des cheveux, la taille...
 
-### Méthodes
+#### Méthodes
 Les « méthodes » sont les actions applicables à un objet.
 Exemple : Un objet personne dispose des actions suivantes : manger, dormir, boire, marcher, courir... 
 
@@ -31,8 +31,8 @@ Sachez qu'en réalité, on ne les appelle pas comme ça : il s'agit d'attributs 
 Un attribut désigne une variable et une méthode désigne une fonction.
 
 
-#### Créer et manipuler des objets
-#### Les relations des objets
+### Créer et manipuler des objets
+### Les relations des objets
 Étant donné qu’en POO les objets logiciels interagissent entre eux, il y a donc des relations entre les classes.
 On distingue quatre types de relations durables 
 
@@ -66,7 +66,7 @@ Une personne a une voiture et non une personne est une voiture donc l’associat
 un chat est un animal et non un chat a un animal donc l’héritage.
 
 * Il existe une relation temporaire : la dépendance
-Lorsqu’un objet « utilise » temporairement les services d’un autre objet, cette relation d’utilisation est une dépendance entre classes.
+* Lorsqu’un objet « utilise » temporairement les services d’un autre objet, cette relation d’utilisation est une dépendance entre classes.
 Une dépendance s’illustre par une flèche en pointillée dans un diagramme de classes en UML.
 Exemple : un objet livre passé en paramètre de la méthode emprunter() pour une bibliothèque, cela peut être aussi un objet instancié localement dans une méthode.
 Généralement, les dépendances ne sont pas montrées dans un diagramme de classes car elles ne sont qu’une utilisation temporaire donc un détail de l’implémentation que l’on ne considère pas judicieux de mettre en avant.
