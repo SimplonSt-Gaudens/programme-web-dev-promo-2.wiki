@@ -73,7 +73,8 @@ Une personne a une voiture et non une personne est une voiture donc l’associat
 un chat est un animal et non un chat a un animal donc l’héritage.
 
 * Il existe une relation temporaire : la dépendance
-* Lorsqu’un objet « utilise » temporairement les services d’un autre objet, cette relation d’utilisation est une dépendance entre classes.
+
+Lorsqu’un objet « utilise » temporairement les services d’un autre objet, cette relation d’utilisation est une dépendance entre classes.
 Une dépendance s’illustre par une flèche en pointillée dans un diagramme de classes en UML.
 Exemple : un objet livre passé en paramètre de la méthode emprunter() pour une bibliothèque, cela peut être aussi un objet instancié localement dans une méthode.
 Généralement, les dépendances ne sont pas montrées dans un diagramme de classes car elles ne sont qu’une utilisation temporaire donc un détail de l’implémentation que l’on ne considère pas judicieux de mettre en avant.
