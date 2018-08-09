@@ -10,7 +10,7 @@
 
 ### Programmation orientation objet
 
-Piqûre de rappel : Révisions sur les définitions
+Piqûre de rappel : Révisions sur le vocabulaire propre à la programmation orientée objet. 
 
 La POO est un paradigme programmation informatique. Un objet représente un concept, une idée ou toute autre entité du monde physique, comme une voiture, une personne ou encore une page d’un livre. Il possède une structure interne d’un comportement, et il sait interagir avec ses pairs. Il s’agit donc de représenter ces objets et leurs relations ; l’interaction entre les objets via leur relation permet de concevoir et réaliser les fonctionnalités attendues. L’étape de modélisation revêt une importance majeure et nécessaire pour la POO. C’est elle qui permet de transcrire les éléments du réel sous forme virtuelle.
 
@@ -77,28 +77,26 @@ Une dépendance s’illustre par une flèche en pointillée dans un diagramme de
 Exemple : un objet livre passé en paramètre de la méthode emprunter() pour une bibliothèque, cela peut être aussi un objet instancié localement dans une méthode.
 Généralement, les dépendances ne sont pas montrées dans un diagramme de classes car elles ne sont qu’une utilisation temporaire donc un détail de l’implémentation que l’on ne considère pas judicieux de mettre en avant.
 
-            
+   Une instance, c'est tout simplement le résultat d'une instanciation. Une instanciation, c'est le fait d'instancier une classe. Instancier une classe, c'est se servir d'une classe afin qu'elle nous crée un objet. En gros, une instance est un objet.
 
+Une instance est une représentation particulière d'une classe.
 
-#### Les principes d'une bonne conception
-* [SOLID](http://blog.xebia.fr/2011/07/18/les-principes-solid/) 
+Lorsque l'on crée un objet, on réalise ce que l'on appelle une « instance de la classe ». C'est à dire que du moule, on en extrait un nouvel objet qui dispose de ses attributs et de ses méthodes. L'objet ainsi créé aura pour type le nom de la classe.
 
-#### TDD Test Driven Development
-* Aide à respecter les principes de conception
-On a parfois tendance à écrire plus de code que nécessaire. Il est assez facile d'oublier la fonctionnalité que nous souhaitons ajouter car nous sommes perdu·e·s dans la recherche d'un bogue ou dans un enchevêtrement de fonctions.
-Ecrire les tests en premier vous permet de vous souvenir de ce que vous êtes en train de construire. Vous pouvez le visualiser comme un fil rouge qui vous guide dans la jungle de votre programme !
+Par exemple, les objets Hugo, Romain, Nicolas, Daniel sont des instances (objets) de la classe Personne.
 
-* [The vidéo qui rappelle les avantages principaux à suivre une démarche TDD :](https://vimeo.com/97516288)
-* [Ajouter une fonctionnalité en TDD red/Green](https://openclassrooms.com/fr/courses/4425126-testez-votre-projet-avec-python/4435400-ajoutez-une-fonctionnalite-en-tdd-red-green)
-* [Ajouter une fonctionnalité en TDD Refactorer](https://openclassrooms.com/fr/courses/4425126-testez-votre-projet-avec-python/4435414-ajoutez-une-fonctionnalite-en-tdd-refactorez)
+#### Le principe d'encapsulation
 
-
-#### Des solutions éprouvées à des problèmes récurrents
-* Les design Patterns 
-Depuis les débuts de la programmation, tout un tas de développeurs ont rencontré différents problèmes de conception. La plupart de ces problèmes étaient récurrents. Pour éviter aux autres développeurs de buter sur le même souci, certains groupes de développeurs ont développé ce qu'on appelle des design patterns (ou masques de conceptions en français). Chaque design pattern répond à un problème.
-* [Design Patterns PHP](http://designpatternsphp.readthedocs.io/en/latest/)
-
-
+L'un des gros avantages de la POO est que l'on peut masquer le code à l'utilisateur (l'utilisateur est ici celui qui se servira de la classe, pas celui qui chargera la page depuis son navigateur). Le concepteur de la classe a englobé dans celle-ci un code qui peut être assez complexe et il est donc inutile voire dangereux de laisser l'utilisateur manipuler ces objets sans aucune restriction. Ainsi, il est important d'interdire à l'utilisateur de modifier directement les attributs d'un objet : l'utilisateur de la classe doit se contenter d'invoquer les méthodes en ignorant les attributs. Il n'a pas à les trifouiller. Pour instaurer une telle contrainte, on dit que les attributs sont privés.
+```
+<?php
+class NomDeMaClasse
+{
+  // Attributs>
+  // Constantes
+  // Méthodes
+}
+ ```        
 #### Exemple    
 ```  
 class Vehicule {
@@ -168,6 +166,25 @@ echo $ferrari->avancer();
 echo $ferrari->allumer_autoradio();
 echo $ferrari->klaxonner();
 ```
+
+#### Les principes d'une bonne conception
+* [SOLID](http://blog.xebia.fr/2011/07/18/les-principes-solid/) 
+
+#### TDD Test Driven Development
+* Aide à respecter les principes de conception
+On a parfois tendance à écrire plus de code que nécessaire. Il est assez facile d'oublier la fonctionnalité que nous souhaitons ajouter car nous sommes perdu·e·s dans la recherche d'un bogue ou dans un enchevêtrement de fonctions.
+Ecrire les tests en premier vous permet de vous souvenir de ce que vous êtes en train de construire. Vous pouvez le visualiser comme un fil rouge qui vous guide dans la jungle de votre programme !
+
+* [The vidéo qui rappelle les avantages principaux à suivre une démarche TDD :](https://vimeo.com/97516288)
+* [Ajouter une fonctionnalité en TDD red/Green](https://openclassrooms.com/fr/courses/4425126-testez-votre-projet-avec-python/4435400-ajoutez-une-fonctionnalite-en-tdd-red-green)
+* [Ajouter une fonctionnalité en TDD Refactorer](https://openclassrooms.com/fr/courses/4425126-testez-votre-projet-avec-python/4435414-ajoutez-une-fonctionnalite-en-tdd-refactorez)
+
+
+#### Des solutions éprouvées à des problèmes récurrents
+* Les design Patterns
+ 
+Depuis les débuts de la programmation, tout un tas de développeurs ont rencontré différents problèmes de conception. La plupart de ces problèmes étaient récurrents. Pour éviter aux autres développeurs de buter sur le même souci, certains groupes de développeurs ont développé ce qu'on appelle des design patterns (ou masques de conceptions en français). Chaque design pattern répond à un problème.
+* [Design Patterns PHP](http://designpatternsphp.readthedocs.io/en/latest/)
 
 
 #### Ressources
