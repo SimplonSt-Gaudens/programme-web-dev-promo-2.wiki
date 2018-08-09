@@ -36,17 +36,21 @@ Un attribut désigne une variable et une méthode désigne une fonction.
 Étant donné qu’en POO les objets logiciels interagissent entre eux, il y a donc des relations entre les classes.
 On distingue quatre types de relations durables 
 
-* Association : représente une relation durable entre deux classes.
+* Association
+
+représente une relation durable entre deux classes.
 Exemple : Une personne peut posséder des voitures.
 La relation "possède" est une association entre les classes Personne et Voiture.
 Les associations peuvent donc être nommées pour donner un sens précis à la relation.
 
 * Agrégation
+
 L’agrégation est un cas particulier d’association non symétrique exprimant une relation de contenance.
 Exemple : Une ligne d’une commande contient l’achat d’un article. Les agrégations n’ont pas besoin d’être nommées : implicitement elles
 signifient « contient » ou « est composé de ».
 
-* Composition 
+* Composition
+ 
 Une composition est une agrégation plus forte signifiant « est composé d’un » et impliquant :
 un composant ne peut appartenir qu’à un seul composite (agrégation non partagée)
 la destruction du composite entraîne la destruction de tous ses composants (il est responsable du cycle de vie de ses parties).
@@ -54,10 +58,12 @@ Exemple : Une commande est composée d’une ou plusieurs lignes.
 Remarque : L’agrégation et la composition sont deux cas particuliers d’association.
 
 * Héritage
+
 L’héritage permet d’ajouter des éléments (propriétés et/ou comportement) à une classe existante pour en obtenir une nouvelle plus précise.
 Exemple : Un wagon-bar est un wagon avec quelque chose en plus (un bar).
 
 On tient compte que :
+
 les relations d’association, d’agrégation et de composition
 illustrent une relation de type « avoir » : X « a » Y
 la relation d’héritage illustre une relation de type « être » :
