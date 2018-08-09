@@ -1,4 +1,4 @@
-# Semaine 19
+# Semaine 20
 ## Objectif
 * Retrouver la programmation objet
 * Appliquer avec PHP
@@ -9,17 +9,70 @@
 ![POO](https://media.giphy.com/media/xT0BKmlssbs8Efrt60/giphy.gif)
 
 ### Programmation orientation objet
-Piqûre de rappel : 
 
-La poo est un paradigme programmation informatique. Un objet représente un concept, une idée ou toute autre entité du monde physique, comme une voiture, une personne ou encore une page d’un livre. Il possède une structure interne d’un comportement, et il sait interagir avec ses pairs. Il s’agit donc de représenter ces objets et leurs relations ; l’interaction entre les objets via leur relation permet de concevoir et réaliser les fonctionnalités attendues. L’étape de modélisation revêt une importance majeure et nécessaire pour la POO. C’est elle qui permet de transcrire les éléments du réel sous forme virtuelle.
+Piqûre de rappel : Révisions sur les définitions
+
+La POO est un paradigme programmation informatique. Un objet représente un concept, une idée ou toute autre entité du monde physique, comme une voiture, une personne ou encore une page d’un livre. Il possède une structure interne d’un comportement, et il sait interagir avec ses pairs. Il s’agit donc de représenter ces objets et leurs relations ; l’interaction entre les objets via leur relation permet de concevoir et réaliser les fonctionnalités attendues. L’étape de modélisation revêt une importance majeure et nécessaire pour la POO. C’est elle qui permet de transcrire les éléments du réel sous forme virtuelle.
+
+### Les objets et les classes :
+Un « objet » est une représentation d'une chose matérielle ou immatérielle du réel à laquelle on associe des propriétés et des actions.
+Exemple : une voiture, une personne, un personnage, un animal, un nombre ou bien un compte bancaire peuvent être vus comme des objets.
+
+### Attributs ou données membres
+Les « attributs » (aussi appelés « données membres ») sont les caractères propres à un objet.
+Exemple : Une personne, par exemple, possèdent différents attributs qui lui sont propres comme le nom, le prénom, la couleur des yeux, le sexe, la couleur des cheveux, la taille...
+
+### Méthodes
+Les « méthodes » sont les actions applicables à un objet.
+Exemple : Un objet personne dispose des actions suivantes : manger, dormir, boire, marcher, courir... 
+
+Une classe est une entité regroupant des variables et des fonctions. Chacune de ces fonctions aura accès aux variables de cette entité. Dans le cas du personnage, nous aurons une fonction frapper(). Cette fonction devra simplement modifier la variable $degats du personnage en fonction de la variable $force. Une classe est donc un regroupement logique de variables et fonctions que tout objet issu de cette classe possédera.
+Sachez qu'en réalité, on ne les appelle pas comme ça : il s'agit d'attributs (ou propriétés) et de méthodes.
+Un attribut désigne une variable et une méthode désigne une fonction.
 
 
 #### Créer et manipuler des objets
 #### Les relations des objets
-* Association
-* Composition
+Étant donné qu’en POO les objets logiciels interagissent entre eux, il y a donc des relations entre les classes.
+On distingue quatre types de relations durables 
+
+* Association : représente une relation durable entre deux classes.
+Exemple : Une personne peut posséder des voitures.
+La relation "possède" est une association entre les classes Personne et Voiture.
+Les associations peuvent donc être nommées pour donner un sens précis à la relation.
+
 * Agrégation
+L’agrégation est un cas particulier d’association non symétrique exprimant une relation de contenance.
+Exemple : Une ligne d’une commande contient l’achat d’un article. Les agrégations n’ont pas besoin d’être nommées : implicitement elles
+signifient « contient » ou « est composé de ».
+
+* Composition 
+Une composition est une agrégation plus forte signifiant « est composé d’un » et impliquant :
+un composant ne peut appartenir qu’à un seul composite (agrégation non partagée)
+la destruction du composite entraîne la destruction de tous ses composants (il est responsable du cycle de vie de ses parties).
+Exemple : Une commande est composée d’une ou plusieurs lignes.
+Remarque : L’agrégation et la composition sont deux cas particuliers d’association.
+
 * Héritage
+L’héritage permet d’ajouter des éléments (propriétés et/ou comportement) à une classe existante pour en obtenir une nouvelle plus précise.
+Exemple : Un wagon-bar est un wagon avec quelque chose en plus (un bar).
+
+On tient compte que :
+les relations d’association, d’agrégation et de composition
+illustrent une relation de type « avoir » : X « a » Y
+la relation d’héritage illustre une relation de type « être » :
+X « est » Y En effet :
+Une personne a une voiture et non une personne est une voiture donc l’association
+un chat est un animal et non un chat a un animal donc l’héritage.
+
+* Il existe une relation temporaire : la dépendance
+Lorsqu’un objet « utilise » temporairement les services d’un autre objet, cette relation d’utilisation est une dépendance entre classes.
+Une dépendance s’illustre par une flèche en pointillée dans un diagramme de classes en UML.
+Exemple : un objet livre passé en paramètre de la méthode emprunter() pour une bibliothèque, cela peut être aussi un objet instancié localement dans une méthode.
+Généralement, les dépendances ne sont pas montrées dans un diagramme de classes car elles ne sont qu’une utilisation temporaire donc un détail de l’implémentation que l’on ne considère pas judicieux de mettre en avant.
+
+            
+
 
 #### Les principes d'une bonne conception
 * [SOLID](http://blog.xebia.fr/2011/07/18/les-principes-solid/) 
@@ -36,6 +89,8 @@ Ecrire les tests en premier vous permet de vous souvenir de ce que vous êtes en
 
 #### Des solutions éprouvées à des problèmes récurrents
 * Les design Patterns 
+Depuis les débuts de la programmation, tout un tas de développeurs ont rencontré différents problèmes de conception. La plupart de ces problèmes étaient récurrents. Pour éviter aux autres développeurs de buter sur le même souci, certains groupes de développeurs ont développé ce qu'on appelle des design patterns (ou masques de conceptions en français). Chaque design pattern répond à un problème.
+* [Design Patterns PHP](http://designpatternsphp.readthedocs.io/en/latest/)
 
 
 #### Exemple    
@@ -176,11 +231,8 @@ Write a program that will convert a trinary number, represented as a string (e.g
 * [Les slides](https://slides.com/ldevernay/master-class-symfony)
 
 ## Vendredi
-### Présentations
-* Lesly : Aurelia
-* Raph : codepen projects
-* Kevin : Modernizr
-* Quentin : Tachyons
+### Présentations libres
+
 
 ## Liens
 ### CV
