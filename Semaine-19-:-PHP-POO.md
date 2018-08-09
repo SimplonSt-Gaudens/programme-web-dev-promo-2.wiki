@@ -86,6 +86,11 @@ Lorsque l'on crée un objet, on réalise ce que l'on appelle une « instance de 
 
 Par exemple, les objets Hugo, Romain, Nicolas, Daniel sont des instances (objets) de la classe Personne.
 
+Lorsque l'on instancie une classe, on utilise le mot-clé new suivant du nom de la classe.
+Cette instruction appelle la méthode constructeur ( __construct() ) qui construit l'objet et le place en mémoire.
+
+
+
 #### Le principe d'encapsulation
 
 L'un des gros avantages de la POO est que l'on peut masquer le code à l'utilisateur (l'utilisateur est ici celui qui se servira de la classe, pas celui qui chargera la page depuis son navigateur). Le concepteur de la classe a englobé dans celle-ci un code qui peut être assez complexe et il est donc inutile voire dangereux de laisser l'utilisateur manipuler ces objets sans aucune restriction. Ainsi, il est important d'interdire à l'utilisateur de modifier directement les attributs d'un objet : l'utilisateur de la classe doit se contenter d'invoquer les méthodes en ignorant les attributs. Il n'a pas à les trifouiller. Pour instaurer une telle contrainte, on dit que les attributs sont privés.
@@ -102,16 +107,10 @@ class NomDeMaClasse
 #### Le constructeur
 Le constructeur est une méthode particulière. C'est elle qui est appelée implicitement à la création de l'objet (instanciation).
 
-Dans notre exemple, le constructeur n'a ni paramètre ni instruction. Le programmeur est libre de définir des paramètres obligatoires à passer au constructeur ainsi qu'un groupe d'instructions à exécuter à l'instanciation de la classe. 
+Le programmeur est libre de définir des paramètres obligatoires à passer au constructeur ainsi qu'un groupe d'instructions à exécuter à l'instanciation de la classe. 
 
-Instanciation d'une classe
-L'instanciation d'une classe est la phase de création des objets issus de cette classe.
 
-Lorsque l'on instancie une classe, on utilise le mot-clé new suivant du nom de la classe.
 
-Cette instruction appelle la méthode constructeur ( __construct() ) qui construit l'objet et le place en mémoire.
-
-Voici un exemple qui illustre 4 instances différentes de la classes Personne.
 
 
        
