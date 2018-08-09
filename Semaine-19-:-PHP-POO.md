@@ -13,7 +13,6 @@ Piqûre de rappel :
 
 La poo est un paradigme programmation informatique. Un objet représente un concept, une idée ou toute autre entité du monde physique, comme une voiture, une personne ou encore une page d’un livre. Il possède une structure interne d’un comportement, et il sait interagir avec ses pairs. Il s’agit donc de représenter ces objets et leurs relations ; l’interaction entre les objets via leur relation permet de concevoir et réaliser les fonctionnalités attendues. L’étape de modélisation revêt une importance majeure et nécessaire pour la POO. C’est elle qui permet de transcrire les éléments du réel sous forme virtuelle.
 
-* [SOLID](http://blog.xebia.fr/2011/07/18/les-principes-solid/)
 
 #### Créer et manipuler des objets
 #### Les relations des objets
@@ -24,9 +23,14 @@ La poo est un paradigme programmation informatique. Un objet représente un conc
 
 #### Les principes d'une bonne conception
 * [SOLID](http://blog.xebia.fr/2011/07/18/les-principes-solid/) 
-Acronyme basé sur 5 principes de base
+
 #### TDD
 * Aide à respecter les principes de conception
+On a parfois tendance à écrire plus de code que nécessaire. Il est assez facile d'oublier la fonctionnalité que nous souhaitons ajouter car nous sommes perdu·e·s dans la recherche d'un bogue ou dans un enchevêtrement de fonctions.
+Ecrire les tests en premier vous permet de vous souvenir de ce que vous êtes en train de construire. Vous pouvez le visualiser comme un fil rouge qui vous guide dans la jungle de votre programme !
+
+* [The vidéo qui rappelle les avantages principaux à suivre une démarche TDD :](https://vimeo.com/97516288)
+
 #### Des solutions éprouvées à des problèmes récurrents
 * Les design Patterns 
 
