@@ -13,7 +13,7 @@
 
 ![POO](https://media.giphy.com/media/xT0BKmlssbs8Efrt60/giphy.gif)
 
-### Programmation orientation objet
+## Programmation orientation objet
 
 Piqûre de rappel : Révisions sur le vocabulaire propre à la programmation orientée objet. 
 
