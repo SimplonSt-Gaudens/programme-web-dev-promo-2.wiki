@@ -12,85 +12,51 @@
 
 Piqûre de rappel : Révisions sur le vocabulaire propre à la programmation orientée objet. 
 
-#### Les objets :
+#### La POO :
 
-La POO est un paradigme de programmation informatique. Un objet représente un concept, une idée ou toute autre entité du monde physique, comme une voiture, une personne ou encore une page d’un livre. Il possède une structure interne d’un comportement, et il sait interagir avec ses pairs. Il s’agit donc de représenter ces objets et leurs relations ; l’interaction entre les objets via leur relation permet de concevoir et réaliser les fonctionnalités attendues. L’étape de modélisation revêt une importance majeure et nécessaire pour la POO. C’est elle qui permet de transcrire les éléments du réel sous forme virtuelle.
-Exemple : une voiture, une personne, un personnage, un animal, un nombre ou bien un compte bancaire peuvent être vus comme des objets.
+La POO est un paradigme de programmation informatique.
+[Définition](http://www.depannetonpc.net/lexique/lire_56_programmation-orientee-objet.html)
 
-#### Attributs ou données membres
-Les « attributs » (aussi appelés « données membres ») sont les caractères propres à un objet.
-Exemple : Une personne, par exemple, possèdent différents attributs qui lui sont propres comme le nom, le prénom, la couleur des yeux, le sexe, la couleur des cheveux, la taille...
 
-#### Méthodes
-Les « méthodes » sont les actions applicables à un objet.
-Exemple : Un objet personne dispose des actions suivantes : manger, dormir, boire, marcher, courir... 
-
-#### Les classes
-
-Une classe est une entité regroupant des variables et des fonctions. Chacune de ces fonctions aura accès aux variables de cette entité. Une classe est donc un regroupement logique de variables et fonctions que tout objet issu de cette classe possédera.
-Sachez qu'en réalité, on ne les appelle pas comme ça : il s'agit d'attributs (ou propriétés) et de méthodes.
-Un attribut désigne une variable et une méthode désigne une fonction.
+#### Classes, instances et objets : définition et découverte
+[](https://www.pierre-giraud.com/php-mysql/cours-complet/php-poo-classes-objets.php)
 
 
 ### Créer et manipuler des objets
 ### Les relations des objets
+
 Étant donné qu’en POO les objets logiciels interagissent entre eux, il y a donc des relations entre les classes.
 On distingue quatre types de relations durables 
 
-* Association
+* [Association](http://tvaira.free.fr/bts-sn/poo-c++/cours-poo-c++/cours-bases-poo-4.pdf)
 
-représente une relation durable entre deux classes.
-Exemple : Une personne peut posséder des voitures.
-La relation "possède" est une association entre les classes Personne et Voiture.
-Les associations peuvent donc être nommées pour donner un sens précis à la relation.
 
-* Agrégation
+* [Agrégation](http://tvaira.free.fr/bts-sn/poo-c++/cours-poo-c++/cours-bases-poo-4.pdf)
 
-L’agrégation est un cas particulier d’association non symétrique exprimant une relation de contenance.
-Exemple : Une ligne d’une commande contient l’achat d’un article. Les agrégations n’ont pas besoin d’être nommées : implicitement elles
-signifient « contient » ou « est composé de ».
-
-* Composition
+* [Composition](http://tvaira.free.fr/bts-sn/poo-c++/cours-poo-c++/cours-bases-poo-4.pdf)
  
-Une composition est une agrégation plus forte signifiant « est composé d’un » et impliquant :
-un composant ne peut appartenir qu’à un seul composite (agrégation non partagée)
-la destruction du composite entraîne la destruction de tous ses composants (il est responsable du cycle de vie de ses parties).
-Exemple : Une commande est composée d’une ou plusieurs lignes.
-Remarque : L’agrégation et la composition sont deux cas particuliers d’association.
+* [Héritage](http://tvaira.free.fr/bts-sn/poo-c++/cours-poo-c++/cours-bases-poo-4.pdf)
 
-* Héritage
 
-L’héritage permet d’ajouter des éléments (propriétés et/ou comportement) à une classe existante pour en obtenir une nouvelle plus précise.
-Exemple : Un wagon-bar est un wagon avec quelque chose en plus (un bar).
-
-On tient compte que :
-
-les relations d’association, d’agrégation et de composition illustrent une relation de type « avoir » : X « a » Y
-la relation d’héritage illustre une relation de type « être » :
-X « est » Y En effet :
-
-Une personne a une voiture et non une personne est une voiture donc l’association
-un chat est un animal et non un chat a un animal donc l’héritage.
-
-* Il existe une relation temporaire : la dépendance
-
-Lorsqu’un objet « utilise » temporairement les services d’un autre objet, cette relation d’utilisation est une dépendance entre classes.
-Une dépendance s’illustre par une flèche en pointillée dans un diagramme de classes en UML.
-Exemple : un objet livre passé en paramètre de la méthode emprunter() pour une bibliothèque, cela peut être aussi un objet instancié localement dans une méthode.
-Généralement, les dépendances ne sont pas montrées dans un diagramme de classes car elles ne sont qu’une utilisation temporaire donc un détail de l’implémentation que l’on ne considère pas judicieux de mettre en avant.
+* [Il existe une relation temporaire : la dépendance](http://tvaira.free.fr/bts-sn/poo-c++/cours-poo-c++/cours-bases-poo-4.pdf)
 
 #### Instance et intanciation
 
    Une instance, c'est tout simplement le résultat d'une instanciation. Une instanciation, c'est le fait d'instancier une classe. Instancier une classe, c'est se servir d'une classe afin qu'elle nous crée un objet. En gros, une instance est un objet.
 Une instance est une représentation particulière d'une classe.
 Lorsque l'on crée un objet, on réalise ce que l'on appelle une « instance de la classe ». C'est à dire que du moule, on en extrait un nouvel objet qui dispose de ses attributs et de ses méthodes. L'objet ainsi créé aura pour type le nom de la classe.
-Par exemple, les objets Hugo, Romain, Nicolas, Daniel sont des instances (objets) de la classe Personne.
-Lorsque l'on instancie une classe, on utilise le mot-clé new suivant du nom de la classe.
-Cette instruction appelle la méthode constructeur ( __construct() ) qui construit l'objet et le place en mémoire.
 
 #### Le principe d'encapsulation
 
-L'un des gros avantages de la POO est que l'on peut masquer le code à l'utilisateur (l'utilisateur est ici celui qui se servira de la classe, pas celui qui chargera la page depuis son navigateur). Le concepteur de la classe a englobé dans celle-ci un code qui peut être assez complexe et il est donc inutile voire dangereux de laisser l'utilisateur manipuler ces objets sans aucune restriction. Ainsi, il est important d'interdire à l'utilisateur de modifier directement les attributs d'un objet : l'utilisateur de la classe doit se contenter d'invoquer les méthodes en ignorant les attributs. Il n'a pas à les trifouiller. Pour instaurer une telle contrainte, on dit que les attributs sont privés.
+L'un des gros avantages de la POO est que l'on peut masquer le code à l'utilisateur (l'utilisateur est ici celui qui se servira de la classe, pas celui qui chargera la page depuis son navigateur).
+[](https://www.pierre-giraud.com/php-mysql/cours-complet/php-poo-encapsulation.php)
+
+#### Le constructeur
+En programmation orientée objet, vous entendrez souvent parler de « constructeur ».
+Un constructeur est en fait une méthode qui va nous permettre de rendre notre classe immédiatement opérationnelle et utilisable en définissant des propriétés dès qu’un utilisateur va vouloir créer une nouvelle instance de cette classe.
+
+[Comment créer un constructeur](https://www.pierre-giraud.com/php-mysql/cours-complet/php-poo-constructeur.php)
+
 
 ```
 <?php
@@ -101,13 +67,7 @@ class NomDeMaClasse
   // Méthodes
 }
  ``` 
-#### Le constructeur
-Le constructeur est une méthode particulière. C'est elle qui est appelée implicitement à la création de l'objet (instanciation).
-Le programmeur est libre de définir des paramètres obligatoires à passer au constructeur ainsi qu'un groupe d'instructions à exécuter à l'instanciation de la classe. 
-
-
-
-
+#### [Le constructeur](http://php.net/manual/fr/pdo.construct.php)
 
        
 #### Exemple    
@@ -256,7 +216,7 @@ CALL afficher_race_selon_espece(@espece_id);
 ### Révisions
 
 ### Exercice
-* Reprendre [l'exercice des randonnées à la Réunion](https://github.com/simplonco/php-training-mysql) et le refaire en suivant le modèle MVC. 
+* Reprendre [l'exercice des randonnées à la Réunion](https://github.com/simplonco/php-training-mysql) et le refaire utilisant l'ORM
 
 ## Jeudi 
 ### Randori (PHP)  
