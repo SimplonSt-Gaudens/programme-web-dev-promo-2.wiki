@@ -4,7 +4,7 @@
 * Appliquer avec PHP
 
 ## Lundi
-### Présentations de la semaine : Chaque notions abordées cette semaine devra être présentée
+### Présentations de la semaine : Chaque notion abordée cette semaine devra être présentée
 #### Sujets : 
 *  Mardi : Design patterns : Clément
 * Mercredi : ORM : Philippe
