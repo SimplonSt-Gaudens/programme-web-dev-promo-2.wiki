@@ -4,7 +4,12 @@
 * Appliquer avec PHP
 
 ## Lundi
-### Choisir les présentations de vendredi
+### Présentations de la semaine : Chaque notions abordées cette semaine devra être présentée
+#### Sujets : 
+*  Mardi : Design patterns : Clément
+* Mercredi : ORM : Philippe
+* Jeudi : SOLID : Guillaume
+* Vendredi : procédures stockées : Vanessa
 
 ![POO](https://media.giphy.com/media/xT0BKmlssbs8Efrt60/giphy.gif)
 
@@ -227,10 +232,17 @@ Write a program that will convert a trinary number, represented as a string (e.g
 * [Les slides](https://slides.com/ldevernay/master-class-symfony)
 
 ## Vendredi
-### Présentations libres
+### Présentations libres : Quelques idées : 
+* Hacker.io
+* Users story mapping (Marion)
+* Selenium 
+* Mavo.io
+* Regex
+* Netlify
+* ORM
 
 
-## Liens
+## On oublie pas pour autant le reste
 ### CV
 * [Enjeux de l'insertion professionelle digitale](https://www.youtube.com/watch?v=t-DeT72Z2sc)
 * [Les slides qui vont avec](https://prezi.com/i_mjb4m4x7_8/insertion-pro-digitale/)
