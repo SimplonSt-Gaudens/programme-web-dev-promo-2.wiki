@@ -182,7 +182,7 @@ Depuis les débuts de la programmation, tout un tas de développeurs ont rencont
 * [Wikipedia : POO](https://fr.wikipedia.org/wiki/Programmation_orient%C3%A9e_objet)
 
 ### Exercice
-* [La  version facile](https://github.com/SimplonTlse02/php-strutils) #### Devra être impérativement traité en TDD
+* [La  version facile](https://github.com/SimplonTlse02/php-strutils) : Devra être impérativement traité en TDD
 
 ## Mardi
 ### Kata (PHP) 
