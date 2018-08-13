@@ -18,8 +18,8 @@ La POO est un paradigme de programmation informatique.
 [Définition](http://www.depannetonpc.net/lexique/lire_56_programmation-orientee-objet.html)
 
 
-#### Classes, instances et objets : définition et découverte
-[](https://www.pierre-giraud.com/php-mysql/cours-complet/php-poo-classes-objets.php)
+#### Classes, instances et objets : 
+[définition et découverte](https://www.pierre-giraud.com/php-mysql/cours-complet/php-poo-classes-objets.php)
 
 
 ### Créer et manipuler des objets
@@ -49,7 +49,7 @@ Lorsque l'on crée un objet, on réalise ce que l'on appelle une « instance de 
 #### Le principe d'encapsulation
 
 L'un des gros avantages de la POO est que l'on peut masquer le code à l'utilisateur (l'utilisateur est ici celui qui se servira de la classe, pas celui qui chargera la page depuis son navigateur).
-[](https://www.pierre-giraud.com/php-mysql/cours-complet/php-poo-encapsulation.php)
+[pourquoi c'est important](https://www.pierre-giraud.com/php-mysql/cours-complet/php-poo-encapsulation.php)
 
 #### Le constructeur
 En programmation orientée objet, vous entendrez souvent parler de « constructeur ».
