@@ -182,7 +182,7 @@ Depuis les débuts de la programmation, tout un tas de développeurs ont rencont
 * [Wikipedia : POO](https://fr.wikipedia.org/wiki/Programmation_orient%C3%A9e_objet)
 
 ### Exercice
-* [La  version facile](https://github.com/SimplonTlse02/php-strutils)
+* [La  version facile](https://github.com/SimplonTlse02/php-strutils) #### Devra être impérativement traité en TDD
 
 ## Mardi
 ### Kata (PHP) 
@@ -222,14 +222,14 @@ CALL afficher_race_selon_espece(@espece_id);
 ### Révisions
 
 ### Exercice
-* Reprendre [l'exercice des randonnées à la Réunion](https://github.com/simplonco/php-training-mysql) et le refaire utilisant l'ORM
+* Reprendre [l'exercice des randonnées à la Réunion](https://github.com/simplonco/php-training-mysql) et le refaire en utilisant l'ORM.
 
 ## Jeudi 
 ### Randori (PHP)  
 Write a program that will convert a trinary number, represented as a string (e.g. '102012'), to its decimal equivalent using first principles.  
 [More info](https://github.com/simplonco/php-trinary)
 
-### MasterClass Symfony
+### MasterClass Symfony : Allan
 * [Les slides](https://slides.com/ldevernay/master-class-symfony)
 
 ## Vendredi
@@ -243,7 +243,7 @@ Write a program that will convert a trinary number, represented as a string (e.g
 * ORM
 
 
-## On oublie pas pour autant le reste
+## On n'oublie pas pour autant le reste : 
 ### CV
 * [Enjeux de l'insertion professionelle digitale](https://www.youtube.com/watch?v=t-DeT72Z2sc)
 * [Les slides qui vont avec](https://prezi.com/i_mjb4m4x7_8/insertion-pro-digitale/)
