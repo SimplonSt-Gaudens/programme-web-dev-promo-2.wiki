@@ -59,6 +59,7 @@ L'un des gros avantages de la POO est que l'on peut masquer le code à l'utilisa
 #### Le constructeur
 En programmation orientée objet, vous entendrez souvent parler de « constructeur ».
 Un constructeur est en fait une méthode qui va nous permettre de rendre notre classe immédiatement opérationnelle et utilisable en définissant des propriétés dès qu’un utilisateur va vouloir créer une nouvelle instance de cette classe.
+[Le constructeur](http://php.net/manual/fr/pdo.construct.php)
 
 [Comment créer un constructeur](https://www.pierre-giraud.com/php-mysql/cours-complet/php-poo-constructeur.php)
 
@@ -72,7 +73,7 @@ class NomDeMaClasse
   // Méthodes
 }
  ``` 
-#### [Le constructeur](http://php.net/manual/fr/pdo.construct.php)
+
 
        
 #### Exemple    
