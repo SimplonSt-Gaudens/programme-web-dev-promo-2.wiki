@@ -11,7 +11,7 @@ Pour cela, vous allez vous appuyer sur :
 
 ## Les groupes
 * Julien, Clément, Marion, Guillaume et Simon D : [Slim](https://www.slimframework.com/)
-* Sandrine, Valentin, Geoffrey, Edmond et Philippe : [Symfony](https://openclassrooms.com/fr/courses/3619856-developpez-votre-site-web-avec-le-framework-symfony/3620140-symfony-un-framework-php)
+* Sandrine, Valentin, Geoffrey, Edmond et Philippe : [Laravel](https://www.anthedesign.fr/developpement-web/php-avec-laravel/)
 * Vanessa, David, Christopher, Simon R et Rashid : [Symfony](https://openclassrooms.com/fr/courses/3619856-developpez-votre-site-web-avec-le-framework-symfony/3620140-symfony-un-framework-php)
 
 ## Gestion de projet  
