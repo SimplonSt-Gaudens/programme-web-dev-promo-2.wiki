@@ -10,9 +10,15 @@ Pour cela, vous allez vous appuyer sur :
 * un fichier JSON pour l'initialisation. 
 
 ## Les groupes
-* Julien, Clément, Marion, Guillaume et Simon D : [Slim](https://www.slimframework.com/)
+* Julien, Clément, Marion, Guillaume et Simon D : [CakePHP](https://www.video2brain.com/fr/formation/les-fondamentaux-de-cakephp)
 * Sandrine, Valentin, Geoffrey, Edmond et Philippe : [Laravel](https://www.anthedesign.fr/developpement-web/php-avec-laravel/)
 * Vanessa, David, Christopher, Simon R et Rashid : [Symfony](https://openclassrooms.com/fr/courses/3619856-developpez-votre-site-web-avec-le-framework-symfony/3620140-symfony-un-framework-php)
+## Avant toute chose : 
+# MVC : 
+[Evoluer vers une architecture MVC](https://bpesquet.developpez.com/tutoriels/php/evoluer-architecture-mvc/#) 
+[Méthodologie de développement MVC d'une application PHP](https://tahe.developpez.com/web/php/mvc/?page=page_1)
+[Modèle et ORM](https://www.supinfo.com/articles/single/1750-architecture-mvc-php-1-modeles-orm)
+
 
 ## Gestion de projet  
 Point quotidien par mail, répartition des tâches... vous connaissez le topo. 
