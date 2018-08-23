@@ -34,7 +34,7 @@ Plutôt que Trello, utilisez Taïga.
 ## Installation  
 * Allez sur [le répertoire github](https://github.com/ldevernay/PHP_movies) afin de récupérer le fichier films.json que vous connaissez déjà.  
 * Extrayez de ce fichier la liste des titres de films.
-* Grâce à [l'API OMDB](http://www.omdbapi.com/), récupérez toutes les infos dont vous avez besoin (vous en saurez davantage plus tard).
+* Grâce à [l'API OMDB](http://www.omdbapi.com/), récupérez toutes les infos dont vous avez besoin.
 * Regardez comment installer et utiliser le framework qui vous a été attribué. 
 
 ## User Stories
