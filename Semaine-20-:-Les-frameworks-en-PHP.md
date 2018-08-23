@@ -12,7 +12,7 @@ Pour cela, vous allez vous appuyer sur :
 ## Les groupes
 * Julien, Clément, Marion, Guillaume et Simon D : [Slim](https://www.slimframework.com/)
 * Sandrine, Valentin, Geoffrey, Edmond et Philippe : [Symfony](https://openclassrooms.com/fr/courses/3619856-developpez-votre-site-web-avec-le-framework-symfony/3620140-symfony-un-framework-php)
-* Vanessa, David, Christopher, Simon R et Rashid : [https://openclassrooms.com/fr/courses/3619856-developpez-votre-site-web-avec-le-framework-symfony/3620140-symfony-un-framework-php)
+* Vanessa, David, Christopher, Simon R et Rashid : [Symfony](https://openclassrooms.com/fr/courses/3619856-developpez-votre-site-web-avec-le-framework-symfony/3620140-symfony-un-framework-php)
 
 ## Gestion de projet  
 Point quotidien par mail, répartition des tâches... vous connaissez le topo. 
