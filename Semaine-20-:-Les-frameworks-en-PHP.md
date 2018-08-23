@@ -15,9 +15,9 @@ Pour cela, vous allez vous appuyer sur :
 * Vanessa, David, Christopher, Simon R et Rashid : [Symfony](https://openclassrooms.com/fr/courses/3619856-developpez-votre-site-web-avec-le-framework-symfony/3620140-symfony-un-framework-php)
 ## Avant toute chose : 
 # MVC : 
-[Evoluer vers une architecture MVC](https://bpesquet.developpez.com/tutoriels/php/evoluer-architecture-mvc/#) 
-[Méthodologie de développement MVC d'une application PHP](https://tahe.developpez.com/web/php/mvc/?page=page_1)
-[Modèle et ORM](https://www.supinfo.com/articles/single/1750-architecture-mvc-php-1-modeles-orm)
+* [Evoluer vers une architecture MVC](https://bpesquet.developpez.com/tutoriels/php/evoluer-architecture-mvc/#) 
+* [Méthodologie de développement MVC d'une application PHP](https://tahe.developpez.com/web/php/mvc/?page=page_1)
+* [Modèle et ORM](https://www.supinfo.com/articles/single/1750-architecture-mvc-php-1-modeles-orm)
 
 
 ## Gestion de projet  
