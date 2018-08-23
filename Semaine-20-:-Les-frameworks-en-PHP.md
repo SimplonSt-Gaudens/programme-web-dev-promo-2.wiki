@@ -1,4 +1,4 @@
-# Semaine 20 : projets en groupe  
+# Semaine 20 : Projets en groupe  
 Cette semaine, vous allez à nouveau mener un projet en groupe. 
 Il s'agit cette fois de créer une plate-forme afin de gérer l'emprunt de films. 
 
@@ -10,9 +10,9 @@ Pour cela, vous allez vous appuyer sur :
 * un fichier JSON pour l'initialisation. 
 
 ## Les groupes
-* Lesly, Aymeric, Jérôme, Kevin et Carole : [Slim](https://www.slimframework.com/)
-* Jef, David, Julien, Gena et Thibault : [Lumen](https://lumen.laravel.com/docs/5.4)
-* Odile, Raphaël, Cyril, Patrick et Quentin : [Silex](https://silex.sensiolabs.org/)
+* Julien, Clément, Marion, Guillaume et Simon D : [Slim](https://www.slimframework.com/)
+* Sandrine, Valentin, Geoffrey, Edmond et Philippe : [Symfony](https://openclassrooms.com/fr/courses/3619856-developpez-votre-site-web-avec-le-framework-symfony/3620140-symfony-un-framework-php)
+* Vanessa, David, Christopher, Simon R et Rashid : [https://openclassrooms.com/fr/courses/3619856-developpez-votre-site-web-avec-le-framework-symfony/3620140-symfony-un-framework-php)
 
 ## Gestion de projet  
 Point quotidien par mail, répartition des tâches... vous connaissez le topo. 
