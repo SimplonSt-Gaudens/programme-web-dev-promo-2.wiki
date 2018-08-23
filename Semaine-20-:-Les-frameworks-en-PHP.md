@@ -18,8 +18,8 @@ Pour cela, vous allez vous appuyer sur :
 
 ## Les groupes
 * Julien, Clément, Marion, Guillaume et Simon D : [CakePHP](https://www.video2brain.com/fr/formation/les-fondamentaux-de-cakephp)
-* Sandrine, Valentin, Geoffrey, Edmond et Philippe : [Laravel](https://www.anthedesign.fr/developpement-web/php-avec-laravel/)
-* Vanessa, David, Christopher, Simon R et Rashid : [Symfony](https://openclassrooms.com/fr/courses/3619856-developpez-votre-site-web-avec-le-framework-symfony/3620140-symfony-un-framework-php)
+* Sandrine, Valentin, Geoffrey, Edmond et Philippe : [FuelPHP](https://code.tutsplus.com/tutorials/getting-started-with-the-fuel-php-framework--net-21334)
+* Vanessa, David, Christopher, Simon R et Rashid : [Zend Framework](https://framework.zend.com/)
 ## Avant toute chose : 
 # MVC : 
 * [Evoluer vers une architecture MVC](https://bpesquet.developpez.com/tutoriels/php/evoluer-architecture-mvc/#) 
