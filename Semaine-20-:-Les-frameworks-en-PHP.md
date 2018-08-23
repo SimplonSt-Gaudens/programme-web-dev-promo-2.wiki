@@ -1,4 +1,4 @@
-# Semaine 20 : Projets en groupe  
+  
 Cette semaine, vous allez à nouveau mener un projet en groupe. 
 # Les présentations de la semaine : 
 * Mardi : Julien : Selenium 
@@ -6,6 +6,7 @@ Cette semaine, vous allez à nouveau mener un projet en groupe.
 * Jeudi  : Simon D : Regex
 * Vendredi : Rashid : Netlify
 
+# Projets en groupe
 Il s'agit cette fois de créer une plate-forme afin de gérer l'emprunt de films. 
 
 ![Movies!](https://media.giphy.com/media/UDjF1zMreMld6/giphy.gif) 
