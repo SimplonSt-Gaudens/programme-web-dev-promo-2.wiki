@@ -1,17 +1,23 @@
 # Semaine 21
 ## Objectifs
-* Comprendre les tests unitaires
-* Faire du TDD
-* Acquérir de nouveaux réflexes
+* Comprendre les frameworks les plus en vue avec PHP
+* Symfony 4/Symfony flex
+* Laravel 
 
-Note : cette semaine, nous verrons les tests via PHP. Sachez qu'il existe des outils similaires à ceux présentés pour javascript. 
+## Lundi 
+### Présentation des projets de la semaine dernière. (CakePHP, FuelPHP, Zend Framework)
+### Présentations de la semaine : 
+Mardi : Geoffrey :  GitLab
+Mercredi : Valentin : Green IT
+Jeudi : Edmond : Le pattern CQRS
+Vendredi : Sandrine : Le numérique par secteur d'activité : 
+Plus présentations libres au choix
 
 ## Mardi
-### Présentation des projets
 ### Kata (PHP) : Change  
 [Instructions](https://github.com/simplonco/php-change)
 
-### Choisir les présentations de vendredi 19 mai
+
 
 ### Veille techno en mode facile  
 En gras : si vous deviez n'en garder que deux. 
