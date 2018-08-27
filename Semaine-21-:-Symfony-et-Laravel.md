@@ -4,10 +4,6 @@
 * Symfony 4/Symfony flex
 * Laravel 
 
-## Lundi 
-### Présentation des projets de la semaine dernière. 
-* (CakePHP, FuelPHP, Zend Framework)
-
 ### Présentations de la semaine : 
 * Mardi : Geoffrey :  GitLab
 * Mercredi : Valentin : Green IT
@@ -15,32 +11,33 @@
 * Vendredi : Sandrine : Le numérique par secteur d'activité : 
 * Plus présentations libres au choix
 
-##Projets Symfony et Laravel
+
+## Lundi 
+### Présentation des projets de la semaine dernière.(CakePHP, FuelPHP, Zend Framework)
+
+## Projets Symfony et Laravel
 
 L'idée est de travailler en pair programming. Ce sera donc par groupe de deux que vous reprendrez le projet du blog commencé avec la master class d'Allan. Pour rappel : 
-[le pair programming](http://referentiel.institut-agile.fr/pairing.html)
+* [le pair programming](http://referentiel.institut-agile.fr/pairing.html)
 Les groupes seront constitués ainsi : 
 * Simon R & Valentin avec Symfony
-* Simon D, David et Geoffrey : Laravel(Vous de vous organiser pour le roulement 😁)
+* Simon D, David et Geoffrey : Laravel(à vous de vous organisez pour le roulement 😁)
 * Vanessa & Edmond : Symfony
 * Marion & Clément : Laravel
 * Sandrine & Rashid : Symfony
 * Guillaume & Philippe Laravel
 * Christopher & Julien : Symfony
 
-
-
-
 ## Mardi
 ### Kata (PHP) : Change  
 [Instructions](https://github.com/simplonco/php-change)
 
 
+## Mercredi
+### Révisions pour ceux qui veulent.
 
-
-### Tests unitaires
-Dans l'ordre : 
-* Installez [PHPUnit](https://phpunit.de/getting-started.html).
+### Pour les autres : 
+### Rappel sur les tests unitaires
 
 #### Ressources
 * [Pourquoi?](https://gundars.me/php/unit-testing-php-big-picture/)
@@ -49,7 +46,7 @@ Dans l'ordre :
 * [Plein de présentations](https://phpunit.de/presentations.html)
 
 
-### TDD   
+### Rappel sur le TDD   
 #### Cycle itératif
 * Créer un test sur un (et un seul) aspect du programme
 * S'assurer que le test échoue comme prévu
@@ -71,7 +68,7 @@ Dans l'ordre :
 * [Par l'exemple](http://www.eecs.yorku.ca/course_archive/2003-04/W/3311/sectionM/case_studies/money/KentBeck_TDD_byexample.pdf)
 * [Master Class](https://www.youtube.com/watch?v=l8dQr28Y6BU)
 
-### Exercice
+### Exercices
 * [Calculator](https://github.com/ldevernay/UnitTestCalculator)
 
 #### Nombre mystère 
@@ -83,8 +80,6 @@ ou moins
 
 En TDD!
 
-## Mercredi
-### Révisions
 
 ## Jeudi 
 ### Randori (PHP)
@@ -101,8 +96,6 @@ Attention, le code produit sera testé avec d'autres tests.
 
 
 ## Liens
-### CV
-* [Annonces](https://azertyjobs.com/)
 
 ### PHP
 
