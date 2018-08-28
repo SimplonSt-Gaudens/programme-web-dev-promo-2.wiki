@@ -8,7 +8,7 @@
 * Mardi : Geoffrey :  GitLab
 * Mercredi : Valentin : Green IT
 * Jeudi : Edmond : Le pattern CQRS
-* Vendredi : Sandrine : Le numérique par secteur d'activité : 
+* Vendredi : Sandrine : Le numérique par secteur d'activité
 * Plus présentations libres au choix
 
 
