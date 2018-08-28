@@ -116,8 +116,6 @@ Chaque "duo" Laravel échange avec un autre duo Laravel et reprend par conséque
 
 ## Liens
 
-### PHP
-
 ### SQL
 * [Pourquoi SQL?](http://blog.sqlizer.io/posts/sql-43)
 * [Se simplifier la vie avec des vues](https://reflect.io/blog/database-views/)
