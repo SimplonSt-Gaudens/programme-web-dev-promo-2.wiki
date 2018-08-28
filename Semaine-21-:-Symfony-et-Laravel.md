@@ -18,6 +18,7 @@
 ## Projets Symfony et Laravel
 
 L'idée est de travailler en pair programming. Ce sera donc par groupe de deux que vous reprendrez le projet du blog commencé avec la master class d'Allan.
+
  Pour rappel : 
 [le pair programming](http://referentiel.institut-agile.fr/pairing.html)
 
