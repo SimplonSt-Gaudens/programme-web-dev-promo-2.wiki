@@ -25,7 +25,9 @@ L'idée est de travailler en pair programming. Ce sera donc par groupe de deux q
   Les groupes seront constitués ainsi : 
 
 [Symfony](https://symfony.com/4)
+
 [Laravel](https://laravel.com/docs/5.6/installation)
+
 [Laravel VS Symfony 4](https://www.dailyrazor.com/blog/laravel-vs-symfony/)
 
 * Simon R & Valentin avec Symfony
