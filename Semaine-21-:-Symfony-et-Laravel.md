@@ -26,6 +26,8 @@ L'idée est de travailler en pair programming. Ce sera donc par groupe de deux q
 
 [Symfony](https://symfony.com/4)
 
+[Symfony/flex](https://symfony.com/doc/current/setup/flex.html)
+
 [Laravel](https://laravel.com/docs/5.6/installation)
 
 [Laravel VS Symfony 4](https://www.dailyrazor.com/blog/laravel-vs-symfony/)
