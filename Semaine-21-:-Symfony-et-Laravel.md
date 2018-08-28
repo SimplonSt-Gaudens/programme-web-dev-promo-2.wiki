@@ -34,7 +34,7 @@ L'idée est de travailler en pair programming. Ce sera donc par groupe de deux q
 
   Les groupes seront constitués ainsi : 
 
-* Simon R & Valentin avec Symfony
+* Simon R & Valentin : Symfony
 * Simon D, David et Geoffrey : Laravel (à vous de vous organisez pour le roulement 😁)
 * Vanessa & Edmond : Symfony
 * Marion & Clément : Laravel
