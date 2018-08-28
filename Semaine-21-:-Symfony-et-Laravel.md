@@ -13,7 +13,9 @@
 
 
 ## Lundi 
-### Présentation des projets de la semaine dernière.(CakePHP, FuelPHP, Zend Framework)
+### Présentation des projets de la semaine dernière.
+
+(CakePHP, FuelPHP, Zend Framework)
 
 ## Projets Symfony et Laravel
 
