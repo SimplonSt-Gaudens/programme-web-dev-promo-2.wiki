@@ -95,7 +95,9 @@ En TDD!
 Réalisez le programme correspondant en TDD.
 Attention, le code produit sera testé avec d'autres tests.
 
-### Switch programming ! Chaque "duo" Laravel échange avec un autre duo Laravel et reprend par conséquent le travail des copains ! Idem pour les groupes Symfony
+### Switch programming ! 
+
+Chaque "duo" Laravel échange avec un autre duo Laravel et reprend par conséquent le travail des copains ! Idem pour les groupes Symfony
 
 ## Vendredi
 ### Présentations
