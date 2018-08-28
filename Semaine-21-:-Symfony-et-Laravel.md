@@ -22,13 +22,13 @@ L'idée est de travailler en pair programming. Ce sera donc par groupe de deux q
  Pour rappel : 
 [le pair programming](http://referentiel.institut-agile.fr/pairing.html)
 
-  Les groupes seront constitués ainsi : 
-
 [Symfony](https://symfony.com/4)
 
 [Laravel](https://laravel.com/docs/5.6/installation)
 
 [Laravel VS Symfony 4](https://www.dailyrazor.com/blog/laravel-vs-symfony/)
+
+  Les groupes seront constitués ainsi : 
 
 * Simon R & Valentin avec Symfony
 * Simon D, David et Geoffrey : Laravel (à vous de vous organisez pour le roulement 😁)
@@ -37,6 +37,7 @@ L'idée est de travailler en pair programming. Ce sera donc par groupe de deux q
 * Sandrine & Rashid : Symfony
 * Guillaume & Philippe Laravel
 * Christopher & Julien : Symfony
+
 
 ## Mardi
 ### Kata (PHP) : Change  
