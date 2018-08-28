@@ -89,7 +89,7 @@ Il faut deviner le nombre choisi par l'ordinateur
 ou moins
 * Après 3 tentatives, la partie est perdue
 
-En TDD!
+En TDD! A rendre avant ## dimanche minuit
 
 
 ## Jeudi 
