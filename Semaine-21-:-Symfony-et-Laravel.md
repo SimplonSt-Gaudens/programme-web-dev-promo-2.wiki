@@ -91,6 +91,8 @@ En TDD!
 Réalisez le programme correspondant en TDD.
 Attention, le code produit sera testé avec d'autres tests.
 
+## Switch programming ! Chaque "duo" Laravel échange avec un autre duo Laravel et reprend par conséquent le travail des copains ! Idem pour les groupes Symfony
+
 ## Vendredi
 ### Présentations
 
@@ -116,7 +118,6 @@ Attention, le code produit sera testé avec d'autres tests.
 * [IotaCSS](https://medium.com/iotacss/introducing-iotacss-c2d29d5ff893)
 * [MiniCSS](http://minicss.org/)
 
-### Git
 
 ### Design
 * [Une app iOS sans code?](https://medium.com/@suzannexie/introducing-lightwell-365287103ff5)
