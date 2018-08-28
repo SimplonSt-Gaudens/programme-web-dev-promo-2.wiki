@@ -81,7 +81,7 @@ L'idée est de travailler en pair programming. Ce sera donc par groupe de deux q
 ### Exercices
 * [Calculator](https://github.com/ldevernay/UnitTestCalculator)
 
-#### Nombre mystère 
+* Nombre mystère 
 Il faut deviner le nombre choisi par l'ordinateur
 * Choisir un nombre entre 0 et 9
 * Le programme dit si le nombre mystère est plus
