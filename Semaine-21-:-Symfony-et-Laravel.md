@@ -28,6 +28,8 @@ L'idée est de travailler en pair programming. Ce sera donc par groupe de deux q
 
 [Symfony/flex](https://symfony.com/doc/current/setup/flex.html)
 
+[Flex et le squelette](https://makina-corpus.com/blog/metier/2018/comment-demarrer-un-projet-symfony-4-en-5-minutes)
+
 [Laravel](https://laravel.com/docs/5.6/installation)
 
 [Laravel VS Symfony 4](https://www.dailyrazor.com/blog/laravel-vs-symfony/)
