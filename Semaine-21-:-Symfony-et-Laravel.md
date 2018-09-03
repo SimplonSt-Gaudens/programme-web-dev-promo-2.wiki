@@ -8,7 +8,7 @@
 * Mardi : Geoffrey :  GitLab
 * Mercredi : Valentin : Docker
 * Jeudi : Edmond : Le pattern CQRS
-* Vendredi : Sandrine : Le numérique par secteur d'activité
+* Vendredi : Sandrine : La réalité virtuelle
 * Plus présentations libres au choix
 
 
