@@ -16,6 +16,9 @@ Le programme, semaine par semaine.
 * [Semaine 16: PHP avancé](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Semaine-16-:-PHP-avanc%C3%A9)
 * [Semaine 17 : PHP + MySQL](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Semaine-17--PHP-SQL)
 * [Semaine 18 : du fun pendant les vacances](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Vacances)
+* [Semaine 19 : PHP POO](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Semaine-19-:-PHP-POO)
+* [Semaine 20 : frameworks PHP](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Semaine-20-:-Les-frameworks-en-PHP)
+* [Semaine 21 : Laravel & Symfony](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Semaine-21-:-Symfony-et-Laravel)
 ___
 
 ## Transverse
