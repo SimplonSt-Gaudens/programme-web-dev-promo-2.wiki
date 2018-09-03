@@ -15,7 +15,7 @@
 * Lundi : ES6 - Simon D
 
 ### Exercice
-En trinôme, réalisez une plateforme de e-commerce à l'aide d'un CMS au choix (Wordpress, Jimdo, Prestashop, Magento ou Drupal). Premier arrivé, premier servi.
+En trinôme, réalisez une plateforme de e-commerce à l'aide d'un CMS au choix (Wordpress, Jimdo, Prestashop, Magento ou Drupal). **Premier arrivé, premier servi.**   
 L'objectif? Refaire Amazon (en moins moche et en plus pratique).
 
 Quelques pistes : 
