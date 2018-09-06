@@ -8,7 +8,7 @@
 ### Correction des exos
 
 ### Veille de la semaine
-* Mardi : Rubber Duck Debugging - Clément
+* Mardi : Rubber Duck Debugging - David
 * Mercredi : Voyager pour Laravel - Rachid 
 * Jeudi : Automne CMS - Simon R
 * Vendredi : Jenkins - Christopher
