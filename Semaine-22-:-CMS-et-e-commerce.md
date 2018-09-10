@@ -43,7 +43,7 @@ Input:"[3, 4]", "[1, 2, 7, 7]" => Output:"1"
 Input:"[13, 4]", "[1, 2, 3, 6, 14]" => Output:"3,6"
 
 ## Mercredi
-### Révisions
+### Révisions + mise au point Wordpress
 
 ## Jeudi 
 ### Randori
@@ -59,6 +59,13 @@ Sample Test Cases
 Input:"aqrst", "ukaei", "ffooo" => Output:"1-2"
 
 Input:"gg", "ff" => Output:"not found"
+
+### Wordpress : un nouvel espoir
+Avec les mêmes trinômes, basculez sur Wordpress (avec l'aide de ceux qui y étaient déjà).
+Votre mission, si vous l'acceptez, sera de développer un module pour gérer les cartes de fidélités "à votre façon".
+
+#### Bonus
+* Créez votre thème custom.
 
 
 ## Vendredi
