@@ -31,12 +31,14 @@ Demandez-vous aussi :
 Méthodo : Kanban, Planning poker, PPP, comme d'hab.
 
 #### Les trinômes
-* Marion, Edmond, Guillaume,
-* Philippe, Simon R, Rachid,
-* Christopher, Sandrine, Geoffrey,
-* Valentin, Vanessa,Julien,
-* Simon D, David, Clément.
+* Marion, Edmond, Guillaume -> Wordpress,
+* Philippe, Simon R, Rachid -> Jimdo,
+* Christopher, Sandrine, Geoffrey -> Prestashop,
+* Valentin, Vanessa,Julien -> Magento,
+* Simon D, David, Clément -> Drupal.
 
+#### Deadline
+Rendu mardi minuit, présentation mercredi matin.
 
 ## Mardi
 ### Kata 
