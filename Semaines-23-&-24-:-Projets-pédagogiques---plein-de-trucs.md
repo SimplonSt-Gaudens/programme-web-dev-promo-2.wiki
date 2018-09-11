@@ -13,7 +13,12 @@ Si besoin, on maintiendra les révisions du mercredi après-midi.
 Des master class et autres rencontres pourront avoir lieu pendant ces deux semaines.   
 
 # Les équipes 
-
+* ADAC :
+* Femmes de Papier : 
+* OT : 
+* oGoXe : 
+* Innoside :  
+* OT : 
 
 # Les entrants
 
