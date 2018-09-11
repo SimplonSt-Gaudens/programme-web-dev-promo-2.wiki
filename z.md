@@ -15,7 +15,6 @@ Utilisez l'outil (framework ou CMS) de votre choix, en tenant compte des compét
 ## Enoncé
 * Créez une plateforme permettant à des utilisateurs de donner des objets dont ils ne se servent plus. 
 * Quels types d'objets sont concernés?
-* Comment sont gérés les dons?
 
 ### Bonus
 * Authentification/Inscription.  
