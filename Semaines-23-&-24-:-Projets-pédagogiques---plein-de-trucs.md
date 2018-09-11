@@ -18,7 +18,6 @@ Des master class et autres rencontres pourront avoir lieu pendant ces deux semai
 * OT : 
 * oGoXe : 
 * Innoside :  
-* OT : 
 
 # Les entrants
 
