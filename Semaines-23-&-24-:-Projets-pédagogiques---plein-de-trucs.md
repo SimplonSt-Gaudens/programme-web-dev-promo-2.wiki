@@ -13,11 +13,11 @@ Si besoin, on maintiendra les révisions du mercredi après-midi.
 Des master class et autres rencontres pourront avoir lieu pendant ces deux semaines.   
 
 # Les équipes 
-* ADAC :
-* Femmes de Papier : 
-* OT : 
-* oGoXe : 
-* Innoside :  
+* ADAC : Simon D, Christopher, Geoffrey,
+* Femmes de Papier : Marion, Sandrine, Simon R,
+* OT : Clément, Vanessa, Valentin,
+* oGoXe : Julien, Edmond, Guillaume,
+* Innoside : David, Rachid, Philippe.
 
 # Les entrants
 
