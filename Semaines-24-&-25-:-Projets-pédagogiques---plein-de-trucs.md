@@ -37,5 +37,6 @@ Si vous voulez que l'équipe pédago vous aide sur le dev, commencez par mettre 
 * Repo github
 
 # Livraison
-Avant le 7 octobre minuit pour l'équipe pédago.
-La livraison et la restitution au client se feront ensuite, via l'équipe pédago.
+Avant le 7 octobre minuit pour l'équipe pédago.  
+La livraison et la restitution au client se feront ensuite, via l'équipe pédago.  
+Restitution le 8 octobre au matin devant toute la promo.
