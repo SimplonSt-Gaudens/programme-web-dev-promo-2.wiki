@@ -29,7 +29,8 @@ Input:"drdr??rrddd?"
 Output:"drdruurrdddd"
 
 ### Projet fil rouge : résultats de l'audit
-Dans votre projet, prenez en compte les résultats de l'audit qui vous semblent pertinents.
+* Présentation des résultats de l'audit.
+* Dans votre projet, prenez en compte les résultats de l'audit qui vous semblent pertinents.
 
 ## Mercredi
 ### Révisions
