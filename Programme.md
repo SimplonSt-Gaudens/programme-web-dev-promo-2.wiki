@@ -20,6 +20,7 @@ Le programme, semaine par semaine.
 * [Semaine 20 : frameworks PHP](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Semaine-20-:-Les-frameworks-en-PHP)
 * [Semaine 21 : Laravel & Symfony](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Semaine-21-:-Symfony-et-Laravel)
 * [Semaines 24 & 25 : projets pédago](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Semaines-24-&-25-:-Projets-p%C3%A9dagogiques---plein-de-trucs)
+* [Semaine 26 : projets fil rouge](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Semaine-26-:-la-fin-des-projets-fil-rouge)
 ___
 
 ## Transverse
