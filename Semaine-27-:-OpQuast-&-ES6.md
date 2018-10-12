@@ -43,18 +43,16 @@ Voici en vrac ce qui change :
 * [Flavio Copes dans la place!](https://flaviocopes.com/es6/)
 * [Principales nouveautés de ES2015](http://ronanlevesque.fr/articles/les-principales-nouveautes-de-es6/)
 * [Les nouvelles fonctionnalités en détail](https://zellwk.com/blog/es6/)
-* [Introduction au JS de demain](https://www.wanadev.fr/introduction-a-ecmascript-6-le-javascript-de-demain/)
 * [Dites adieu aux boucles](http://jrsinclair.com/articles/2017/javascript-without-loops/)
 * [ES6 = réparer des soucis liés à Js](https://medium.freecodecamp.com/5-javascript-bad-parts-that-are-fixed-in-es6-c7c45d44fd81#.6s307n7uh)
 * [Attention! Compatibilité](https://kangax.github.io/compat-table/es6/)
 * [La cheat sheet ES6](https://es6cheatsheet.com/)
-* [Plein de liens](http://codecondo.com/learn-ecmascript-6-resources-javascript-devs/)
 
 
 #### Babel
 * [BabelJS](http://www.babeljs.io) » *transpiler* / traducteur ES2015 vers "vanillaJS"
 * [BabelJS CLI](https://github.com/SimplonTlse02/programme-dev-web/tree/master/2016-12-19_semaine-16/babel-cli)
-* [Version en ligne](http://babeljs.io/repl/#?babili=false&evaluate=true&lineWrap=false&presets=latest%2Creact%2Cstage-2&targets=&browsers=&builtIns=false&experimental=false&loose=false&spec=false&code=%5B1%2C2%2C3%5D.map(n%20%3D%3E%20n%20%2B%201)%3B&playground=true)
+* [Version en ligne](http://babeljs.io/repl/#)
 
 #### Exercice
 * https://github.com/SimplonTlse02/programme-dev-web/tree/master/2016-12-19_semaine-16/hello-xmas 
@@ -88,8 +86,5 @@ En bonus, TypeScript vous permet de créer des interfaces et des classes. Indisp
 * [Ce qu'on trouve dans une appli js](https://www.sitepoint.com/anatomy-of-a-modern-javascript-application/)
 * [Exemple détaillé d'une appli Node.js en archi MVC](https://www.sitepoint.com/node-js-mvc-application)
 * [Découvrez les web components (comment en créer, comment en récupérer)]( https://meowni.ca/posts/web-components-with-otters/)
-* [React version allégée](https://blog.codeinfuse.com/getting-started-with-preactjs-a-step-by-step-guide-f3197f871753)
-* [Un petit guide de npm](https://www.sitepoint.com/beginners-guide-node-package-manager/)
-* [Petit topo sur la création de classes en Js](https://medium.com/@kentcdodds/classes-complexity-and-functional-programming-a8dd86903747)
 * [De la bonne lecture sur les design patterns en Js](https://addyosmani.com/resources/essentialjsdesignpatterns/book/)
 * [Et sur le functional programming](https://drboolean.gitbooks.io/mostly-adequate-guide/)
