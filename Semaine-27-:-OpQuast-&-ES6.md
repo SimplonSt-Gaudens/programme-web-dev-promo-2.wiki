@@ -23,30 +23,31 @@ Ne gardez que les résultats supérieurs à 50€.
 
 ### ES6
 Pour le JS orienté objet, mieux vaut se diriger vers l'EcmaScript 2015 (aka ES2015 aka ES6), voire Typescript.
-
-* [ES2015 rajoute un certain nombre de fonctionnalités et de sucres syntaxiques](https://github.com/SimplonSt-Gaudens/programme-web-dev/blob/master/es6.pdf)
+Voici en vrac ce qui change : 
+* destructuration,
+* template,
+* arrow function,
+* POO,
+* filter,
+* reduce,
+* map,
+* arguments par défaut,
+* let et const.  
+(et d'autres trucs)
 
 
 #### Liens
 
 * [Spécificités](http://es6-features.org)
-
+* [Tuto](https://www.tutorialspoint.com/es6/)
+* [Flavio Copes dans la place!](https://flaviocopes.com/es6/)
 * [Principales nouveautés de ES2015](http://ronanlevesque.fr/articles/les-principales-nouveautes-de-es6/)
-
 * [Les nouvelles fonctionnalités en détail](https://zellwk.com/blog/es6/)
-
 * [Introduction au JS de demain](https://www.wanadev.fr/introduction-a-ecmascript-6-le-javascript-de-demain/)
-
 * [Dites adieu aux boucles](http://jrsinclair.com/articles/2017/javascript-without-loops/)
-
 * [ES6 = réparer des soucis liés à Js](https://medium.freecodecamp.com/5-javascript-bad-parts-that-are-fixed-in-es6-c7c45d44fd81#.6s307n7uh)
-
 * [Attention! Compatibilité](https://kangax.github.io/compat-table/es6/)
-
 * [La cheat sheet ES6](https://es6cheatsheet.com/)
-
-* [Promises](http://kosamari.com/notes/the-promise-of-a-burger-party)
-
 * [Plein de liens](http://codecondo.com/learn-ecmascript-6-resources-javascript-devs/)
 
 
@@ -62,7 +63,33 @@ Pour le JS orienté objet, mieux vaut se diriger vers l'EcmaScript 2015 (aka ES2
 ### Révisions
 
 ## Jeudi 
-### Randori
+### Randori : [99 bouteilles sur le mur](https://github.com/simplonco/js-beer-song/)
 
+### Typescript
+
+TypeScript est une extension de JS et de ES6. La particularité de TS est d'offrir un système de typage.
+Si vous faites du Angular, vous serez obligés de l'utiliser.
+
+En Typescript, les variables ont des types définis.
+Quand on déclare une variable on indique ce qu'elle contiendra ( string, number, Array, ...) et toute incohérence sera en mesure d'être détectée.
+
+Cela permet notamment une meilleure détection des erreurs pendant le développement, mais aussi des
+IDE plus "pratiques" ( auto-complétion, refactoring automating ... ).
+
+En bonus, TypeScript vous permet de créer des interfaces et des classes. Indispensable pour la POO.
+
+- :fire: [:memo: Typescript Quick Start](http://www.typescriptlang.org/Tutorial)
+
+- [:memo: Visual Studio Code](https://code.visualstudio.com) : meilleur éditeur (gratuit) pour Typescript
+
+- [:memo: Introduction à typeScript :fr:](http://yahiko.developpez.com/tutoriels/introduction-typescript/)
 ## Vendredi
-
+### Des liens en bonus
+* [Ce qu'on trouve dans une appli js](https://www.sitepoint.com/anatomy-of-a-modern-javascript-application/)
+* [Exemple détaillé d'une appli Node.js en archi MVC](https://www.sitepoint.com/node-js-mvc-application)
+* [Découvrez les web components (comment en créer, comment en récupérer)]( https://meowni.ca/posts/web-components-with-otters/)
+* [React version allégée](https://blog.codeinfuse.com/getting-started-with-preactjs-a-step-by-step-guide-f3197f871753)
+* [Un petit guide de npm](https://www.sitepoint.com/beginners-guide-node-package-manager/)
+* [Petit topo sur la création de classes en Js](https://medium.com/@kentcdodds/classes-complexity-and-functional-programming-a8dd86903747)
+* [De la bonne lecture sur les design patterns en Js](https://addyosmani.com/resources/essentialjsdesignpatterns/book/)
+* [Et sur le functional programming](https://drboolean.gitbooks.io/mostly-adequate-guide/)
