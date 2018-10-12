@@ -9,16 +9,16 @@
 ### Internet c'est de la merde!
 
 ### OpQuast
-**Passage de la certif le 26 novembre 2018 à 9h30!**
-D'ici là, allez sur la plateforme d'entraînement (invitation par mail).
-Mais au fait, c'est quoi, OpQuast?
+**Passage de la certif le 26 novembre 2018 à 9h30!**  
+D'ici là, allez sur la plateforme d'entraînement (invitation par mail).  
+Mais au fait, c'est quoi, OpQuast?  
 * [Présentation par Thomas, le formateur de Rodez](https://www.youtube.com/watch?v=wLZPSi8VQQg)
 * [Un gros PDF de présentation](https://website.oqs-cdn.com/wp-content/uploads/2017/11/SP_OPQUAST-DAY_20171116.pdf)
 * [Les PDF OpQuast](https://drive.google.com/drive/folders/1t3taZQZNqZ_j7OA6cB_1o63gpSZ5kABf?usp=sharing)
 
 ## Mardi
-### Kata : c'est la crise ma bonne dame
-Convertissez une colonne de montants en dollars en euros. 
+### Kata : c'est la crise ma bonne dame  
+Convertissez une colonne de montants en dollars en euros.   
 Ne gardez que les résultats supérieurs à 50€.
 
 ### ES6
