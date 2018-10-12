@@ -1,4 +1,4 @@
-# Semaine XX
+# Semaine 27
 ## Objectifs
 * Se préparer pour la certif OpQuast
 * Se lancer pour de bon dans du JS (presque) moderne
