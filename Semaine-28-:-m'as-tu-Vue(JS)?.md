@@ -9,6 +9,8 @@
 ### Correction des exos
 ### Veille de la semaine
 
+[- Liens du brief sur simplonline](https://simplonline.co/explore/briefs/hMCBtyQWSbupwt6uZ)
+
 ![My Glasses! I can't see without my glasses](https://media.giphy.com/media/qymIjJYQn2EJq/giphy.gif)
 
 ### VueJS
