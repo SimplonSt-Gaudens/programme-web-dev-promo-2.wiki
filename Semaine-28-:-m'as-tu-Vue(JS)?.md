@@ -10,6 +10,7 @@
 ### Veille de la semaine
 
 [- Liens du brief sur simplonline](https://simplonline.co/explore/briefs/hMCBtyQWSbupwt6uZ)
+[- Liens du repo github](https://github.com/SimplonSt-Gaudens/papaly-never-die)
 
 ![My Glasses! I can't see without my glasses](https://media.giphy.com/media/qymIjJYQn2EJq/giphy.gif)
 
