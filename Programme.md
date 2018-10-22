@@ -22,6 +22,7 @@ Le programme, semaine par semaine.
 * [Semaines 24 & 25 : projets pédago](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Semaines-24-&-25-:-Projets-p%C3%A9dagogiques---plein-de-trucs)
 * [Semaine 26 : projets fil rouge](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Semaine-26-:-la-fin-des-projets-fil-rouge)
 * [Semaine 27 : Opquast & ES6](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Semaine-27-:-OpQuast-&-ES6)
+* [Semaine 28 - Vue.js](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Semaine-28-:-m'as-tu-Vue(JS)%3F)
 ___
 
 ## Transverse
