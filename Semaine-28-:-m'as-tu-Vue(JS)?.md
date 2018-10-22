@@ -6,14 +6,16 @@
 
 
 ## Lundi
-### Correction des exos
-### Veille de la semaine
-
+### Exercice
 [- Liens du brief sur simplonline](https://simplonline.co/explore/briefs/hMCBtyQWSbupwt6uZ)
 
 [- Liens du repo github](https://github.com/SimplonSt-Gaudens/papaly-never-die)
 
 ![My Glasses! I can't see without my glasses](https://media.giphy.com/media/qymIjJYQn2EJq/giphy.gif)
+
+#### Bonus
+* Réalisez une extension firefox pour ajouter certaines pages visitées à la liste en un clic. #mdnestvotreami
+* Mettez en place une API pour pouvoir ajouter des liens ou en récupérer, en spécifiant éventuellement une date ou une catégorie (regardez l'API Pocket pour info).
 
 ### VueJS
 ____
