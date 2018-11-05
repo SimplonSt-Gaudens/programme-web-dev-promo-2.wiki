@@ -23,6 +23,8 @@ Le programme, semaine par semaine.
 * [Semaine 26 : projets fil rouge](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Semaine-26-:-la-fin-des-projets-fil-rouge)
 * [Semaine 27 : Opquast & ES6](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Semaine-27-:-OpQuast-&-ES6)
 * [Semaine 28 - Vue.js](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Semaine-28-:-m'as-tu-Vue(JS)%3F)
+* [Semaine 29 - Sécurité]
+* [Point d'étape 3 : alumnis](https://github.com/ldevernay/eval_model)
 ___
 
 ## Transverse
