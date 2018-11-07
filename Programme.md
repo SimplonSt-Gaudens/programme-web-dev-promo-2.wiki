@@ -25,7 +25,7 @@ Le programme, semaine par semaine.
 * [Semaine 28 - Vue.js](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Semaine-28-:-m'as-tu-Vue(JS)%3F)
 * [Semaine 29 - Sécurité]
 * [Point d'étape 3 : alumnis](https://github.com/ldevernay/eval_model)
-* [Semaines 31 & 31 : projets pédago](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Semaines-31-&-32-:-Projets-p%C3%A9dago-3-(le-soul%C3%A8vement-des-machines))
+* [Semaines 31 & 32: projets pédago](https://github.com/SimplonSt-Gaudens/programme-web-dev-promo-2/wiki/Semaines-31-&-32-:-Projets-p%C3%A9dago-3-(le-soul%C3%A8vement-des-machines))
 ___
 
 ## Transverse
