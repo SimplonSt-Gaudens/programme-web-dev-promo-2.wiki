@@ -11,10 +11,10 @@ Avant le 03/03 minuit, rendre :
 * résumé du projet en français (1200 signes espaces non-compris)
 
 ## Lundi  
-Petit déjeuner de retour de stage.
-Travail en binôme sur les dossiers.
-Dépôt des dossiers et supports de présentation sur le drive.
-Planification des oraux blancs pour semaine 2.
+Petit déjeuner de retour de stage.  
+Travail en binôme sur les dossiers.   
+Dépôt des dossiers et supports de présentation sur le drive.   
+Planification des oraux blancs pour semaine 2.    
 
 ### Déroulé des oraux blancs  
 * Tout le monde passe
