@@ -19,7 +19,7 @@ Planification des oraux blancs pour semaine 2.
 ### Déroulé des oraux blancs  
 * Tout le monde passe
 * Devant promo ou seulement devant équipe pédago : à discuter
-* Déroulé : 30 min de présentation du projet puis 30 min d'entretien technique
+* Déroulé : 30 min de présentation du projet puis 15 min d'entretien technique. 
 
 ## Mardi
 ### Pitche ton stage
