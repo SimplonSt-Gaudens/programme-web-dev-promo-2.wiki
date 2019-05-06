@@ -26,6 +26,8 @@
 
 ## Learning by doing
 * https://javascript30.com/
+* https://codeguppy.com/
+* https://edabit.com/
 
 ## Bonus
 * https://www.techworm.net/2015/07/top-10-websites-to-learn-coding.html
