@@ -56,23 +56,23 @@ Créer une liste déroulante avec les noms des clients de la base et  lorsque  q
 * [Avant de commencer : ExpressJS sur OC](https://openclassrooms.com/courses/des-applications-ultra-rapides-avec-node-js/le-framework-express-js)
 * [Avant de commencer: tuto en ligne de commande](https://github.com/azat-co/expressworks)
 
-###### Les consignes
+###### La suite
 Sur une page, prévoyez les fonctionnalités suivantes :   
 **Step 1 : Météo**
-Afficher la météo de Toulouse (température en °C et description). Utilisez une requête vers OpenWeather.
+Afficher la météo de Montpellier (température en °C et description). Utilisez une requête vers OpenWeather.
 
 **Step 2 : Adresse**
-Récupérer la latitude et la longitude de Saint-Gaudens. Utiliser une requête vers GoogleMaps Api (pas la peine de clé API si vous ne faites pas bcp de requêtes).
+Récupérer la latitude et la longitude de Alès. Utiliser une requête vers GoogleMaps Api (pas la peine de clé API si vous ne faites pas bcp de requêtes).
 
 **Step 3 : Itinéraire**
-Récupérer le temps et la distance d'un itinéraire de Toulouse à St Gaudens. Utiliser une requête vers GoogleMaps API.
+Récupérer le temps et la distance d'un itinéraire de Montpellier à Alès. Utiliser une requête vers GoogleMaps API.
 
 **Bonus : Tout-en-un**    
 L'utilisateur saisit une ville pour obtenir :    
-* la mété
+* la météo
 * l'heure
 * la latitude et la longitude
-* le temps et la distance depuis St Gaudens.
+* le temps et la distance depuis Alès.
 
 **Bonus ultime : affichez l'heure**
 
